@@ -1,0 +1,85 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    JavaScript Architecture Guide
+  </text>
+  
+  <!-- JavaScript Layers -->
+  <g transform="translate(50, 60)">
+    <!-- Frontend Layer -->
+    <rect x="0" y="0" width="500" height="80" fill="#e3f2fd" stroke="#2196f3" stroke-width="2" rx="4"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1976d2">Frontend JavaScript</text>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="11" fill="#333">• DOM Manipulation</text>
+    <text x="20" y="55" font-family="Arial, sans-serif" font-size="11" fill="#333">• Event Handling</text>
+    <text x="20" y="70" font-family="Arial, sans-serif" font-size="11" fill="#333">• User Interface</text>
+    
+    <!-- Backend Layer -->
+    <rect x="0" y="100" width="500" height="80" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2" rx="4"/>
+    <text x="10" y="120" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7b1fa2">Backend JavaScript (Node.js)</text>
+    <text x="20" y="140" font-family="Arial, sans-serif" font-size="11" fill="#333">• Server-side Logic</text>
+    <text x="20" y="155" font-family="Arial, sans-serif" font-size="11" fill="#333">• API Development</text>
+    <text x="20" y="170" font-family="Arial, sans-serif" font-size="11" fill="#333">• Database Integration</text>
+    
+    <!-- Data Flow -->
+    <rect x="0" y="200" width="500" height="80" fill="#e8f5e8" stroke="#4caf50" stroke-width="2" rx="4"/>
+    <text x="10" y="220" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#388e3c">Data Flow & APIs</text>
+    <text x="20" y="240" font-family="Arial, sans-serif" font-size="11" fill="#333">• Fetch API</text>
+    <text x="20" y="255" font-family="Arial, sans-serif" font-size="11" fill="#333">• Async/Await</text>
+    <text x="20" y="270" font-family="Arial, sans-serif" font-size="11" fill="#333">• JSON Data</text>
+  </g>
+  
+  <!-- JavaScript Concepts -->
+  <g transform="translate(50, 300)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Core JavaScript Concepts</text>
+    
+    <!-- Variables & Functions -->
+    <g transform="translate(0, 20)">
+      <rect x="0" y="0" width="240" height="60" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="4"/>
+      <text x="10" y="15" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#f57c00">Variables & Functions</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="10" fill="#333">let, const, function, arrow functions</text>
+      <text x="10" y="45" font-family="Arial, sans-serif" font-size="10" fill="#333">Scope, hoisting, parameters</text>
+    </g>
+    
+    <!-- Objects & Arrays -->
+    <g transform="translate(260, 20)">
+      <rect x="0" y="0" width="240" height="60" fill="#fce4ec" stroke="#e91e63" stroke-width="1" rx="4"/>
+      <text x="10" y="15" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#c2185b">Objects & Arrays</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="10" fill="#333">Object properties, array methods</text>
+      <text x="10" y="45" font-family="Arial, sans-serif" font-size="10" fill="#333">map, filter, reduce, forEach</text>
+    </g>
+    
+    <!-- Async Programming -->
+    <g transform="translate(0, 90)">
+      <rect x="0" y="0" width="240" height="60" fill="#e1f5fe" stroke="#03a9f4" stroke-width="1" rx="4"/>
+      <text x="10" y="15" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0277bd">Async Programming</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="10" fill="#333">Promises, async/await, callbacks</text>
+      <text x="10" y="45" font-family="Arial, sans-serif" font-size="10" fill="#333">Error handling, loading states</text>
+    </g>
+    
+    <!-- Modern Features -->
+    <g transform="translate(260, 90)">
+      <rect x="0" y="0" width="240" height="60" fill="#f3e5f5" stroke="#9c27b0" stroke-width="1" rx="4"/>
+      <text x="10" y="15" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7b1fa2">Modern Features</text>
+      <text x="10" y="30" font-family="Arial, sans-serif" font-size="10" fill="#333">ES6+, modules, destructuring</text>
+      <text x="10" y="45" font-family="Arial, sans-serif" font-size="10" fill="#333">Template literals, spread operator</text>
+    </g>
+  </g>
+  
+  <!-- Development Tools -->
+  <g transform="translate(50, 470)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333">Development Tools:</text>
+    <text x="120" y="0" font-family="Arial, sans-serif" font-size="10" fill="#666">VS Code, Chrome DevTools, Node.js, npm, Webpack, Babel</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

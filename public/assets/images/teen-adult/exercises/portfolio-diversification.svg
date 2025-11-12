@@ -1,0 +1,83 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Portfolio Diversification</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Spreading Risk Across Different Assets</text>
+
+  <!-- Diversification Levels -->
+  <g>
+    <!-- Conservative Portfolio -->
+    <rect x="50" y="80" width="150" height="200" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+    <text x="125" y="100" font-family="Arial" font-size="14" fill="#4caf50" text-anchor="middle" font-weight="bold">Conservative</text>
+    <text x="125" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Low Risk, Steady Returns</text>
+    
+    <!-- Pie chart for conservative -->
+    <circle cx="125" cy="180" r="50" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+    <path d="M125 130 A50 50 0 0 1 175 180 L125 180 Z" fill="#2196f3"/>
+    <path d="M175 180 A50 50 0 0 1 125 230 L125 180 Z" fill="#4caf50"/>
+    <path d="M125 230 A50 50 0 0 1 75 180 L125 180 Z" fill="#ff9800"/>
+    <path d="M75 180 A50 50 0 0 1 125 130 L125 180 Z" fill="#9c27b0"/>
+    
+    <text x="125" y="250" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">60% Bonds, 30% Stocks, 10% Cash</text>
+    <text x="125" y="265" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Expected Return: 6-8%</text>
+
+    <!-- Moderate Portfolio -->
+    <rect x="225" y="80" width="150" height="200" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+    <text x="300" y="100" font-family="Arial" font-size="14" fill="#2196f3" text-anchor="middle" font-weight="bold">Moderate</text>
+    <text x="300" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Balanced Risk & Return</text>
+    
+    <!-- Pie chart for moderate -->
+    <circle cx="300" cy="180" r="50" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+    <path d="M300 130 A50 50 0 0 1 350 180 L300 180 Z" fill="#2196f3"/>
+    <path d="M350 180 A50 50 0 0 1 300 230 L300 180 Z" fill="#4caf50"/>
+    <path d="M300 230 A50 50 0 0 1 250 180 L300 180 Z" fill="#ff9800"/>
+    <path d="M250 180 A50 50 0 0 1 300 130 L300 180 Z" fill="#9c27b0"/>
+    
+    <text x="300" y="250" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">40% Bonds, 50% Stocks, 10% REITs</text>
+    <text x="300" y="265" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Expected Return: 8-10%</text>
+
+    <!-- Aggressive Portfolio -->
+    <rect x="400" y="80" width="150" height="200" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+    <text x="475" y="100" font-family="Arial" font-size="14" fill="#ff9800" text-anchor="middle" font-weight="bold">Aggressive</text>
+    <text x="475" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">High Risk, High Return</text>
+    
+    <!-- Pie chart for aggressive -->
+    <circle cx="475" cy="180" r="50" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+    <path d="M475 130 A50 50 0 0 1 525 180 L475 180 Z" fill="#2196f3"/>
+    <path d="M525 180 A50 50 0 0 1 475 230 L475 180 Z" fill="#4caf50"/>
+    <path d="M475 230 A50 50 0 0 1 425 180 L475 180 Z" fill="#ff9800"/>
+    <path d="M425 180 A50 50 0 0 1 475 130 L475 180 Z" fill="#9c27b0"/>
+    
+    <text x="475" y="250" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">20% Bonds, 70% Stocks, 10% Crypto</text>
+    <text x="475" y="265" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Expected Return: 10-12%</text>
+  </g>
+
+  <!-- Diversification Principles -->
+  <rect x="50" y="300" width="520" height="120" rx="8" fill="#f5f5f5" stroke="#666" stroke-width="2"/>
+  <text x="310" y="320" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Diversification Principles</text>
+  
+  <text x="80" y="345" font-family="Arial" font-size="12" fill="#333" font-weight="bold">1. Asset Class Diversification:</text>
+  <text x="80" y="360" font-family="Arial" font-size="11" fill="#333">Mix stocks, bonds, real estate, commodities</text>
+  
+  <text x="80" y="380" font-family="Arial" font-size="12" fill="#333" font-weight="bold">2. Geographic Diversification:</text>
+  <text x="80" y="395" font-family="Arial" font-size="11" fill="#333">Invest in domestic and international markets</text>
+  
+  <text x="320" y="345" font-family="Arial" font-size="12" fill="#333" font-weight="bold">3. Sector Diversification:</text>
+  <text x="320" y="360" font-family="Arial" font-size="11" fill="#333">Spread across technology, healthcare, finance, etc.</text>
+  
+  <text x="320" y="380" font-family="Arial" font-size="12" fill="#333" font-weight="bold">4. Time Diversification:</text>
+  <text x="320" y="395" font-family="Arial" font-size="11" fill="#333">Dollar-cost averaging over time</text>
+
+  <!-- Risk-Return Chart -->
+  <rect x="50" y="440" width="520" height="50" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="310" y="460" font-family="Arial" font-size="14" fill="#4caf50" text-anchor="middle" font-weight="bold">The Golden Rule: Higher Risk = Higher Potential Return</text>
+  <text x="310" y="480" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">But also higher potential losses - invest according to your risk tolerance!</text>
+</svg>
+
+
+
+
+
+
+
+
+

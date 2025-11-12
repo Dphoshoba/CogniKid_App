@@ -1,0 +1,64 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">The Game Loop</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">The Heartbeat of Every Game</text>
+
+  <!-- Game Loop Flow -->
+  <g>
+    <!-- Start -->
+    <circle cx="300" cy="100" r="30" fill="#e8f5e8" stroke="#4caf50" stroke-width="3"/>
+    <text x="300" y="105" font-family="Arial" font-size="12" fill="#4caf50" text-anchor="middle" font-weight="bold">START</text>
+    
+    <!-- Arrow 1 -->
+    <path d="M300 130 L300 160" stroke="#666" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+    <!-- Input -->
+    <rect x="200" y="160" width="200" height="60" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+    <text x="300" y="180" font-family="Arial" font-size="14" fill="#2196f3" text-anchor="middle" font-weight="bold">1. INPUT</text>
+    <text x="300" y="200" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Keyboard, Mouse, Touch, Gamepad</text>
+    <text x="300" y="215" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Capture player actions</text>
+
+    <!-- Arrow 2 -->
+    <path d="M300 220 L300 250" stroke="#666" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+    <!-- Update -->
+    <rect x="200" y="250" width="200" height="60" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+    <text x="300" y="270" font-family="Arial" font-size="14" fill="#ff9800" text-anchor="middle" font-weight="bold">2. UPDATE</text>
+    <text x="300" y="290" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Game Logic, Physics, AI</text>
+    <text x="300" y="305" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Calculate new positions & states</text>
+
+    <!-- Arrow 3 -->
+    <path d="M300 310 L300 340" stroke="#666" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+    <!-- Render -->
+    <rect x="200" y="340" width="200" height="60" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+    <text x="300" y="360" font-family="Arial" font-size="14" fill="#9c27b0" text-anchor="middle" font-weight="bold">3. RENDER</text>
+    <text x="300" y="380" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Draw Graphics, UI, Effects</text>
+    <text x="300" y="395" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Display everything on screen</text>
+
+    <!-- Arrow 4 (Loop back) -->
+    <path d="M200 370 Q100 370 100 100 Q100 50 300 50" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+    <text x="150" y="45" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">REPEAT</text>
+  </g>
+
+  <!-- Frame Rate Info -->
+  <rect x="50" y="420" width="520" height="60" rx="8" fill="#f5f5f5" stroke="#666" stroke-width="2"/>
+  <text x="300" y="440" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Frame Rate: 60 FPS = 60 loops per second</text>
+  <text x="300" y="460" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Each loop takes ~16.67 milliseconds</text>
+  <text x="300" y="475" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Smooth gameplay requires consistent frame timing</text>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

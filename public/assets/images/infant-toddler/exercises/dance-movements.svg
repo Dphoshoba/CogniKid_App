@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="300" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fast Movement -->
+  <g transform="translate(150,100)">
+    <!-- Dancing figure with raised arms and legs -->
+    <circle cx="0" cy="-50" r="20" fill="#2196F3"/> <!-- Head -->
+    <line x1="0" y1="-30" x2="0" y2="20" stroke="#2196F3" stroke-width="4"/> <!-- Body -->
+    <line x1="0" y1="-20" x2="-30" y2="-40" stroke="#2196F3" stroke-width="4"/> <!-- Left arm up -->
+    <line x1="0" y1="-20" x2="30" y2="-40" stroke="#2196F3" stroke-width="4"/> <!-- Right arm up -->
+    <line x1="0" y1="20" x2="-20" y2="50" stroke="#2196F3" stroke-width="4"/> <!-- Left leg out -->
+    <line x1="0" y1="20" x2="20" y2="50" stroke="#2196F3" stroke-width="4"/> <!-- Right leg out -->
+    <!-- Motion lines -->
+    <path d="M-40,-60 L-35,-55 M40,-60 L35,-55 M-30,60 L-25,55 M30,60 L25,55" 
+          stroke="#666" stroke-width="2" stroke-linecap="round"/>
+    <text x="0" y="80" text-anchor="middle" fill="#333" font-size="16">Fast movements</text>
+    <!-- Speed indicator -->
+    <path d="M-70,0 L70,0" stroke="#666" stroke-width="2" stroke-dasharray="5,5"/>
+    <path d="M-65,-5 L-70,0 L-65,5" stroke="#666" stroke-width="2"/>
+    <path d="M65,-5 L70,0 L65,5" stroke="#666" stroke-width="2"/>
+  </g>
+  
+  <!-- Slow Movement -->
+  <g transform="translate(450,100)">
+    <!-- Standing figure with arms at sides -->
+    <circle cx="0" cy="-50" r="20" fill="#4CAF50"/> <!-- Head -->
+    <line x1="0" y1="-30" x2="0" y2="20" stroke="#4CAF50" stroke-width="4"/> <!-- Body -->
+    <line x1="0" y1="-20" x2="-20" y2="0" stroke="#4CAF50" stroke-width="4"/> <!-- Left arm down -->
+    <line x1="0" y1="-20" x2="20" y2="0" stroke="#4CAF50" stroke-width="4"/> <!-- Right arm down -->
+    <line x1="0" y1="20" x2="-10" y2="50" stroke="#4CAF50" stroke-width="4"/> <!-- Left leg straight -->
+    <line x1="0" y1="20" x2="10" y2="50" stroke="#4CAF50" stroke-width="4"/> <!-- Right leg straight -->
+    <text x="0" y="80" text-anchor="middle" fill="#333" font-size="16">Slow movements</text>
+    <!-- Speed indicator -->
+    <path d="M-70,0 L70,0" stroke="#666" stroke-width="2" stroke-dasharray="10,10"/>
+    <path d="M-65,-5 L-70,0 L-65,5" stroke="#666" stroke-width="2"/>
+    <path d="M65,-5 L70,0 L65,5" stroke="#666" stroke-width="2"/>
+  </g>
+  
+  <!-- Musical notes background -->
+  <g transform="translate(300,250)">
+    <path d="M-20,0 Q-10,-20 0,0 Q10,20 20,0" fill="none" stroke="#666" stroke-width="1"/>
+    <circle cx="-20" cy="0" r="5" fill="#666"/>
+    <circle cx="20" cy="0" r="5" fill="#666"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

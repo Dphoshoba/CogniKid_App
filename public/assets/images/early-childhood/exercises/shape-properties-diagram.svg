@@ -1,0 +1,67 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .shape { stroke: #333; stroke-width: 2; fill: none; }
+      .highlight { stroke: #ff6b6b; stroke-width: 3; }
+      .text { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; }
+      .title { font-size: 18px; font-weight: bold; }
+      .label { font-size: 12px; }
+      .question { font-size: 16px; font-weight: bold; fill: #1976d2; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" class="text title" fill="#333">Shape Properties Quiz</text>
+  
+  <!-- Question -->
+  <text x="200" y="60" class="text question">How many sides does a triangle have?</text>
+  
+  <!-- Triangle with highlighted sides -->
+  <g transform="translate(200, 120)">
+    <polygon points="0,-30 -30,20 30,20" class="shape" fill="#45B7D1" opacity="0.3"/>
+    <polygon points="0,-30 -30,20 30,20" class="highlight"/>
+    
+    <!-- Side labels -->
+    <text x="-15" y="5" class="text label" fill="#ff6b6b">Side 1</text>
+    <text x="15" y="5" class="text label" fill="#ff6b6b">Side 2</text>
+    <text x="0" y="-10" class="text label" fill="#ff6b6b">Side 3</text>
+    
+    <!-- Answer -->
+    <text x="0" y="60" class="text" font-size="16" fill="#2e7d32">Answer: 3 sides</text>
+  </g>
+  
+  <!-- Properties Examples -->
+  <g transform="translate(50, 200)">
+    <rect x="0" y="0" width="100" height="60" fill="#e3f2fd" stroke="#2196f3" stroke-width="1" rx="4"/>
+    <text x="50" y="20" class="text" font-size="12" fill="#1976d2">Circle</text>
+    <text x="50" y="35" class="text label">0 sides</text>
+    <text x="50" y="50" class="text label">0 corners</text>
+    
+    <rect x="120" y="0" width="100" height="60" fill="#e8f5e8" stroke="#4caf50" stroke-width="1" rx="4"/>
+    <text x="170" y="20" class="text" font-size="12" fill="#2e7d32">Square</text>
+    <text x="170" y="35" class="text label">4 sides</text>
+    <text x="170" y="50" class="text label">4 corners</text>
+    
+    <rect x="240" y="0" width="100" height="60" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="4"/>
+    <text x="290" y="20" class="text" font-size="12" fill="#f57c00">Star</text>
+    <text x="290" y="35" class="text label">10 sides</text>
+    <text x="290" y="50" class="text label">5 corners</text>
+  </g>
+  
+  <!-- Learning Tip -->
+  <g transform="translate(20, 280)">
+    <text x="0" y="0" class="text" font-size="12" fill="#666">💡 Count the straight lines to find the number of sides!</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

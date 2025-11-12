@@ -1,0 +1,64 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Game Loop Implementation</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Code Structure & Timing</text>
+
+  <!-- Code Example -->
+  <rect x="50" y="80" width="500" height="350" rx="8" fill="#1e1e1e" stroke="#333" stroke-width="2"/>
+  
+  <!-- Code Content -->
+  <text x="70" y="110" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">// Game Loop Implementation</text>
+  <text x="70" y="130" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">class GameLoop {</text>
+  <text x="70" y="150" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private running = true;</text>
+  <text x="70" y="170" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private lastTime = 0;</text>
+  <text x="70" y="190" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private targetFPS = 60;</text>
+  <text x="70" y="210" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private frameTime = 1000 / this.targetFPS;</text>
+  <text x="70" y="230" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">  </text>
+  <text x="70" y="250" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  start() {</text>
+  <text x="70" y="270" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.gameLoop();</text>
+  <text x="70" y="290" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  }</text>
+  <text x="70" y="310" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">  </text>
+  <text x="70" y="330" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private gameLoop(currentTime: number) {</text>
+  <text x="70" y="350" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    if (!this.running) return;</text>
+  <text x="70" y="370" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">    </text>
+  <text x="70" y="390" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    const deltaTime = currentTime - this.lastTime;</text>
+  <text x="70" y="410" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    </text>
+  <text x="70" y="430" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    if (deltaTime >= this.frameTime) {</text>
+  <text x="70" y="450" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">      this.update(deltaTime);</text>
+  <text x="70" y="470" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">      this.render();</text>
+  <text x="70" y="490" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">      this.lastTime = currentTime;</text>
+  <text x="70" y="510" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    }</text>
+  <text x="70" y="530" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">    </text>
+  <text x="70" y="550" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    requestAnimationFrame((time) => this.gameLoop(time));</text>
+  <text x="70" y="570" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  }</text>
+  <text x="70" y="590" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">  </text>
+  <text x="70" y="610" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private update(deltaTime: number) {</text>
+  <text x="70" y="630" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    // Update game logic, physics, AI</text>
+  <text x="70" y="650" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.player.update(deltaTime);</text>
+  <text x="70" y="670" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.enemies.forEach(enemy => enemy.update(deltaTime));</text>
+  <text x="70" y="690" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.checkCollisions();</text>
+  <text x="70" y="710" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  }</text>
+  <text x="70" y="730" font-family="Courier New" font-size="14" fill="#569cd6" text-anchor="start">  </text>
+  <text x="70" y="750" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  private render() {</text>
+  <text x="70" y="770" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    // Clear screen and draw everything</text>
+  <text x="70" y="790" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);</text>
+  <text x="70" y="810" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.player.draw(this.ctx);</text>
+  <text x="70" y="830" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.enemies.forEach(enemy => enemy.draw(this.ctx));</text>
+  <text x="70" y="850" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">    this.drawUI();</text>
+  <text x="70" y="870" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">  }</text>
+  <text x="70" y="890" font-family="Courier New" font-size="14" fill="#dcdcaa" text-anchor="start">}</text>
+
+  <!-- Key Concepts -->
+  <rect x="50" y="450" width="520" height="40" rx="4" fill="#e8f5e8" stroke="#4caf50" stroke-width="1"/>
+  <text x="300" y="465" font-family="Arial" font-size="12" fill="#4caf50" text-anchor="middle" font-weight="bold">Key Concepts: Delta Time, Frame Rate Control, RequestAnimationFrame</text>
+  <text x="300" y="480" font-family="Arial" font-size="11" fill="#333" text-anchor="middle">Smooth gameplay requires consistent timing and efficient rendering</text>
+</svg>
+
+
+
+
+
+
+
+
+

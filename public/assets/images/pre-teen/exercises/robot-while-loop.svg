@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-label="While loop - repeat until condition is met">
+  <rect width="500" height="500" fill="#F3E5F5"/>
+  <text x="250" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#6A1B9A" text-anchor="middle">While Loop: Repeat Until...</text>
+  
+  <!-- Start -->
+  <ellipse cx="250" cy="90" rx="60" ry="25" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  <text x="250" y="97" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">START</text>
+  
+  <!-- Arrow down -->
+  <path d="M 250 115 L 250 150" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+  
+  <!-- Condition diamond -->
+  <path d="M 250 150 L 340 210 L 250 270 L 160 210 Z" fill="#CE93D8" stroke="#6A1B9A" stroke-width="3"/>
+  <text x="250" y="205" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Still have</text>
+  <text x="250" y="222" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">coins?</text>
+  
+  <!-- TRUE path (right side - loop back) -->
+  <path d="M 340 210 L 400 210 L 400 340 L 250 340" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="370" y="200" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4CAF50">TRUE</text>
+  
+  <rect x="340" y="290" width="120" height="100" fill="#BA68C8" stroke="#6A1B9A" stroke-width="2" rx="8"/>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Insert coin</text>
+  <text x="400" y="345" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Play game</text>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Lose coin</text>
+  
+  <!-- Loop back arrow -->
+  <path d="M 250 340 L 250 210" stroke="#333" stroke-width="3" stroke-dasharray="8,4"/>
+  
+  <!-- FALSE path (down - exit loop) -->
+  <path d="M 250 270 L 250 370" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="325" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#D32F2F">FALSE</text>
+  
+  <!-- End -->
+  <rect x="180" y="370" width="140" height="60" fill="#FF6B9D" stroke="#C2185B" stroke-width="2" rx="8"/>
+  <text x="250" y="395" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Out of coins!</text>
+  <text x="250" y="417" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFF" text-anchor="middle">Stop playing</text>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- Code example -->
+  <rect x="80" y="450" width="340" height="40" fill="#FFF" stroke="#6A1B9A" stroke-width="2" rx="5"/>
+  <text x="250" y="468" font-family="monospace" font-size="12" fill="#333" text-anchor="middle">while (hasCoins) {</text>
+  <text x="250" y="483" font-family="monospace" font-size="12" fill="#333" text-anchor="middle">  playGame();</text>
+  <text x="392" y="483" font-family="monospace" font-size="12" fill="#333">}</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,44 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .letter { font-family: Arial, sans-serif; font-size: 120px; font-weight: bold; fill: #9c27b0; }
+      .letter-small { font-family: Arial, sans-serif; font-size: 40px; font-weight: bold; fill: #6c757d; }
+      .sound { font-family: Arial, sans-serif; font-size: 24px; fill: #1976d2; font-style: italic; }
+      .word { font-family: Arial, sans-serif; font-size: 16px; fill: #333; }
+      .emoji { font-size: 32px; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="200" height="200" fill="#f8f9fa" rx="12"/>
+  
+  <!-- Large Letter D -->
+  <text x="100" y="80" class="letter" text-anchor="middle">D</text>
+  
+  <!-- Small Letter d -->
+  <text x="100" y="120" class="letter-small" text-anchor="middle">d</text>
+  
+  <!-- Sound -->
+  <text x="100" y="140" class="sound" text-anchor="middle">"duh"</text>
+  
+  <!-- Words -->
+  <g transform="translate(20, 160)">
+    <text x="0" y="0" class="emoji">🐶</text>
+    <text x="25" y="0" class="word">Dog</text>
+    
+    <text x="80" y="0" class="emoji">🦆</text>
+    <text x="105" y="0" class="word">Duck</text>
+    
+    <text x="150" y="0" class="emoji">🥁</text>
+    <text x="175" y="0" class="word">Drum</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

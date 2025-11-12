@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" aria-label="Plant growth experiment comparing different conditions">
+  <!-- Background -->
+  <rect width="700" height="450" fill="#E8F5E9"/>
+  
+  <!-- Title -->
+  <text x="350" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2E7D32" text-anchor="middle">Plant Growth Experiment</text>
+  <text x="350" y="58" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">What do plants need to grow?</text>
+  
+  <!-- Experiment table -->
+  <rect x="50" y="350" width="600" height="80" fill="#8D6E63"/>
+  
+  <!-- Plant 1: Ideal conditions (sunlight + water) -->
+  <g>
+    <text x="130" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4CAF50" text-anchor="middle">✓ Healthy!</text>
+    
+    <!-- Sun -->
+    <circle cx="130" cy="130" r="20" fill="#FFD54F"/>
+    <g stroke="#FFD54F" stroke-width="2">
+      <line x1="130" y1="105" x2="130" y2="95"/>
+      <line x1="130" y1="155" x2="130" y2="165"/>
+      <line x1="105" y1="130" x2="95" y2="130"/>
+      <line x1="155" y1="130" x2="165" y2="130"/>
+    </g>
+    <text x="130" y="185" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Sunlight</text>
+    
+    <!-- Pot with thriving plant -->
+    <path d="M 95 320 L 100 350 L 160 350 L 165 320 Z" fill="#D84315"/>
+    <rect x="100" y="350" width="60" height="15" fill="#BF360C"/>
+    <!-- Healthy plant -->
+    <rect x="127" y="250" width="6" height="70" fill="#4CAF50"/>
+    <ellipse cx="115" cy="265" rx="10" ry="8" fill="#66BB6A" transform="rotate(-30 115 265)"/>
+    <ellipse cx="145" cy="260" rx="10" ry="8" fill="#66BB6A" transform="rotate(30 145 260)"/>
+    <ellipse cx="112" cy="285" rx="12" ry="9" fill="#81C784" transform="rotate(-25 112 285)"/>
+    <ellipse cx="148" cy="280" rx="12" ry="9" fill="#81C784" transform="rotate(25 148 280)"/>
+    <!-- Flower -->
+    <circle cx="130" cy="245" r="8" fill="#FFD54F"/>
+    <circle cx="130" cy="233" r="6" fill="#FF6B9D"/>
+    <circle cx="122" cy="241" r="6" fill="#FF6B9D"/>
+    <circle cx="138" cy="241" r="6" fill="#FF6B9D"/>
+    <circle cx="125" cy="249" r="6" fill="#FF6B9D"/>
+    <circle cx="135" cy="249" r="6" fill="#FF6B9D"/>
+    
+    <!-- Water droplets -->
+    <ellipse cx="120" cy="310" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <ellipse cx="140" cy="315" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <text x="130" y="390" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Water</text>
+  </g>
+  
+  <!-- Plant 2: No sunlight (in shadow) -->
+  <g>
+    <text x="300" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FF9800" text-anchor="middle">⚠ Pale</text>
+    
+    <!-- Shadow/box covering -->
+    <rect x="260" y="110" width="80" height="80" fill="#424242" opacity="0.7" rx="5"/>
+    <text x="300" y="155" font-family="Arial, sans-serif" font-size="14" fill="#FFF" text-anchor="middle" font-weight="bold">NO</text>
+    <text x="300" y="172" font-family="Arial, sans-serif" font-size="14" fill="#FFF" text-anchor="middle" font-weight="bold">LIGHT</text>
+    
+    <!-- Pot with pale, weak plant -->
+    <path d="M 265" y="320 L 270 350 L 330 350 L 335 320 Z" fill="#D84315"/>
+    <rect x="270" y="350" width="60" height="15" fill="#BF360C"/>
+    <!-- Pale, leggy plant -->
+    <rect x="297" y="240" width="6" height="80" fill="#C5CAE9"/>
+    <ellipse cx="292" cy="265" rx="8" ry="6" fill="#E8EAF6" transform="rotate(-40 292 265)"/>
+    <ellipse cx="308" cy="260" rx="8" ry="6" fill="#E8EAF6" transform="rotate(40 308 260)"/>
+    <ellipse cx="290" cy="290" rx="7" ry="5" fill="#E8EAF6" transform="rotate(-30 290 290)"/>
+    
+    <!-- Water droplets -->
+    <ellipse cx="290" cy="310" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <ellipse cx="310" cy="315" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <text x="300" y="390" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Water</text>
+  </g>
+  
+  <!-- Plant 3: No water -->
+  <g>
+    <text x="470" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#D32F2F" text-anchor="middle">✗ Wilted!</text>
+    
+    <!-- Sun -->
+    <circle cx="470" cy="130" r="20" fill="#FFD54F"/>
+    <g stroke="#FFD54F" stroke-width="2">
+      <line x1="470" y1="105" x2="470" y2="95"/>
+      <line x1="470" y1="155" x2="470" y2="165"/>
+      <line x1="445" y1="130" x2="435" y2="130"/>
+      <line x1="495" y1="130" x2="505" y2="130"/>
+    </g>
+    <text x="470" y="185" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Sunlight</text>
+    
+    <!-- Pot with wilted plant -->
+    <path d="M 435 320 L 440 350 L 500 350 L 505 320 Z" fill="#D84315"/>
+    <rect x="440" y="350" width="60" height="15" fill="#BF360C"/>
+    <!-- Wilted, drooping plant -->
+    <path d="M 467 320 Q 465 300 462 280 Q 458 260 450 250" stroke="#A1887F" stroke-width="4" fill="none"/>
+    <ellipse cx="445" cy="250" rx="8" ry="6" fill="#D7CCC8" transform="rotate(-60 445 250)"/>
+    <ellipse cx="455" cy="270" rx="7" ry="5" fill="#D7CCC8" transform="rotate(-40 455 270)"/>
+    <ellipse cx="460" cy="290" rx="6" ry="4" fill="#D7CCC8" transform="rotate(-30 460 290)"/>
+    
+    <!-- No water (crossed out) -->
+    <g transform="translate(465, 305)">
+      <ellipse cx="0" cy="0" rx="3" ry="6" fill="#2196F3" opacity="0.3"/>
+      <line x1="-6" y1="-8" x2="6" y2="8" stroke="#D32F2F" stroke-width="3"/>
+    </g>
+    <text x="470" y="390" font-family="Arial, sans-serif" font-size="12" fill="#D32F2F" text-anchor="middle">✗ NO Water</text>
+  </g>
+  
+  <!-- Plant 4: Control - everything but different soil -->
+  <g>
+    <text x="610" y="100" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4CAF50" text-anchor="middle">✓ Growing!</text>
+    
+    <!-- Sun -->
+    <circle cx="610" cy="130" r="20" fill="#FFD54F"/>
+    <text x="610" y="185" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Sunlight</text>
+    
+    <!-- Pot with medium-sized plant -->
+    <path d="M 575 320 L 580 350 L 640 350 L 645 320 Z" fill="#D84315"/>
+    <rect x="580" y="350" width="60" height="15" fill="#BF360C"/>
+    <!-- Medium plant -->
+    <rect x="607" y="270" width="6" height="50" fill="#4CAF50"/>
+    <ellipse cx="598" cy="285" rx="9" ry="7" fill="#66BB6A" transform="rotate(-30 598 285)"/>
+    <ellipse cx="622" cy="282" rx="9" ry="7" fill="#66BB6A" transform="rotate(30 622 282)"/>
+    <ellipse cx="596" cy="300" rx="10" ry="8" fill="#81C784" transform="rotate(-20 596 300)"/>
+    <ellipse cx="624" cy="298" rx="10" ry="8" fill="#81C784" transform="rotate(20 624 298)"/>
+    
+    <!-- Water droplets -->
+    <ellipse cx="600" cy="310" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <ellipse cx="620" cy="315" rx="3" ry="6" fill="#2196F3" opacity="0.7"/>
+    <text x="610" y="390" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">+ Water</text>
+    <text x="610" y="405" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">(Poor soil)</text>
+  </g>
+  
+  <!-- Conclusion box -->
+  <rect x="100" y="415" width="500" height="30" fill="#FFF" stroke="#2E7D32" stroke-width="2" rx="5"/>
+  <text x="350" y="435" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">Plants need BOTH sunlight AND water to grow healthy!</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

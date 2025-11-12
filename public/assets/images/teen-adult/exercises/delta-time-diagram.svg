@@ -1,0 +1,53 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#28a745;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#20c997;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Delta Time Magic</text>
+  
+  <!-- Two devices comparison -->
+  <!-- Fast Device -->
+  <rect x="50" y="60" width="120" height="80" fill="rgba(255,255,255,0.2)" rx="5"/>
+  <text x="110" y="80" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">60 FPS Device</text>
+  <circle cx="80" cy="110" r="8" fill="#28a745"/>
+  <circle cx="100" cy="110" r="8" fill="#28a745"/>
+  <circle cx="120" cy="110" r="8" fill="#28a745"/>
+  <circle cx="140" cy="110" r="8" fill="#28a745"/>
+  <text x="110" y="130" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10">16.67ms per frame</text>
+  
+  <!-- Slow Device -->
+  <rect x="230" y="60" width="120" height="80" fill="rgba(255,255,255,0.2)" rx="5"/>
+  <text x="290" y="80" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">30 FPS Device</text>
+  <circle cx="260" cy="110" r="8" fill="#ffc107"/>
+  <circle cx="280" cy="110" r="8" fill="#ffc107"/>
+  <circle cx="300" cy="110" r="8" fill="#ffc107"/>
+  <circle cx="320" cy="110" r="8" fill="#ffc107"/>
+  <text x="290" y="130" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10">33.33ms per frame</text>
+  
+  <!-- Equal Speed Result -->
+  <rect x="50" y="160" width="300" height="60" fill="rgba(255,255,255,0.2)" rx="5"/>
+  <text x="200" y="180" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Same Speed on Both Devices!</text>
+  <text x="200" y="200" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12">Delta Time = (currentTime - lastTime) / 1000</text>
+  
+  <!-- Formula -->
+  <rect x="20" y="240" width="360" height="50" fill="rgba(0,0,0,0.7)" rx="5"/>
+  <text x="200" y="255" text-anchor="middle" fill="white" font-family="monospace" font-size="12">position += speed * deltaTime</text>
+  <text x="200" y="270" text-anchor="middle" fill="white" font-family="monospace" font-size="12">// Frame-rate independent movement</text>
+  <text x="200" y="285" text-anchor="middle" fill="white" font-family="monospace" font-size="12">// 100 pixels per second on any device</text>
+</svg>
+
+
+
+
+
+
+
+
+

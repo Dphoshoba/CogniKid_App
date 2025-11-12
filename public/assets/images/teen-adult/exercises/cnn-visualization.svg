@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" aria-label="Convolutional Neural Network processing an image">
+  <rect width="700" height="450" fill="#E3F2FD"/>
+  <text x="350" y="35" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#0277BD" text-anchor="middle">Convolutional Neural Network (CNN)</text>
+  <text x="350" y="60" font-family="Arial, sans-serif" font-size="15" fill="#666" text-anchor="middle">How computers "see" images</text>
+  
+  <!-- Input Image -->
+  <g>
+    <text x="80" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4CAF50" text-anchor="middle">Input Image</text>
+    <rect x="30" y="120" width="100" height="100" fill="#FFF" stroke="#4CAF50" stroke-width="3"/>
+    <!-- Simple cat representation -->
+    <circle cx="55" cy="155" r="5" fill="#333"/>
+    <circle cx="105" cy="155" r="5" fill="#333"/>
+    <ellipse cx="80" cy="175" rx="15" ry="10" fill="none" stroke="#333" stroke-width="2"/>
+    <path d="M 50 145 L 45 125 L 55 135" fill="#333"/>
+    <path d="M 110 145 L 115 125 L 105 135" fill="#333"/>
+    <text x="80" y="245" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">28×28 pixels</text>
+  </g>
+  
+  <!-- Convolution Layer -->
+  <g>
+    <text x="220" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FF9800" text-anchor="middle">Convolution</text>
+    <rect x="160" y="120" width="40" height="80" fill="#FFE0B2" stroke="#FF9800" stroke-width="3" rx="3"/>
+    <rect x="180" y="130" width="40" height="80" fill="#FFE0B2" stroke="#FF9800" stroke-width="3" rx="3"/>
+    <rect x="200" y="140" width="40" height="80" fill="#FFE0B2" stroke="#FF9800" stroke-width="3" rx="3"/>
+    <text x="220" y="245" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Feature Maps</text>
+    <text x="220" y="260" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">(Edges, shapes)</text>
+  </g>
+  
+  <!-- Pooling Layer -->
+  <g>
+    <text x="330" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#9C27B0" text-anchor="middle">Pooling</text>
+    <rect x="295" y="130" width="30" height="60" fill="#E1BEE7" stroke="#9C27B0" stroke-width="3" rx="3"/>
+    <rect x="310" y="140" width="30" height="60" fill="#E1BEE7" stroke="#9C27B0" stroke-width="3" rx="3"/>
+    <rect x="325" y="150" width="30" height="60" fill="#E1BEE7" stroke="#9C27B0" stroke-width="3" rx="3"/>
+    <text x="330" y="235" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Reduce size</text>
+    <text x="330" y="250" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">(Keep important)</text>
+  </g>
+  
+  <!-- More Convolution -->
+  <g>
+    <text x="440" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FF9800" text-anchor="middle">More Layers</text>
+    <rect x="405" y="135" width="25" height="50" fill="#FFE0B2" stroke="#FF9800" stroke-width="2" rx="3"/>
+    <rect x="418" y="142" width="25" height="50" fill="#FFE0B2" stroke="#FF9800" stroke-width="2" rx="3"/>
+    <rect x="431" y="149" width="25" height="50" fill="#FFE0B2" stroke="#FF9800" stroke-width="2" rx="3"/>
+    <rect x="444" y="156" width="25" height="50" fill="#FFE0B2" stroke="#FF9800" stroke-width="2" rx="3"/>
+    <text x="440" y="230" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Complex features</text>
+  </g>
+  
+  <!-- Flatten -->
+  <g>
+    <text x="540" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#607D8B" text-anchor="middle">Flatten</text>
+    <rect x="530" y="140" width="20" height="70" fill="#CFD8DC" stroke="#607D8B" stroke-width="2"/>
+    <text x="540" y="230" font-family="Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle">Vector</text>
+  </g>
+  
+  <!-- Fully Connected -->
+  <g>
+    <text x="620" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2196F3" text-anchor="middle">Output</text>
+    <circle cx="620" cy="145" r="15" fill="#64B5F6" stroke="#2196F3" stroke-width="2"/>
+    <circle cx="620" cy="175" r="15" fill="#64B5F6" stroke="#2196F3" stroke-width="2"/>
+    <circle cx="620" cy="205" r="15" fill="#90CAF9" stroke="#2196F3" stroke-width="2"/>
+    <text x="665" y="150" font-family="Arial, sans-serif" font-size="11" fill="#333">Cat 95%</text>
+    <text x="665" y="180" font-family="Arial, sans-serif" font-size="11" fill="#333">Dog 3%</text>
+    <text x="665" y="210" font-family="Arial, sans-serif" font-size="11" fill="#333">Bird 2%</text>
+  </g>
+  
+  <!-- Arrows -->
+  <g stroke="#333" stroke-width="2" fill="none" marker-end="url(#arrowhead)">
+    <path d="M 135 170 L 155 170"/>
+    <path d="M 245 180 L 290 185"/>
+    <path d="M 360 185 L 400 185"/>
+    <path d="M 475 185 L 525 185"/>
+    <path d="M 555 175 L 595 165"/>
+  </g>
+  
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- Explanation box -->
+  <rect x="50" y="300" width="600" height="130" fill="#FFF" stroke="#0277BD" stroke-width="2" rx="8"/>
+  <text x="350" y="325" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0277BD" text-anchor="middle">How CNNs Work:</text>
+  <text x="350" y="350" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">1. Convolution: Extract features (edges, textures, patterns)</text>
+  <text x="350" y="372" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2. Pooling: Reduce size, keep important information</text>
+  <text x="350" y="394" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">3. Repeat: Build up complex features from simple ones</text>
+  <text x="350" y="416" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">4. Classify: Final layers decide what the image shows</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

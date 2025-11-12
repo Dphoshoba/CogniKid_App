@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-label="Basic shapes - circle, square, triangle, rectangle">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#F0F4C3"/>
+  
+  <!-- Title -->
+  <text x="300" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#333" text-anchor="middle">Learn Basic Shapes!</text>
+  
+  <!-- Circle -->
+  <g>
+    <circle cx="150" cy="150" r="70" fill="#FF6B9D" stroke="#D81B60" stroke-width="4"/>
+    <text x="150" y="160" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFF" text-anchor="middle">Circle</text>
+    <text x="150" y="250" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Round and</text>
+    <text x="150" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">smooth!</text>
+    
+    <!-- Examples -->
+    <g transform="translate(150, 290)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Like: ball, sun</text>
+    </g>
+  </g>
+  
+  <!-- Square -->
+  <g>
+    <rect x="380" y="80" width="140" height="140" fill="#4FC3F7" stroke="#0277BD" stroke-width="4" rx="5"/>
+    <text x="450" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFF" text-anchor="middle">Square</text>
+    <text x="450" y="250" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">4 equal sides</text>
+    <text x="450" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">& 4 corners</text>
+    
+    <!-- Corner indicators -->
+    <circle cx="385" cy="85" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="515" cy="85" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="385" cy="215" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="515" cy="215" r="5" fill="#FFF" opacity="0.8"/>
+    
+    <g transform="translate(450, 290)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Like: box, window</text>
+    </g>
+  </g>
+  
+  <!-- Triangle -->
+  <g>
+    <path d="M 150 350 L 220 470 L 80 470 Z" fill="#FFD54F" stroke="#F57C00" stroke-width="4"/>
+    <text x="150" y="435" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Triangle</text>
+    <text x="150" y="365" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">3 sides</text>
+    <text x="150" y="325" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">& 3 corners</text>
+    
+    <!-- Corner indicators -->
+    <circle cx="150" cy="350" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="220" cy="470" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="80" cy="470" r="5" fill="#FFF" opacity="0.8"/>
+    
+    <g transform="translate(150, 490)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Like: pizza slice</text>
+    </g>
+  </g>
+  
+  <!-- Rectangle -->
+  <g>
+    <rect x="330" y="350" width="180" height="120" fill="#AED581" stroke="#558B2F" stroke-width="4" rx="5"/>
+    <text x="420" y="415" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFF" text-anchor="middle">Rectangle</text>
+    <text x="420" y="325" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">2 long sides</text>
+    <text x="420" y="345" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">2 short sides</text>
+    
+    <!-- Corner indicators -->
+    <circle cx="335" cy="355" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="505" cy="355" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="335" cy="465" r="5" fill="#FFF" opacity="0.8"/>
+    <circle cx="505" cy="465" r="5" fill="#FFF" opacity="0.8"/>
+    
+    <g transform="translate(420, 490)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Like: door, book</text>
+    </g>
+  </g>
+  
+  <!-- Fun decorative elements -->
+  <g opacity="0.3">
+    <circle cx="50" cy="80" r="15" fill="#FF6B9D"/>
+    <rect x="540" y="380" width="30" height="30" fill="#4FC3F7" rx="3"/>
+    <path d="M 580 80 L 590 100 L 570 100 Z" fill="#FFD54F"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

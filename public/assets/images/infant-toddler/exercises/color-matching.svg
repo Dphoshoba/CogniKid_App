@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Red Circle -->
+  <circle cx="100" cy="75" r="40" fill="#f44336"/>
+  <text x="100" y="150" text-anchor="middle" fill="#333" font-size="16">Red</text>
+  
+  <!-- Blue Circle -->
+  <circle cx="200" cy="75" r="40" fill="#2196f3"/>
+  <text x="200" y="150" text-anchor="middle" fill="#333" font-size="16">Blue</text>
+  
+  <!-- Yellow Circle -->
+  <circle cx="300" cy="75" r="40" fill="#ffd700"/>
+  <text x="300" y="150" text-anchor="middle" fill="#333" font-size="16">Yellow</text>
+  
+  <!-- Objects -->
+  <g transform="translate(75,200)">
+    <rect width="50" height="50" fill="#f44336"/>
+    <text x="25" y="70" text-anchor="middle" fill="#333" font-size="14">Apple</text>
+  </g>
+  
+  <g transform="translate(175,200)">
+    <rect width="50" height="50" fill="#2196f3"/>
+    <text x="25" y="70" text-anchor="middle" fill="#333" font-size="14">Sky</text>
+  </g>
+  
+  <g transform="translate(275,200)">
+    <rect width="50" height="50" fill="#ffd700"/>
+    <text x="25" y="70" text-anchor="middle" fill="#333" font-size="14">Sun</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

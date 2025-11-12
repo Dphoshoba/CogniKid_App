@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Metal Spoon -->
+  <g transform="translate(100,100)">
+    <!-- Handle -->
+    <rect x="-10" y="-60" width="20" height="80" rx="5" fill="#c0c0c0"/>
+    <!-- Bowl -->
+    <ellipse cx="0" cy="30" rx="25" ry="15" fill="#c0c0c0"/>
+    <!-- Shine -->
+    <line x1="-5" y1="-50" x2="5" y2="-50" stroke="white" stroke-width="2"/>
+    <ellipse cx="5" cy="30" rx="5" ry="3" fill="white" opacity="0.5"/>
+    <!-- Cold indicator -->
+    <path d="M30,-20 Q40,-30 50,-20 L40,0 Z" fill="#87ceeb" opacity="0.7"/>
+    <text x="0" y="70" text-anchor="middle" fill="#333" font-size="16">Metal spoon</text>
+  </g>
+  
+  <!-- Wooden Spoon -->
+  <g transform="translate(300,100)">
+    <!-- Handle -->
+    <rect x="-10" y="-60" width="20" height="80" rx="5" fill="#cd853f"/>
+    <!-- Bowl -->
+    <ellipse cx="0" cy="30" rx="25" ry="15" fill="#cd853f"/>
+    <!-- Wood grain -->
+    <path d="M-8,-55 Q-5,-45 -8,-35" fill="none" stroke="#8b4513" stroke-width="1" opacity="0.5"/>
+    <path d="M8,-50 Q5,-40 8,-30" fill="none" stroke="#8b4513" stroke-width="1" opacity="0.5"/>
+    <text x="0" y="70" text-anchor="middle" fill="#333" font-size="16">Wooden spoon</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

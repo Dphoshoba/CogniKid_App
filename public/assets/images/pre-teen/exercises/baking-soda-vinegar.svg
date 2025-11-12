@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-label="Baking soda and vinegar chemical reaction experiment">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#E8EAF6"/>
+  
+  <!-- Title -->
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#3F51B5" text-anchor="middle">Baking Soda + Vinegar Reaction!</text>
+  
+  <!-- Lab table -->
+  <rect x="50" y="350" width="500" height="120" fill="#8D6E63"/>
+  <rect x="50" y="350" width="500" height="15" fill="#6D4C41"/>
+  
+  <!-- Before (left side) -->
+  <g>
+    <text x="150" y="80" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#555" text-anchor="middle">BEFORE</text>
+    
+    <!-- Baking soda box -->
+    <rect x="80" y="150" width="80" height="100" fill="#FFE082" stroke="#F57C00" stroke-width="3" rx="5"/>
+    <text x="120" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#E65100" text-anchor="middle">Baking</text>
+    <text x="120" y="210" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#E65100" text-anchor="middle">Soda</text>
+    <text x="120" y="235" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#E65100" text-anchor="middle">NaHCO₃</text>
+    
+    <!-- Vinegar bottle -->
+    <g transform="translate(190, 150)">
+      <rect x="10" y="40" width="40" height="80" fill="#A1887F" rx="3"/>
+      <rect x="15" y="45" width="30" height="70" fill="#C2B280"/>
+      <rect x="20" y="30" width="20" height="15" fill="#8D6E63"/>
+      <ellipse cx="30" cy="30" rx="10" ry="4" fill="#6D4C41"/>
+      <text x="30" y="95" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#5D4037" text-anchor="middle">VINEGAR</text>
+      <text x="30" y="108" font-family="Arial, sans-serif" font-size="8" fill="#5D4037" text-anchor="middle">CH₃COOH</text>
+    </g>
+    
+    <text x="150" y="280" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Separate = No Reaction</text>
+  </g>
+  
+  <!-- Plus sign -->
+  <text x="300" y="220" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#4CAF50" text-anchor="middle">+</text>
+  
+  <!-- After (right side) -->
+  <g>
+    <text x="450" y="80" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#555" text-anchor="middle">AFTER (Mixed!)</text>
+    
+    <!-- Flask with bubbling reaction -->
+    <g transform="translate(400, 120)">
+      <!-- Flask body -->
+      <path d="M 30 80 L 30 40 L 40 20 L 40 0 L 60 0 L 60 20 L 70 40 L 70 80 Q 70 110 50 110 Q 30 110 30 80" 
+            fill="#E3F2FD" stroke="#1976D2" stroke-width="3"/>
+      
+      <!-- Liquid -->
+      <path d="M 32 90 Q 32 105 50 105 Q 68 105 68 90 L 68 70 L 32 70 Z" fill="#81C784"/>
+      
+      <!-- Bubbles rising -->
+      <circle cx="45" cy="85" r="4" fill="#FFF" opacity="0.7"/>
+      <circle cx="55" cy="80" r="5" fill="#FFF" opacity="0.7"/>
+      <circle cx="50" cy="65" r="3" fill="#FFF" opacity="0.6"/>
+      <circle cx="42" cy="58" r="4" fill="#FFF" opacity="0.6"/>
+      <circle cx="58" cy="55" r="3" fill="#FFF" opacity="0.5"/>
+      <circle cx="48" cy="48" r="5" fill="#FFF" opacity="0.5"/>
+      <circle cx="52" cy="35" r="4" fill="#FFF" opacity="0.4"/>
+      <circle cx="45" cy="28" r="3" fill="#FFF" opacity="0.3"/>
+      
+      <!-- Foam overflowing -->
+      <ellipse cx="50" cy="5" rx="25" ry="15" fill="#E8F5E9" opacity="0.8"/>
+      <ellipse cx="45" cy="-5" rx="20" ry="12" fill="#E8F5E9" opacity="0.7"/>
+      <ellipse cx="55" cy="-8" rx="18" ry="10" fill="#E8F5E9" opacity="0.6"/>
+    </g>
+    
+    <text x="450" y="260" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Fizzing! Bubbles!</text>
+    <text x="450" y="280" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4CAF50" text-anchor="middle">CO₂ Gas Released!</text>
+  </g>
+  
+  <!-- Explanation box -->
+  <g transform="translate(100, 320)">
+    <rect x="0" y="0" width="400" height="110" fill="#FFF" stroke="#3F51B5" stroke-width="2" rx="8"/>
+    <text x="200" y="25" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#3F51B5" text-anchor="middle">What's Happening?</text>
+    <text x="200" y="50" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">The acid (vinegar) reacts with the base (baking soda)</text>
+    <text x="200" y="70" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">to create carbon dioxide gas (CO₂), which makes</text>
+    <text x="200" y="90" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">all those bubbles! This is called an acid-base reaction.</text>
+  </g>
+  
+  <!-- Warning icon -->
+  <g transform="translate(530, 390)">
+    <path d="M 0 -20 L 20 20 L -20 20 Z" fill="#FFC107" stroke="#F57C00" stroke-width="2"/>
+    <text x="0" y="8" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333" text-anchor="middle">!</text>
+    <text x="0" y="45" font-family="Arial, sans-serif" font-size="10" fill="#666" text-anchor="middle">Adult</text>
+    <text x="0" y="57" font-family="Arial, sans-serif" font-size="10" fill="#666" text-anchor="middle">supervision</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

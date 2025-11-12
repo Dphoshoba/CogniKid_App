@@ -1,0 +1,37 @@
+{
+  "cat": {
+    "url": "/assets/sounds/early-childhood/exercises/cat-meow.mp3",
+    "description": "Cat meowing"
+  },
+  "dog": {
+    "url": "/assets/sounds/early-childhood/exercises/dog-bark.mp3",
+    "description": "Dog barking"
+  },
+  "bird": {
+    "url": "/assets/sounds/early-childhood/exercises/bird-chirp.mp3",
+    "description": "Bird chirping"
+  },
+  "cow": {
+    "url": "/assets/sounds/early-childhood/exercises/cow-moo.mp3",
+    "description": "Cow mooing"
+  },
+  "sheep": {
+    "url": "/assets/sounds/early-childhood/exercises/sheep-baa.mp3",
+    "description": "Sheep bleating"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

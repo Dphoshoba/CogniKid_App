@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Happy Face -->
+    <g transform="translate(50, 50)">
+        <circle cx="50" cy="50" r="40" fill="#FFD7B5" stroke="#333" stroke-width="2"/>
+        <circle cx="35" cy="40" r="5" fill="#333"/> <!-- Left eye -->
+        <circle cx="65" cy="40" r="5" fill="#333"/> <!-- Right eye -->
+        <path d="M 30 60 Q 50 80 70 60" fill="none" stroke="#333" stroke-width="2"/> <!-- Smile -->
+        <text x="100" y="60" font-size="20" fill="#333">Happy</text>
+    </g>
+    
+    <!-- Sad Face -->
+    <g transform="translate(50, 150)">
+        <circle cx="50" cy="50" r="40" fill="#FFD7B5" stroke="#333" stroke-width="2"/>
+        <circle cx="35" cy="40" r="5" fill="#333"/>
+        <circle cx="65" cy="40" r="5" fill="#333"/>
+        <path d="M 30 70 Q 50 50 70 70" fill="none" stroke="#333" stroke-width="2"/> <!-- Frown -->
+        <text x="100" y="60" font-size="20" fill="#333">Sad</text>
+    </g>
+    
+    <!-- Surprised Face -->
+    <g transform="translate(50, 250)">
+        <circle cx="50" cy="50" r="40" fill="#FFD7B5" stroke="#333" stroke-width="2"/>
+        <circle cx="35" cy="40" r="6" fill="#333"/>
+        <circle cx="65" cy="40" r="6" fill="#333"/>
+        <circle cx="50" cy="65" r="10" fill="none" stroke="#333" stroke-width="2"/> <!-- Open mouth -->
+        <text x="100" y="60" font-size="20" fill="#333">Surprised</text>
+    </g>
+    
+    <!-- Excited Face -->
+    <g transform="translate(250, 50)">
+        <circle cx="50" cy="50" r="40" fill="#FFD7B5" stroke="#333" stroke-width="2"/>
+        <path d="M 35 35 L 45 45 M 35 45 L 45 35" stroke="#333" stroke-width="2"/> <!-- Left sparkly eye -->
+        <path d="M 65 35 L 75 45 M 65 45 L 75 35" stroke="#333" stroke-width="2"/> <!-- Right sparkly eye -->
+        <path d="M 30 60 Q 50 85 70 60" fill="none" stroke="#333" stroke-width="2"/> <!-- Big smile -->
+        <text x="100" y="60" font-size="20" fill="#333">Excited</text>
+    </g>
+    
+    <!-- Sleepy Face -->
+    <g transform="translate(250, 150)">
+        <circle cx="50" cy="50" r="40" fill="#FFD7B5" stroke="#333" stroke-width="2"/>
+        <path d="M 30 40 Q 35 35 40 40" fill="none" stroke="#333" stroke-width="2"/> <!-- Left closed eye -->
+        <path d="M 60 40 Q 65 35 70 40" fill="none" stroke="#333" stroke-width="2"/> <!-- Right closed eye -->
+        <path d="M 40 65 Q 50 70 60 65" fill="none" stroke="#333" stroke-width="2"/> <!-- Gentle smile -->
+        <text x="100" y="60" font-size="20" fill="#333">Sleepy</text>
+    </g>
+</svg>
+
+
+
+
+
+

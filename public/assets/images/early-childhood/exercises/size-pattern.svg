@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" aria-label="Size pattern - big and small objects">
+  <!-- Background -->
+  <rect width="700" height="400" fill="#F3E5F5"/>
+  
+  <!-- Title -->
+  <text x="350" y="40" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#6A1B9A" text-anchor="middle">Big and Small Patterns!</text>
+  
+  <!-- Pattern 1: Big, Small, Big, Small, ? -->
+  <g transform="translate(100, 120)">
+    <text x="200" y="-25" font-family="Arial, sans-serif" font-size="18" fill="#555" text-anchor="middle">Pattern: Big, Small, Big, Small, ___?</text>
+    
+    <!-- Big circle -->
+    <circle cx="40" cy="40" r="35" fill="#9C27B0" stroke="#6A1B9A" stroke-width="3"/>
+    <text x="40" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">BIG</text>
+    
+    <!-- Small circle -->
+    <circle cx="130" cy="50" r="20" fill="#BA68C8" stroke="#7B1FA2" stroke-width="3"/>
+    <text x="130" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Big circle -->
+    <circle cx="210" cy="40" r="35" fill="#9C27B0" stroke="#6A1B9A" stroke-width="3"/>
+    <text x="210" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">BIG</text>
+    
+    <!-- Small circle -->
+    <circle cx="300" cy="50" r="20" fill="#BA68C8" stroke="#7B1FA2" stroke-width="3"/>
+    <text x="300" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Question -->
+    <circle cx="380" cy="45" r="30" fill="#FFF" stroke="#333" stroke-width="3" stroke-dasharray="5,5"/>
+    <text x="380" y="55" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#666" text-anchor="middle">?</text>
+    
+    <!-- Answer -->
+    <circle cx="470" cy="40" r="33" fill="#9C27B0" stroke="#6A1B9A" stroke-width="2" opacity="0.3"/>
+    <text x="470" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4CAF50" text-anchor="middle">Answer!</text>
+  </g>
+  
+  <!-- Pattern 2: Small, Small, Big, Small, Small, Big, ? -->
+  <g transform="translate(80, 260)">
+    <text x="250" y="-25" font-family="Arial, sans-serif" font-size="18" fill="#555" text-anchor="middle">Pattern: Small, Small, Big, Small, Small, Big, ___?</text>
+    
+    <!-- Small star -->
+    <path d="M 40 25 L 42 32 L 49 32 L 43 37 L 45 44 L 40 39 L 35 44 L 37 37 L 31 32 L 38 32 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="40" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Small star -->
+    <path d="M 90 25 L 92 32 L 99 32 L 93 37 L 95 44 L 90 39 L 85 44 L 87 37 L 81 32 L 88 32 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="90" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Big star -->
+    <path d="M 150 10 L 155 25 L 170 25 L 158 34 L 163 49 L 150 40 L 137 49 L 142 34 L 130 25 L 145 25 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="150" y="65" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">BIG</text>
+    
+    <!-- Small star -->
+    <path d="M 220 25 L 222 32 L 229 32 L 223 37 L 225 44 L 220 39 L 215 44 L 217 37 L 211 32 L 218 32 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="220" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Small star -->
+    <path d="M 270 25 L 272 32 L 279 32 L 273 37 L 275 44 L 270 39 L 265 44 L 267 37 L 261 32 L 268 32 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="270" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#555" text-anchor="middle">small</text>
+    
+    <!-- Big star -->
+    <path d="M 330 10 L 335 25 L 350 25 L 338 34 L 343 49 L 330 40 L 317 49 L 322 34 L 310 25 L 325 25 Z" fill="#FF9800" stroke="#E65100" stroke-width="2"/>
+    <text x="330" y="65" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#555" text-anchor="middle">BIG</text>
+    
+    <!-- Question -->
+    <path d="M 410 20 L 418 35 L 435 35 L 421 46 L 429 61 L 410 50 L 391 61 L 399 46 L 385 35 L 402 35 Z" 
+          fill="#FFF" stroke="#333" stroke-width="3" stroke-dasharray="5,5"/>
+    <text x="410" y="45" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#666" text-anchor="middle">?</text>
+    
+    <!-- Answer -->
+    <path d="M 510 25 L 512 32 L 519 32 L 513 37 L 515 44 L 510 39 L 505 44 L 507 37 L 501 32 L 508 32 Z" 
+          fill="#FF9800" stroke="#E65100" stroke-width="2" opacity="0.3"/>
+    <text x="510" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4CAF50" text-anchor="middle">Answer!</text>
+  </g>
+  
+  <!-- Decorative size comparison -->
+  <g transform="translate(600, 120)" opacity="0.2">
+    <circle cx="0" cy="0" r="40" fill="#9C27B0"/>
+    <circle cx="0" cy="80" r="20" fill="#BA68C8"/>
+    <text x="0" y="120" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">Size!</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

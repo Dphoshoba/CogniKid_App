@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-label="Excited child jumping with joy">
+  <defs>
+    <radialGradient id="excitedGradient">
+      <stop offset="0%" style="stop-color:#FFE082;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB300;stop-opacity:1" />
+    </radialGradient>
+    
+    <style>
+      @keyframes jump {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+      }
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .jumping { animation: jump 0.8s ease-in-out infinite; }
+      .sparkle { animation: starTwinkle 1s ease-in-out infinite; }
+    </style>
+  </defs>
+  
+  <!-- Exciting background -->
+  <rect width="400" height="400" fill="#FFF9E6"/>
+  
+  <!-- Excitement bursts -->
+  <g class="sparkle" opacity="0.7">
+    <circle cx="80" cy="100" r="8" fill="#FFD700"/>
+    <circle cx="320" cy="120" r="10" fill="#FF69B4"/>
+    <circle cx="350" cy="280" r="7" fill="#00CED1"/>
+    <circle cx="60" cy="300" r="9" fill="#FF6347"/>
+  </g>
+  
+  <!-- Stars -->
+  <g fill="#FFD700" opacity="0.8">
+    <path class="sparkle" d="M 100 80 L 103 88 L 111 88 L 105 93 L 108 101 L 100 96 L 92 101 L 95 93 L 89 88 L 97 88 Z"/>
+    <path d="M 310 90 L 313 98 L 321 98 L 315 103 L 318 111 L 310 106 L 302 111 L 305 103 L 299 98 L 307 98 Z"/>
+    <path class="sparkle" d="M 340 250 L 343 258 L 351 258 L 345 263 L 348 271 L 340 266 L 332 271 L 335 263 L 329 258 L 337 258 Z"/>
+    <path d="M 70 270 L 73 278 L 81 278 L 75 283 L 78 291 L 70 286 L 62 291 L 65 283 L 59 278 L 67 278 Z"/>
+  </g>
+  
+  <!-- Jumping child -->
+  <g class="jumping">
+    <!-- Motion lines -->
+    <g opacity="0.4">
+      <line x1="140" y1="320" x2="120" y2="330" stroke="#FFB300" stroke-width="3" stroke-linecap="round"/>
+      <line x1="260" y1="320" x2="280" y2="330" stroke="#FFB300" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Left leg -->
+    <rect x="165" y="280" width="20" height="50" fill="#4FC3F7" rx="10"/>
+    <ellipse cx="175" cy="335" rx="18" ry="10" fill="#1976D2"/>
+    
+    <!-- Right leg -->
+    <rect x="215" y="280" width="20" height="50" fill="#4FC3F7" rx="10"/>
+    <ellipse cx="225" cy="335" rx="18" ry="10" fill="#1976D2"/>
+    
+    <!-- Body -->
+    <ellipse cx="200" cy="235" rx="45" ry="55" fill="#FF6B9D"/>
+    
+    <!-- Left arm (raised up) -->
+    <rect x="145" y="210" width="18" height="45" fill="#FFE082" rx="9" transform="rotate(-45 154 232)"/>
+    <circle cx="140" cy="195" r="12" fill="#FFDAB9"/>
+    
+    <!-- Right arm (raised up) -->
+    <rect x="237" y="210" width="18" height="45" fill="#FFE082" rx="9" transform="rotate(45 246 232)"/>
+    <circle cx="260" cy="195" r="12" fill="#FFDAB9"/>
+    
+    <!-- Head -->
+    <circle cx="200" cy="180" r="40" fill="url(#excitedGradient)"/>
+    
+    <!-- Hair (bouncy) -->
+    <path d="M 165 165 Q 160 155 165 145 Q 180 150 185 140 Q 200 145 200 135 Q 215 145 220 140 Q 235 145 235 155 Q 240 160 235 165" 
+          fill="#8B4513" stroke="#654321" stroke-width="2"/>
+    
+    <!-- Wide excited eyes -->
+    <g>
+      <!-- Left eye -->
+      <circle cx="185" cy="175" r="10" fill="#FFF"/>
+      <circle cx="185" cy="175" r="7" fill="#333"/>
+      <circle cx="187" cy="172" r="3" fill="#FFF"/>
+      
+      <!-- Right eye -->
+      <circle cx="215" cy="175" r="10" fill="#FFF"/>
+      <circle cx="215" cy="175" r="7" fill="#333"/>
+      <circle cx="217" cy="172" r="3" fill="#FFF"/>
+    </g>
+    
+    <!-- Excited raised eyebrows -->
+    <path d="M 170 160 Q 180 155 190 160" stroke="#654321" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 210 160 Q 220 155 230 160" stroke="#654321" stroke-width="3" fill="none" stroke-linecap="round"/>
+    
+    <!-- Big open mouth (excited shout) -->
+    <ellipse cx="200" cy="195" rx="12" ry="15" fill="#D32F2F"/>
+    <path d="M 188 190 Q 200 185 212 190" fill="#FF6B6B"/>
+    
+    <!-- Rosy excited cheeks -->
+    <ellipse cx="165" cy="185" rx="15" ry="10" fill="#FF69B4" opacity="0.5"/>
+    <ellipse cx="235" cy="185" rx="15" ry="10" fill="#FF69B4" opacity="0.5"/>
+  </g>
+  
+  <!-- Exclamation marks -->
+  <g fill="#FF6347" font-family="Arial, sans-serif" font-size="36" font-weight="bold">
+    <text x="120" y="180" opacity="0.7">!</text>
+    <text x="280" y="200" opacity="0.8">!</text>
+  </g>
+  
+  <!-- Text label -->
+  <text x="200" y="375" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#FF6347" text-anchor="middle">EXCITED!</text>
+  
+  <!-- Energy bursts around -->
+  <g stroke="#FFB300" stroke-width="3" fill="none" opacity="0.6">
+    <path d="M 90 200 L 110 200"/>
+    <path d="M 95 210 L 108 215"/>
+    <path d="M 290 200 L 310 200"/>
+    <path d="M 292 215 L 305 210"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

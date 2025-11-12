@@ -1,0 +1,81 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="500" height="500" fill="#ffffff"/>
+  <text x="250" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Asynchronous JavaScript</text>
+  <text x="250" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Promises, Async/Await, and API Calls</text>
+
+  <!-- Callback Hell -->
+  <rect x="20" y="80" width="220" height="100" rx="8" fill="#ffebee" stroke="#f44336" stroke-width="2"/>
+  <text x="130" y="100" font-family="Arial" font-size="14" fill="#f44336" text-anchor="middle" font-weight="bold">Callback Hell (Old Way)</text>
+  <text x="30" y="120" font-family="Courier New" font-size="10" fill="#333333">getData(function(data) {</text>
+  <text x="40" y="135" font-family="Courier New" font-size="10" fill="#333333">processData(data, function(result) {</text>
+  <text x="50" y="150" font-family="Courier New" font-size="10" fill="#333333">saveData(result, function() {</text>
+  <text x="60" y="165" font-family="Courier New" font-size="10" fill="#333333">console.log("Done!");</text>
+
+  <!-- Promises -->
+  <rect x="260" y="80" width="220" height="100" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="370" y="100" font-family="Arial" font-size="14" fill="#4caf50" text-anchor="middle" font-weight="bold">Promises (Better)</text>
+  <text x="270" y="120" font-family="Courier New" font-size="10" fill="#333333">getData()</text>
+  <text x="270" y="135" font-family="Courier New" font-size="10" fill="#333333">.then(data => processData(data))</text>
+  <text x="270" y="150" font-family="Courier New" font-size="10" fill="#333333">.then(result => saveData(result))</text>
+  <text x="270" y="165" font-family="Courier New" font-size="10" fill="#333333">.then(() => console.log("Done!"))</text>
+
+  <!-- Async/Await -->
+  <rect x="20" y="200" width="220" height="100" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="130" y="220" font-family="Arial" font-size="14" fill="#2196f3" text-anchor="middle" font-weight="bold">Async/Await (Best)</text>
+  <text x="30" y="240" font-family="Courier New" font-size="10" fill="#333333">async function processAll() {</text>
+  <text x="40" y="255" font-family="Courier New" font-size="10" fill="#333333">const data = await getData();</text>
+  <text x="40" y="270" font-family="Courier New" font-size="10" fill="#333333">const result = await processData(data);</text>
+  <text x="40" y="285" font-family="Courier New" font-size="10" fill="#333333">await saveData(result);</text>
+
+  <!-- Fetch API -->
+  <rect x="260" y="200" width="220" height="100" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="370" y="220" font-family="Arial" font-size="14" fill="#ff9800" text-anchor="middle" font-weight="bold">Fetch API</text>
+  <text x="270" y="240" font-family="Courier New" font-size="10" fill="#333333">fetch('/api/users')</text>
+  <text x="270" y="255" font-family="Courier New" font-size="10" fill="#333333">.then(response => response.json())</text>
+  <text x="270" y="270" font-family="Courier New" font-size="10" fill="#333333">.then(data => console.log(data))</text>
+  <text x="270" y="285" font-family="Courier New" font-size="10" fill="#333333">.catch(error => console.error(error))</text>
+
+  <!-- Promise States -->
+  <rect x="20" y="320" width="220" height="120" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="130" y="340" font-family="Arial" font-size="14" fill="#9c27b0" text-anchor="middle" font-weight="bold">Promise States</text>
+  <circle cx="50" cy="360" r="15" fill="#ffc107" stroke="#333" stroke-width="2"/>
+  <text x="50" y="365" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">P</text>
+  <text x="75" y="365" font-family="Arial" font-size="12" fill="#333">Pending</text>
+  
+  <circle cx="50" cy="385" r="15" fill="#4caf50" stroke="#333" stroke-width="2"/>
+  <text x="50" y="390" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">F</text>
+  <text x="75" y="390" font-family="Arial" font-size="12" fill="#333">Fulfilled</text>
+  
+  <circle cx="50" cy="410" r="15" fill="#f44336" stroke="#333" stroke-width="2"/>
+  <text x="50" y="415" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">R</text>
+  <text x="75" y="415" font-family="Arial" font-size="12" fill="#333">Rejected</text>
+
+  <!-- Error Handling -->
+  <rect x="260" y="320" width="220" height="120" rx="8" fill="#e0f2f1" stroke="#009688" stroke-width="2"/>
+  <text x="370" y="340" font-family="Arial" font-size="14" fill="#009688" text-anchor="middle" font-weight="bold">Error Handling</text>
+  <text x="270" y="360" font-family="Courier New" font-size="10" fill="#333333">try {</text>
+  <text x="280" y="375" font-family="Courier New" font-size="10" fill="#333333">const data = await fetch('/api');</text>
+  <text x="280" y="390" font-family="Courier New" font-size="10" fill="#333333">const result = await data.json();</text>
+  <text x="270" y="405" font-family="Courier New" font-size="10" fill="#333333">} catch (error) {</text>
+  <text x="280" y="420" font-family="Courier New" font-size="10" fill="#333333">console.error('Error:', error);</text>
+
+  <!-- Arrows showing progression -->
+  <path d="M240 130 L260 130" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M130 180 L130 200" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M370 180 L370 200" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

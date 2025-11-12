@@ -1,0 +1,124 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    Viral Content Analysis Framework
+  </text>
+  
+  <!-- MrBeast Case Study -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="200" height="120" fill="white" stroke="#dc3545" stroke-width="2" rx="8"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc3545">MrBeast</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#666">"I Gave $1M To Random People"</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333">Hook: Pattern Interrupt</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#333">Structure: Extreme Generosity</text>
+    <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333">Visual: High Production Value</text>
+    <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#333">Result: 200M+ Views</text>
+    <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#28a745">Key: Authentic Generosity</text>
+  </g>
+  
+  <!-- Charli D'Amelio Case Study -->
+  <g transform="translate(300, 60)">
+    <rect x="0" y="0" width="200" height="120" fill="white" stroke="#17a2b8" stroke-width="2" rx="8"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#17a2b8">Charli D'Amelio</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#666">Dance Trends & Challenges</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333">Hook: Simple Moves</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#333">Structure: Repeatable</text>
+    <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333">Visual: Clean, Bright</text>
+    <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#333">Result: 150M+ Followers</text>
+    <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#28a745">Key: Community-Driven</text>
+  </g>
+  
+  <!-- Gary Vaynerchuk Case Study -->
+  <g transform="translate(50, 200)">
+    <rect x="0" y="0" width="200" height="120" fill="white" stroke="#6f42c1" stroke-width="2" rx="8"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6f42c1">Gary Vaynerchuk</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#666">"Document, Don't Create"</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333">Hook: Behind-the-Scenes</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#333">Structure: Authentic</text>
+    <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333">Visual: Raw, Real</text>
+    <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#333">Result: 10M+ Followers</text>
+    <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#28a745">Key: Authenticity</text>
+  </g>
+  
+  <!-- Casey Neistat Case Study -->
+  <g transform="translate(300, 200)">
+    <rect x="0" y="0" width="200" height="120" fill="white" stroke="#fd7e14" stroke-width="2" rx="8"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fd7e14">Casey Neistat</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#666">Cinematic Storytelling</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="9" fill="#333">Hook: Dynamic Camera</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="9" fill="#333">Structure: Personal Narrative</text>
+    <text x="10" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333">Visual: High Production</text>
+    <text x="10" y="95" font-family="Arial, sans-serif" font-size="9" fill="#333">Result: 12M+ Subscribers</text>
+    <text x="10" y="110" font-family="Arial, sans-serif" font-size="9" fill="#28a745">Key: Cinematic Quality</text>
+  </g>
+  
+  <!-- Viral Formula -->
+  <g transform="translate(50, 340)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">The Viral Formula:</text>
+    
+    <g transform="translate(0, 25)">
+      <circle cx="10" cy="10" r="8" fill="#dc3545"/>
+      <text x="25" y="15" font-family="Arial, sans-serif" font-size="12" fill="#333">Hook (0-3 sec): Stop the scroll</text>
+    </g>
+    
+    <g transform="translate(0, 45)">
+      <circle cx="10" cy="10" r="8" fill="#ffc107"/>
+      <text x="25" y="15" font-family="Arial, sans-serif" font-size="12" fill="#333">Context (3-15 sec): Set up the story</text>
+    </g>
+    
+    <g transform="translate(0, 65)">
+      <circle cx="10" cy="10" r="8" fill="#28a745"/>
+      <text x="25" y="15" font-family="Arial, sans-serif" font-size="12" fill="#333">Content (15-90 sec): Deliver value</text>
+    </g>
+    
+    <g transform="translate(0, 85)">
+      <circle cx="10" cy="10" r="8" fill="#007bff"/>
+      <text x="25" y="15" font-family="Arial, sans-serif" font-size="12" fill="#333">Payoff (last 10 sec): Satisfying conclusion</text>
+    </g>
+  </g>
+  
+  <!-- Success Metrics -->
+  <g transform="translate(350, 340)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Success Metrics:</text>
+    
+    <g transform="translate(0, 25)">
+      <rect x="0" y="0" width="12" height="12" fill="#dc3545"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">CTR: 8-15% (Click-Through Rate)</text>
+    </g>
+    
+    <g transform="translate(0, 45)">
+      <rect x="0" y="0" width="12" height="12" fill="#28a745"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Retention: 60%+ (Audience Retention)</text>
+    </g>
+    
+    <g transform="translate(0, 65)">
+      <rect x="0" y="0" width="12" height="12" fill="#007bff"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Engagement: 5%+ (Likes/Comments)</text>
+    </g>
+    
+    <g transform="translate(0, 85)">
+      <rect x="0" y="0" width="12" height="12" fill="#6f42c1"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Watch Time: 70%+ (Average View Duration)</text>
+    </g>
+  </g>
+  
+  <!-- Key Insight -->
+  <g transform="translate(50, 450)">
+    <rect x="0" y="0" width="500" height="30" fill="#e7f3ff" stroke="#007bff" stroke-width="1" rx="4"/>
+    <text x="10" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#007bff">
+      Key Insight: Authenticity + Value + Consistency = Viral Success
+    </text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

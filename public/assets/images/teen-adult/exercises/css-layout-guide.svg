@@ -1,0 +1,102 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    CSS Layout Systems Guide
+  </text>
+  
+  <!-- Flexbox Example -->
+  <g transform="translate(50, 60)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Flexbox Layout</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666">display: flex; flex-direction: row;</text>
+    
+    <!-- Flex Container -->
+    <rect x="0" y="30" width="500" height="80" fill="#e3f2fd" stroke="#2196f3" stroke-width="2" rx="4"/>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="12" fill="#1976d2">Flex Container</text>
+    
+    <!-- Flex Items -->
+    <rect x="20" y="60" width="80" height="40" fill="#bbdefb" stroke="#1976d2" stroke-width="1" rx="2"/>
+    <text x="30" y="85" font-family="Arial, sans-serif" font-size="10" fill="#0d47a1">Item 1</text>
+    
+    <rect x="120" y="60" width="80" height="40" fill="#bbdefb" stroke="#1976d2" stroke-width="1" rx="2"/>
+    <text x="130" y="85" font-family="Arial, sans-serif" font-size="10" fill="#0d47a1">Item 2</text>
+    
+    <rect x="220" y="60" width="80" height="40" fill="#bbdefb" stroke="#1976d2" stroke-width="1" rx="2"/>
+    <text x="230" y="85" font-family="Arial, sans-serif" font-size="10" fill="#0d47a1">Item 3</text>
+  </g>
+  
+  <!-- CSS Grid Example -->
+  <g transform="translate(50, 180)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">CSS Grid Layout</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666">display: grid; grid-template-columns: 1fr 2fr 1fr;</text>
+    
+    <!-- Grid Container -->
+    <rect x="0" y="30" width="500" height="120" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2" rx="4"/>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="12" fill="#7b1fa2">Grid Container</text>
+    
+    <!-- Grid Items -->
+    <rect x="20" y="60" width="140" height="40" fill="#e1bee7" stroke="#7b1fa2" stroke-width="1" rx="2"/>
+    <text x="70" y="85" font-family="Arial, sans-serif" font-size="10" fill="#4a148c">Header</text>
+    
+    <rect x="180" y="60" width="140" height="40" fill="#e1bee7" stroke="#7b1fa2" stroke-width="1" rx="2"/>
+    <text x="230" y="85" font-family="Arial, sans-serif" font-size="10" fill="#4a148c">Main</text>
+    
+    <rect x="340" y="60" width="140" height="40" fill="#e1bee7" stroke="#7b1fa2" stroke-width="1" rx="2"/>
+    <text x="390" y="85" font-family="Arial, sans-serif" font-size="10" fill="#4a148c">Sidebar</text>
+    
+    <rect x="20" y="110" width="460" height="30" fill="#e1bee7" stroke="#7b1fa2" stroke-width="1" rx="2"/>
+    <text x="230" y="130" font-family="Arial, sans-serif" font-size="10" fill="#4a148c">Footer</text>
+  </g>
+  
+  <!-- Responsive Design -->
+  <g transform="translate(50, 340)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Responsive Design</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="12" fill="#666">@media (max-width: 768px) { ... }</text>
+    
+    <!-- Desktop View -->
+    <rect x="0" y="30" width="120" height="60" fill="#e8f5e8" stroke="#4caf50" stroke-width="2" rx="4"/>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="10" fill="#388e3c">Desktop</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="10" fill="#388e3c">1024px+</text>
+    
+    <!-- Tablet View -->
+    <rect x="140" y="30" width="100" height="60" fill="#fff3e0" stroke="#ff9800" stroke-width="2" rx="4"/>
+    <text x="150" y="50" font-family="Arial, sans-serif" font-size="10" fill="#f57c00">Tablet</text>
+    <text x="150" y="65" font-family="Arial, sans-serif" font-size="10" fill="#f57c00">768px</text>
+    
+    <!-- Mobile View -->
+    <rect x="260" y="30" width="80" height="60" fill="#fce4ec" stroke="#e91e63" stroke-width="2" rx="4"/>
+    <text x="270" y="50" font-family="Arial, sans-serif" font-size="10" fill="#c2185b">Mobile</text>
+    <text x="270" y="65" font-family="Arial, sans-serif" font-size="10" fill="#c2185b">320px</text>
+  </g>
+  
+  <!-- CSS Properties Reference -->
+  <g transform="translate(50, 420)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Key CSS Properties:</text>
+    
+    <g transform="translate(0, 15)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#333">Flexbox:</text>
+      <text x="60" y="0" font-family="Arial, sans-serif" font-size="10" fill="#666">display, flex-direction, justify-content, align-items</text>
+    </g>
+    
+    <g transform="translate(0, 30)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#333">Grid:</text>
+      <text x="60" y="0" font-family="Arial, sans-serif" font-size="10" fill="#666">grid-template-columns, grid-template-rows, grid-gap</text>
+    </g>
+    
+    <g transform="translate(0, 45)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="10" fill="#333">Responsive:</text>
+      <text x="60" y="0" font-family="Arial, sans-serif" font-size="10" fill="#666">@media queries, min-width, max-width</text>
+    </g>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

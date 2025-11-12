@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" aria-label="Different types of drums">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#FFF9E6"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Types of Drums</text>
+  
+  <!-- Bongo Drums -->
+  <g>
+    <text x="100" y="80" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Bongo</text>
+    <!-- Small drum -->
+    <ellipse cx="85" cy="130" rx="30" ry="8" fill="#D2691E"/>
+    <rect x="55" y="130" width="60" height="70" fill="#CD853F"/>
+    <ellipse cx="85" cy="200" rx="30" ry="8" fill="#8B4513"/>
+    <ellipse cx="85" cy="120" rx="28" ry="6" fill="#F4A460"/>
+    
+    <!-- Large drum -->
+    <ellipse cx="130" cy="120" rx="35" ry="9" fill="#D2691E"/>
+    <rect x="95" y="120" width="70" height="85" fill="#CD853F"/>
+    <ellipse cx="130" cy="205" rx="35" ry="9" fill="#8B4513"/>
+    <ellipse cx="130" cy="112" rx="33" ry="7" fill="#F4A460"/>
+    
+    <!-- Connecting strap -->
+    <rect x="80" y="165" width="55" height="8" fill="#654321" rx="4"/>
+  </g>
+  
+  <!-- Djembe -->
+  <g>
+    <text x="280" y="80" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Djembe</text>
+    <ellipse cx="280" cy="110" rx="45" ry="10" fill="#DEB887"/>
+    <path d="M 235 110 L 250 230 Q 280 240 310 230 L 325 110" fill="#D2B48C" stroke="#8B7355" stroke-width="2"/>
+    <ellipse cx="280" cy="110" rx="43" ry="8" fill="#F5DEB3"/>
+    <ellipse cx="280" cy="230" rx="30" ry="8" fill="#8B7355"/>
+    
+    <!-- Rope pattern -->
+    <line x1="245" y1="120" x2="255" y2="220" stroke="#654321" stroke-width="3"/>
+    <line x1="260" y1="115" x2="265" y2="225" stroke="#654321" stroke-width="3"/>
+    <line x1="275" y1="112" x2="275" y2="228" stroke="#654321" stroke-width="3"/>
+    <line x1="290" y1="115" x2="295" y2="225" stroke="#654321" stroke-width="3"/>
+    <line x1="305" y1="120" x2="315" y2="220" stroke="#654321" stroke-width="3"/>
+  </g>
+  
+  <!-- Snare Drum -->
+  <g>
+    <text x="450" y="80" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Snare</text>
+    <ellipse cx="450" cy="120" rx="50" ry="12" fill="#C0C0C0"/>
+    <rect x="400" y="120" width="100" height="50" fill="#D3D3D3"/>
+    <ellipse cx="450" cy="170" rx="50" ry="12" fill="#A9A9A9"/>
+    <ellipse cx="450" cy="115" rx="48" ry="10" fill="#E8E8E8"/>
+    
+    <!-- Snare wires -->
+    <line x1="410" y1="168" x2="490" y2="168" stroke="#666" stroke-width="1"/>
+    <line x1="410" y1="172" x2="490" y2="172" stroke="#666" stroke-width="1"/>
+    
+    <!-- Hardware -->
+    <rect x="395" y="135" width="8" height="20" fill="#888" rx="2"/>
+    <rect x="497" y="135" width="8" height="20" fill="#888" rx="2"/>
+    
+    <!-- Drumsticks -->
+    <g transform="translate(420, 190)">
+      <rect x="0" y="0" width="60" height="6" fill="#CD853F" rx="3" transform="rotate(30 0 3)"/>
+      <ellipse cx="58" cy="10" rx="4" ry="5" fill="#F4A460" transform="rotate(30 58 10)"/>
+    </g>
+    <g transform="translate(440, 200)">
+      <rect x="0" y="0" width="60" height="6" fill="#CD853F" rx="3" transform="rotate(150 0 3)"/>
+      <ellipse cx="58" cy="-7" rx="4" ry="5" fill="#F4A460" transform="rotate(150 58 -7)"/>
+    </g>
+  </g>
+  
+  <!-- Sound waves -->
+  <g opacity="0.3">
+    <circle cx="85" cy="140" r="40" fill="none" stroke="#FF6B9D" stroke-width="2"/>
+    <circle cx="280" cy="150" r="45" fill="none" stroke="#FF6B9D" stroke-width="2"/>
+    <circle cx="450" cy="140" r="50" fill="none" stroke="#FF6B9D" stroke-width="2"/>
+  </g>
+  
+  <!-- Labels -->
+  <g font-family="Arial, sans-serif" font-size="14" fill="#666">
+    <text x="100" y="260" text-anchor="middle">High pitched,</text>
+    <text x="100" y="280" text-anchor="middle">fast beat</text>
+    
+    <text x="280" y="280" text-anchor="middle">Deep, powerful</text>
+    <text x="280" y="300" text-anchor="middle">sound</text>
+    
+    <text x="450" y="260" text-anchor="middle">Crisp, sharp</text>
+    <text x="450" y="280" text-anchor="middle">snap</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

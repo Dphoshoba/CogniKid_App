@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" aria-label="Different types of bells">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="silverGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F0F0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#C0C0C0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0A0A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="#FFF5E6"/>
+  
+  <!-- Title -->
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Types of Bells</text>
+  
+  <!-- Hand Bell -->
+  <g>
+    <text x="120" y="90" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Hand Bell</text>
+    
+    <!-- Handle -->
+    <rect x="110" y="110" width="20" height="60" fill="#8B4513" rx="10"/>
+    <ellipse cx="120" cy="108" rx="12" ry="6" fill="#A0522D"/>
+    
+    <!-- Bell body -->
+    <path d="M 90 170 Q 90 210 120 230 Q 150 210 150 170 Z" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="2"/>
+    
+    <!-- Shine -->
+    <path d="M 100 175 Q 100 195 110 205" fill="none" stroke="#FFFFE0" stroke-width="3" opacity="0.6"/>
+    
+    <!-- Clapper -->
+    <circle cx="120" cy="225" r="5" fill="#8B4513"/>
+    <line x1="120" y1="180" x2="120" y2="220" stroke="#654321" stroke-width="2"/>
+    
+    <!-- Sound waves -->
+    <g opacity="0.4">
+      <path d="M 80 190 Q 60 190 50 200" fill="none" stroke="#FFD700" stroke-width="2"/>
+      <path d="M 160 190 Q 180 190 190 200" fill="none" stroke="#FFD700" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Jingle Bells -->
+  <g>
+    <text x="300" y="90" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Jingle Bells</text>
+    
+    <!-- Strap -->
+    <path d="M 250 120 Q 300 110 350 120" fill="none" stroke="#8B0000" stroke-width="8" stroke-linecap="round"/>
+    
+    <!-- Bell 1 -->
+    <circle cx="260" cy="135" r="18" fill="url(#silverGradient)" stroke="#999" stroke-width="2"/>
+    <path d="M 260 125 L 260 145" stroke="#666" stroke-width="2"/>
+    <line x1="250" y1="135" x2="270" y2="135" stroke="#E0E0E0" stroke-width="2"/>
+    <circle cx="260" cy="145" r="3" fill="#333"/>
+    
+    <!-- Bell 2 -->
+    <circle cx="300" cy="130" r="20" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="2"/>
+    <path d="M 300 120 L 300 140" stroke="#B8860B" stroke-width="2"/>
+    <line x1="288" y1="130" x2="312" y2="130" stroke="#FFFFE0" stroke-width="2"/>
+    <circle cx="300" cy="142" r="3" fill="#654321"/>
+    
+    <!-- Bell 3 -->
+    <circle cx="340" cy="135" r="18" fill="url(#silverGradient)" stroke="#999" stroke-width="2"/>
+    <path d="M 340 125 L 340 145" stroke="#666" stroke-width="2"/>
+    <line x1="330" y1="135" x2="350" y2="135" stroke="#E0E0E0" stroke-width="2"/>
+    <circle cx="340" cy="145" r="3" fill="#333"/>
+    
+    <!-- Musical notes -->
+    <g fill="#FF6B9D" opacity="0.5">
+      <circle cx="275" cy="105" r="4"/>
+      <rect x="278" y="85" width="2" height="20"/>
+      
+      <circle cx="325" cy="110" r="4"/>
+      <rect x="328" y="90" width="2" height="20"/>
+    </g>
+  </g>
+  
+  <!-- Wind Chimes -->
+  <g>
+    <text x="480" y="90" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Wind Chimes</text>
+    
+    <!-- Top disc -->
+    <ellipse cx="480" cy="110" rx="35" ry="8" fill="#CD853F"/>
+    <ellipse cx="480" cy="108" rx="35" ry="6" fill="#DEB887"/>
+    
+    <!-- Chimes -->
+    <g opacity="0.8">
+      <!-- Chime 1 -->
+      <line x1="450" y1="115" x2="450" y2="118" stroke="#B8860B" stroke-width="1"/>
+      <rect x="445" y="118" width="10" height="80" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="1" rx="2"/>
+      <ellipse cx="450" cy="198" rx="5" ry="3" fill="#B8860B"/>
+      
+      <!-- Chime 2 -->
+      <line x1="465" y1="115" x2="465" y2="120" stroke="#999" stroke-width="1"/>
+      <rect x="460" y="120" width="10" height="95" fill="url(#silverGradient)" stroke="#A0A0A0" stroke-width="1" rx="2"/>
+      <ellipse cx="465" cy="215" rx="5" ry="3" fill="#808080"/>
+      
+      <!-- Chime 3 -->
+      <line x1="480" y1="115" x2="480" y2="125" stroke="#B8860B" stroke-width="1"/>
+      <rect x="475" y="125" width="10" height="105" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="1" rx="2"/>
+      <ellipse cx="480" cy="230" rx="5" ry="3" fill="#B8860B"/>
+      
+      <!-- Chime 4 -->
+      <line x1="495" y1="115" x2="495" y2="120" stroke="#999" stroke-width="1"/>
+      <rect x="490" y="120" width="10" height="90" fill="url(#silverGradient)" stroke="#A0A0A0" stroke-width="1" rx="2"/>
+      <ellipse cx="495" cy="210" rx="5" ry="3" fill="#808080"/>
+      
+      <!-- Chime 5 -->
+      <line x1="510" y1="115" x2="510" y2="118" stroke="#B8860B" stroke-width="1"/>
+      <rect x="505" y="118" width="10" height="75" fill="url(#goldGradient)" stroke="#DAA520" stroke-width="1" rx="2"/>
+      <ellipse cx="510" cy="193" rx="5" ry="3" fill="#B8860B"/>
+    </g>
+    
+    <!-- Wind effect -->
+    <g opacity="0.3">
+      <path d="M 440 150 Q 430 150 425 155" fill="none" stroke="#87CEEB" stroke-width="2" stroke-dasharray="3,3"/>
+      <path d="M 520 170 Q 530 170 535 175" fill="none" stroke="#87CEEB" stroke-width="2" stroke-dasharray="3,3"/>
+    </g>
+  </g>
+  
+  <!-- Descriptions -->
+  <g font-family="Arial, sans-serif" font-size="13" fill="#666">
+    <text x="120" y="270" text-anchor="middle">Ring! Ring!</text>
+    <text x="120" y="290" text-anchor="middle">Clear tone</text>
+    
+    <text x="300" y="180" text-anchor="middle">Jingle! Jingle!</text>
+    <text x="300" y="200" text-anchor="middle">Happy sound</text>
+    
+    <text x="480" y="270" text-anchor="middle">Ting! Ting!</text>
+    <text x="480" y="290" text-anchor="middle">Gentle melody</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

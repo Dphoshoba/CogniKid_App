@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"></stop>
+      <stop offset="100%" stop-color="#22c55e"></stop>
+    </linearGradient>
+    <linearGradient id="barGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"></stop>
+      <stop offset="50%" stop-color="#f97316"></stop>
+      <stop offset="100%" stop-color="#ef4444"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradient)" rx="40" ry="40"></rect>
+
+  <!-- Title text -->
+  <text x="50%" y="80" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="32" fill="#f9fafb" font-weight="600">
+    Sound Visualization
+  </text>
+
+  <!-- Equalizer bars -->
+  <g transform="translate(56,120)">
+    <!-- bar 1 -->
+    <rect x="0" y="220" width="28" height="120" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 2 -->
+    <rect x="46" y="180" width="28" height="160" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 3 -->
+    <rect x="92" y="140" width="28" height="200" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 4 -->
+    <rect x="138" y="100" width="28" height="240" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 5 -->
+    <rect x="184" y="70" width="28" height="270" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 6 -->
+    <rect x="230" y="50" width="28" height="290" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 7 -->
+    <rect x="276" y="70" width="28" height="270" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 8 -->
+    <rect x="322" y="110" width="28" height="230" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 9 -->
+    <rect x="368" y="160" width="28" height="180" rx="10" fill="url(#barGradient)"></rect>
+    <!-- bar 10 -->
+    <rect x="414" y="210" width="28" height="130" rx="10" fill="url(#barGradient)"></rect>
+  </g>
+
+  <!-- Wave line under bars -->
+  <path d="M40 420 C 120 380, 200 460, 280 420 S 440 380, 520 420" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round" opacity="0.7"></path>
+</svg>

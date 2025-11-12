@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-label="Density experiment showing objects floating and sinking">
+  <rect width="500" height="500" fill="#E1F5FE"/>
+  <text x="250" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#0277BD" text-anchor="middle">Density: Float or Sink?</text>
+  
+  <!-- Glass of water -->
+  <rect x="150" y="100" width="200" height="300" fill="#B3E5FC" stroke="#0277BD" stroke-width="4" rx="10"/>
+  <ellipse cx="250" cy="100" rx="100" ry="20" fill="#81D4FA"/>
+  
+  <!-- Objects -->
+  <!-- Cork (floating) -->
+  <ellipse cx="200" cy="130" rx="25" ry="15" fill="#D2691E"/>
+  <text x="200" y="175" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Cork</text>
+  <text x="200" y="190" font-family="Arial, sans-serif" font-size="10" fill="#4CAF50" text-anchor="middle">FLOATS</text>
+  
+  <!-- Wood (floating) -->
+  <rect x="275" y="120" width="40" height="20" fill="#8B4513" rx="3"/>
+  <text x="295" y="175" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Wood</text>
+  <text x="295" y="190" font-family="Arial, sans-serif" font-size="10" fill="#4CAF50" text-anchor="middle">FLOATS</text>
+  
+  <!-- Rock (sinking) -->
+  <ellipse cx="200" cy="350" rx="20" ry="18" fill="#78909C"/>
+  <ellipse cx="198" cy="345" rx="8" ry="7" fill="#ECEFF1" opacity="0.6"/>
+  <line x1="200" y1="280" x2="200" y2="330" stroke="#FF5722" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="5,3"/>
+  <text x="200" y="385" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Rock</text>
+  <text x="200" y="400" font-family="Arial, sans-serif" font-size="10" fill="#D32F2F" text-anchor="middle">SINKS</text>
+  
+  <!-- Metal (sinking) -->
+  <rect x="280" y="340" width="30" height="30" fill="#757575" rx="3"/>
+  <line x1="295" y1="250" x2="295" y2="320" stroke="#FF5722" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="5,3"/>
+  <text x="295" y="385" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Metal</text>
+  <text x="295" y="400" font-family="Arial, sans-serif" font-size="10" fill="#D32F2F" text-anchor="middle">SINKS</text>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#FF5722"/>
+    </marker>
+  </defs>
+  
+  <!-- Info box -->
+  <rect x="50" y="420" width="400" height="70" fill="#FFF" stroke="#0277BD" stroke-width="2" rx="8"/>
+  <text x="250" y="442" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0277BD" text-anchor="middle">Density = Mass ÷ Volume</text>
+  <text x="250" y="462" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">Less dense than water → FLOATS</text>
+  <text x="250" y="480" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">More dense than water → SINKS</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

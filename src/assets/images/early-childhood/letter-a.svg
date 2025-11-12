@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Letter A -->
+  <path d="M100,30 L160,170 M100,30 L40,170 M60,120 L140,120" 
+        fill="none" 
+        stroke="#2196F3" 
+        stroke-width="12" 
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <!-- Apple -->
+  <g transform="translate(40,40) scale(0.4)">
+    <circle cx="100" cy="100" r="50" fill="#f44336"/>
+    <path d="M100,50 Q80,30 60,50" fill="none" stroke="#795548" stroke-width="8"/>
+    <path d="M90,50 L100,30 L110,50" fill="#4CAF50"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-label="Sad face showing someone who lost their toy">
+  <defs>
+    <radialGradient id="sadFaceGradient">
+      <stop offset="0%" style="stop-color:#E8EAF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C5CAE9;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#E3F2FD"/>
+  
+  <!-- Rain drops to show sadness -->
+  <g opacity="0.4">
+    <ellipse cx="80" cy="60" rx="3" ry="8" fill="#64B5F6"/>
+    <ellipse cx="120" cy="90" rx="3" ry="8" fill="#64B5F6"/>
+    <ellipse cx="280" cy="70" rx="3" ry="8" fill="#64B5F6"/>
+    <ellipse cx="320" cy="100" rx="3" ry="8" fill="#64B5F6"/>
+    <ellipse cx="90" cy="320" rx="3" ry="8" fill="#64B5F6"/>
+    <ellipse cx="310" cy="330" rx="3" ry="8" fill="#64B5F6"/>
+  </g>
+  
+  <!-- Sad cloud above -->
+  <g transform="translate(200, 60)">
+    <ellipse cx="-30" cy="0" rx="25" ry="20" fill="#B0BEC5" opacity="0.6"/>
+    <ellipse cx="0" cy="-5" rx="35" ry="25" fill="#B0BEC5" opacity="0.6"/>
+    <ellipse cx="30" cy="0" rx="25" ry="20" fill="#B0BEC5" opacity="0.6"/>
+  </g>
+  
+  <!-- Main face circle -->
+  <circle cx="200" cy="200" r="130" fill="url(#sadFaceGradient)" stroke="#9FA8DA" stroke-width="4"/>
+  
+  <!-- Sad eyebrows (tilted up in middle) -->
+  <path d="M 140 160 Q 165 150 190 160" stroke="#5C6BC0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 210 160 Q 235 150 260 160" stroke="#5C6BC0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Sad eyes with tears -->
+  <g>
+    <!-- Left eye -->
+    <ellipse cx="165" cy="185" rx="12" ry="18" fill="#333"/>
+    <ellipse cx="167" cy="182" rx="4" ry="6" fill="#FFF"/>
+    
+    <!-- Tear from left eye -->
+    <ellipse cx="165" cy="210" rx="4" ry="8" fill="#64B5F6" opacity="0.8"/>
+    <ellipse cx="163" cy="230" rx="5" ry="10" fill="#64B5F6" opacity="0.7"/>
+    <circle cx="163" cy="245" r="6" fill="#64B5F6" opacity="0.6"/>
+    
+    <!-- Right eye -->
+    <ellipse cx="235" cy="185" rx="12" ry="18" fill="#333"/>
+    <ellipse cx="237" cy="182" rx="4" ry="6" fill="#FFF"/>
+    
+    <!-- Tear from right eye -->
+    <ellipse cx="235" cy="210" rx="4" ry="8" fill="#64B5F6" opacity="0.8"/>
+    <ellipse cx="237" cy="230" rx="5" ry="10" fill="#64B5F6" opacity="0.7"/>
+    <circle cx="237" cy="245" r="6" fill="#64B5F6" opacity="0.6"/>
+  </g>
+  
+  <!-- Sad mouth (frown) -->
+  <path d="M 150 260 Q 200 240 250 260" stroke="#5C6BC0" stroke-width="6" fill="none" stroke-linecap="round"/>
+  
+  <!-- Trembling lip effect -->
+  <path d="M 190 258 L 192 260 L 194 258 L 196 260 L 198 258 L 200 260 L 202 258 L 204 260 L 206 258 L 208 260 L 210 258" 
+        stroke="#5C6BC0" stroke-width="2" fill="none" opacity="0.5"/>
+  
+  <!-- Missing toy shown in thought bubble -->
+  <g>
+    <!-- Thought bubble -->
+    <ellipse cx="290" cy="120" rx="50" ry="40" fill="#FFF" stroke="#9FA8DA" stroke-width="2"/>
+    <circle cx="265" cy="155" r="10" fill="#FFF" stroke="#9FA8DA" stroke-width="2"/>
+    <circle cx="250" cy="170" r="6" fill="#FFF" stroke="#9FA8DA" stroke-width="2"/>
+    
+    <!-- Teddy bear in thought bubble -->
+    <g transform="translate(290, 120) scale(0.4)">
+      <!-- Body -->
+      <ellipse cx="0" cy="15" rx="25" ry="30" fill="#D2691E"/>
+      <!-- Head -->
+      <circle cx="0" cy="-15" r="20" fill="#CD853F"/>
+      <!-- Ears -->
+      <circle cx="-15" cy="-25" r="8" fill="#D2691E"/>
+      <circle cx="15" cy="-25" r="8" fill="#D2691E"/>
+      <!-- Eyes -->
+      <circle cx="-6" cy="-15" r="3" fill="#333"/>
+      <circle cx="6" cy="-15" r="3" fill="#333"/>
+      <!-- Nose -->
+      <circle cx="0" cy="-8" r="4" fill="#8B4513"/>
+      <!-- Arms -->
+      <ellipse cx="-20" cy="20" rx="8" ry="20" fill="#CD853F"/>
+      <ellipse cx="20" cy="20" rx="8" ry="20" fill="#CD853F"/>
+      <!-- Legs -->
+      <ellipse cx="-12" cy="42" rx="10" ry="15" fill="#D2691E"/>
+      <ellipse cx="12" cy="42" rx="10" ry="15" fill="#D2691E"/>
+    </g>
+    
+    <!-- Question mark or X -->
+    <text x="320" y="135" font-family="Arial, sans-serif" font-size="20" fill="#F44336" font-weight="bold">?</text>
+  </g>
+  
+  <!-- Text label -->
+  <text x="200" y="365" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#5C6BC0" text-anchor="middle">Sad - Lost My Toy</text>
+  
+  <!-- Broken heart symbol -->
+  <g transform="translate(90, 240)" opacity="0.6">
+    <path d="M 0 0 Q 0 -8 6 -8 Q 12 -8 12 0 Q 12 8 6 12" fill="#9FA8DA"/>
+    <path d="M 0 0 Q 0 -8 -6 -8 Q -12 -8 -12 0 Q -12 8 -6 12" fill="#9FA8DA"/>
+    <!-- Break line -->
+    <line x1="-8" y1="-2" x2="8" y2="6" stroke="#E3F2FD" stroke-width="2"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" aria-label="Sound waves visualization">
+  <rect width="600" height="400" fill="#FCE4EC"/>
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#C2185B" text-anchor="middle">How Sound Travels</text>
+  
+  <!-- Speaker -->
+  <rect x="30" y="150" width="60" height="100" fill="#424242" rx="8"/>
+  <circle cx="60" cy="200" r="30" fill="#78909C"/>
+  <circle cx="60" cy="200" r="20" fill="#616161"/>
+  
+  <!-- Sound waves -->
+  <g stroke="#E91E63" stroke-width="3" fill="none">
+    <path d="M 100 200 Q 120 180 140 200 T 180 200"/>
+    <path d="M 100 200 Q 120 220 140 200 T 180 200"/>
+    
+    <path d="M 190 200 Q 210 170 230 200 T 270 200" opacity="0.8"/>
+    <path d="M 190 200 Q 210 230 230 200 T 270 200" opacity="0.8"/>
+    
+    <path d="M 280 200 Q 300 160 320 200 T 360 200" opacity="0.6"/>
+    <path d="M 280 200 Q 300 240 320 200 T 360 200" opacity="0.6"/>
+    
+    <path d="M 370 200 Q 390 150 410 200 T 450 200" opacity="0.4"/>
+    <path d="M 370 200 Q 390 250 410 200 T 450 200" opacity="0.4"/>
+  </g>
+  
+  <!-- Ear -->
+  <g transform="translate(520, 180)">
+    <ellipse cx="0" cy="0" rx="30" ry="40" fill="#FFD DAB"/>
+    <path d="M -10 0 Q -5 -15 5 -10 Q 15 -5 10 5 Q 5 15 -5 10 Q -15 5 -10 0" fill="#FFC0CB"/>
+  </g>
+  
+  <!-- Labels -->
+  <text x="150" y="280" font-family="Arial, sans-serif" font-size="14" fill="#C2185B">Compression</text>
+  <text x="230" y="130" font-family="Arial, sans-serif" font-size="14" fill="#C2185B">Rarefaction</text>
+  
+  <!-- Info box -->
+  <rect x="100" y="320" width="400" height="60" fill="#FFF" stroke="#C2185B" stroke-width="2" rx="8"/>
+  <text x="300" y="342" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C2185B" text-anchor="middle">Sound is a Wave!</text>
+  <text x="300" y="362" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">It travels through air by vibrating molecules.</text>
+  <text x="300" y="378" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">Higher frequency = higher pitch!</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

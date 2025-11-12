@@ -1,0 +1,60 @@
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="500" height="400" fill="#ffffff"/>
+  <text x="250" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">JavaScript Fundamentals</text>
+  <text x="250" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Variables, Functions, and Control Flow</text>
+
+  <!-- Variables Section -->
+  <rect x="20" y="80" width="220" height="120" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="130" y="100" font-family="Arial" font-size="16" fill="#2196f3" text-anchor="middle" font-weight="bold">Variables & Data Types</text>
+  <text x="30" y="120" font-family="Courier New" font-size="12" fill="#333333">let name = "Alex";</text>
+  <text x="30" y="135" font-family="Courier New" font-size="12" fill="#333333">const age = 16;</text>
+  <text x="30" y="150" font-family="Courier New" font-size="12" fill="#333333">var isStudent = true;</text>
+  <text x="30" y="165" font-family="Courier New" font-size="12" fill="#333333">let scores = [85, 92, 78];</text>
+  <text x="30" y="180" font-family="Courier New" font-size="12" fill="#333333">const person = {name, age};</text>
+
+  <!-- Functions Section -->
+  <rect x="260" y="80" width="220" height="120" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="370" y="100" font-family="Arial" font-size="16" fill="#4caf50" text-anchor="middle" font-weight="bold">Functions</text>
+  <text x="270" y="120" font-family="Courier New" font-size="12" fill="#333333">function greet(name) {</text>
+  <text x="280" y="135" font-family="Courier New" font-size="12" fill="#333333">return `Hello ${name}!`;</text>
+  <text x="270" y="150" font-family="Courier New" font-size="12" fill="#333333">}</text>
+  <text x="270" y="170" font-family="Courier New" font-size="12" fill="#333333">const greet = (name) => {</text>
+  <text x="280" y="185" font-family="Courier New" font-size="12" fill="#333333">return `Hello ${name}!`;</text>
+
+  <!-- Control Flow Section -->
+  <rect x="20" y="220" width="220" height="120" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="130" y="240" font-family="Arial" font-size="16" fill="#ff9800" text-anchor="middle" font-weight="bold">Control Flow</text>
+  <text x="30" y="260" font-family="Courier New" font-size="12" fill="#333333">if (age >= 18) {</text>
+  <text x="40" y="275" font-family="Courier New" font-size="12" fill="#333333">console.log("Adult");</text>
+  <text x="30" y="290" font-family="Courier New" font-size="12" fill="#333333">} else {</text>
+  <text x="40" y="305" font-family="Courier New" font-size="12" fill="#333333">console.log("Minor");</text>
+  <text x="30" y="320" font-family="Courier New" font-size="12" fill="#333333">}</text>
+
+  <!-- Operators Section -->
+  <rect x="260" y="220" width="220" height="120" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="370" y="240" font-family="Arial" font-size="16" fill="#9c27b0" text-anchor="middle" font-weight="bold">Operators</text>
+  <text x="270" y="260" font-family="Courier New" font-size="12" fill="#333333">let sum = 5 + 3;        // 8</text>
+  <text x="270" y="275" font-family="Courier New" font-size="12" fill="#333333">let isEqual = 5 === 5;   // true</text>
+  <text x="270" y="290" font-family="Courier New" font-size="12" fill="#333333">let result = true && false; // false</text>
+  <text x="270" y="305" font-family="Courier New" font-size="12" fill="#333333">let message = name || "Guest";</text>
+  <text x="270" y="320" font-family="Courier New" font-size="12" fill="#333333">let power = 2 ** 3;      // 8</text>
+
+  <!-- Arrows showing flow -->
+  <path d="M130 200 L130 220" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M370 200 L370 220" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

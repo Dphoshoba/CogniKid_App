@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Toys Group -->
+    <g id="toys">
+        <!-- Teddy Bear -->
+        <g id="teddy">
+            <circle cx="150" cy="180" r="40" fill="#8B4513"/> <!-- Head -->
+            <circle cx="130" cy="160" r="10" fill="#4A2511"/> <!-- Left ear -->
+            <circle cx="170" cy="160" r="10" fill="#4A2511"/> <!-- Right ear -->
+            <circle cx="140" cy="175" r="5" fill="#000000"/> <!-- Left eye -->
+            <circle cx="160" cy="175" r="5" fill="#000000"/> <!-- Right eye -->
+            <ellipse cx="150" cy="185" rx="5" ry="3" fill="#000000"/> <!-- Nose -->
+            <path d="M 140 190 Q 150 195 160 190" fill="none" stroke="#000000" stroke-width="2"/> <!-- Smile -->
+            <ellipse cx="150" cy="230" rx="30" ry="35" fill="#8B4513"/> <!-- Body -->
+        </g>
+
+        <!-- Ball -->
+        <g id="ball">
+            <circle cx="250" cy="200" r="35" fill="#FF6B6B"/>
+            <path d="M 220 185 Q 250 165 280 185" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <path d="M 220 200 Q 250 180 280 200" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <path d="M 220 215 Q 250 195 280 215" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+        </g>
+    </g>
+
+    <!-- Blanket -->
+    <path id="blanket" d="M 100 150 Q 200 140 300 150 L 300 250 Q 200 240 100 250 Z" 
+          fill="#87CEEB" stroke="#4682B4" stroke-width="3" opacity="0">
+        <animate id="coverToys"
+                attributeName="opacity"
+                from="0" to="1"
+                dur="0.5s"
+                begin="0s;uncoverToys.end+1.5s"
+                fill="freeze"/>
+        <animate id="uncoverToys"
+                attributeName="opacity"
+                from="1" to="0"
+                dur="0.5s"
+                begin="coverToys.end+1s"
+                fill="freeze"/>
+    </path>
+
+    <!-- Toys visibility animation -->
+    <animate xlink:href="#toys"
+            href="#toys"
+            attributeName="opacity"
+            from="1" to="0.2"
+            dur="0.5s"
+            begin="coverToys.begin"
+            fill="freeze"
+            id="hideToys"/>
+    <animate xlink:href="#toys"
+            href="#toys"
+            attributeName="opacity"
+            from="0.2" to="1"
+            dur="0.5s"
+            begin="uncoverToys.begin"
+            fill="freeze"
+            id="showToys"/>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

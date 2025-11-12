@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="200" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cat -->
+  <g transform="translate(100,100)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="40" ry="30" fill="#f4a460"/>
+    <!-- Head -->
+    <circle cx="30" cy="-10" r="25" fill="#f4a460"/>
+    <!-- Ears -->
+    <path d="M15,-30 L30,-40 L45,-30 Z" fill="#f4a460"/>
+    <path d="M15,-30 L30,-40 L45,-30 Z" fill="#f4a460" transform="translate(-30,0)"/>
+    <!-- Face -->
+    <circle cx="25" cy="-15" r="3" fill="#333"/>
+    <circle cx="35" cy="-15" r="3" fill="#333"/>
+    <path d="M25,-5 Q30,-2 35,-5" fill="none" stroke="#333" stroke-width="2"/>
+    <!-- Whiskers -->
+    <line x1="20" y1="-8" x2="5" y2="-10" stroke="#666" stroke-width="1"/>
+    <line x1="20" y1="-5" x2="5" y2="-5" stroke="#666" stroke-width="1"/>
+    <line x1="40" y1="-8" x2="55" y2="-10" stroke="#666" stroke-width="1"/>
+    <line x1="40" y1="-5" x2="55" y2="-5" stroke="#666" stroke-width="1"/>
+    <text x="0" y="50" text-anchor="middle" fill="#333" font-size="16">Cat</text>
+  </g>
+  
+  <!-- Dog -->
+  <g transform="translate(300,100)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="45" ry="35" fill="#8b4513"/>
+    <!-- Head -->
+    <circle cx="35" cy="-15" r="30" fill="#8b4513"/>
+    <!-- Ears -->
+    <path d="M20,-40 Q35,-50 50,-40" fill="#8b4513"/>
+    <path d="M20,-40 Q35,-50 50,-40" fill="#8b4513" transform="translate(-30,0)"/>
+    <!-- Face -->
+    <circle cx="30" cy="-20" r="4" fill="#333"/>
+    <circle cx="40" cy="-20" r="4" fill="#333"/>
+    <ellipse cx="35" cy="-10" rx="8" ry="5" fill="#333"/>
+    <text x="0" y="50" text-anchor="middle" fill="#333" font-size="16">Dog</text>
+  </g>
+  
+  <!-- Bird -->
+  <g transform="translate(500,100)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="35" ry="25" fill="#4169e1"/>
+    <!-- Head -->
+    <circle cx="25" cy="-10" r="20" fill="#4169e1"/>
+    <!-- Beak -->
+    <path d="M35,-15 L55,-10 L35,-5 Z" fill="#ffd700"/>
+    <!-- Eye -->
+    <circle cx="30" cy="-15" r="3" fill="#333"/>
+    <!-- Wing -->
+    <path d="M-10,-10 Q0,-30 10,-10" fill="#1e90ff"/>
+    <text x="0" y="50" text-anchor="middle" fill="#333" font-size="16">Bird</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" aria-label="Different textures to feel and explore">
+  <defs>
+    <!-- Patterns for textures -->
+    <pattern id="roughPattern" patternUnits="userSpaceOnUse" width="10" height="10">
+      <circle cx="2" cy="2" r="1.5" fill="#666"/>
+      <circle cx="7" cy="6" r="1.5" fill="#888"/>
+      <circle cx="5" cy="8" r="1" fill="#777"/>
+    </pattern>
+    
+    <pattern id="softPattern" patternUnits="userSpaceOnUse" width="8" height="8">
+      <circle cx="4" cy="4" r="3" fill="#FFC0CB" opacity="0.3"/>
+    </pattern>
+    
+    <pattern id="smoothPattern" patternUnits="userSpaceOnUse" width="20" height="20">
+      <rect width="20" height="20" fill="#87CEEB" opacity="0.1"/>
+    </pattern>
+    
+    <pattern id="bumpy Pattern" patternUnits="userSpaceOnUse" width="15" height="15">
+      <circle cx="5" cy="5" r="4" fill="#8B4513" opacity="0.4"/>
+      <circle cx="12" cy="10" r="3" fill="#A0522D" opacity="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="#FFFACD"/>
+  
+  <!-- Title -->
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#333" text-anchor="middle">Touch and Feel</text>
+  
+  <!-- Rough - Sandpaper -->
+  <g>
+    <text x="120" y="80" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#555" text-anchor="middle">Rough</text>
+    
+    <rect x="70" y="100" width="100" height="130" fill="#D2B48C" stroke="#8B7355" stroke-width="3" rx="5"/>
+    <rect x="75" y="105" width="90" height="120" fill="url(#roughPattern)"/>
+    
+    <!-- Hand touching -->
+    <ellipse cx="120" cy="250" rx="25" ry="20" fill="#FFDAB9" stroke="#DEB887" stroke-width="2"/>
+    <ellipse cx="105" cy="245" rx="8" ry="12" fill="#FFDAB9" stroke="#DEB887" stroke-width="1"/>
+    <ellipse cx="135" cy="245" rx="8" ry="12" fill="#FFDAB9" stroke="#DEB887" stroke-width="1"/>
+    
+    <!-- Action lines -->
+    <path d="M 110 265 Q 105 270 100 275" stroke="#FF6B9D" stroke-width="2" fill="none" opacity="0.5"/>
+    <path d="M 130 265 Q 135 270 140 275" stroke="#FF6B9D" stroke-width="2" fill="none" opacity="0.5"/>
+    
+    <text x="120" y="300" font-family="Arial, sans-serif" font-size="13" fill="#666" text-anchor="middle">Like sandpaper</text>
+  </g>
+  
+  <!-- Soft - Cotton/Fur -->
+  <g>
+    <text x="300" y="80" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#555" text-anchor="middle">Soft</text>
+    
+    <!-- Fluffy texture -->
+    <ellipse cx="300" cy="165" rx="55" ry="65" fill="#FFE4E1" stroke="#FFB6C1" stroke-width="3"/>
+    <circle cx="285" cy="140" r="15" fill="#FFC0CB" opacity="0.7"/>
+    <circle cx="315" cy="145" r="18" fill="#FFC0CB" opacity="0.6"/>
+    <circle cx="275" cy="165" r="12" fill="#FFB6C1" opacity="0.8"/>
+    <circle cx="325" cy="170" r="14" fill="#FFB6C1" opacity="0.7"/>
+    <circle cx="300" cy="190" r="16" fill="#FFC0CB" opacity="0.8"/>
+    <circle cx="285" cy="180" r="10" fill="#FFE4E1" opacity="0.9"/>
+    <circle cx="315" cy="185" r="11" fill="#FFE4E1" opacity="0.9"/>
+    
+    <!-- Fill with soft pattern -->
+    <rect x="245" y="100" width="110" height="130" fill="url(#softPattern)" opacity="0.5"/>
+    
+    <!-- Hand touching -->
+    <ellipse cx="300" cy="250" rx="25" ry="20" fill="#FFDAB9" stroke="#DEB887" stroke-width="2"/>
+    
+    <!-- Hearts for love -->
+    <path d="M 290 265 Q 290 260 295 260 Q 300 260 300 265 Q 300 260 305 260 Q 310 260 310 265 Q 310 275 300 280 Q 290 275 290 265" fill="#FF69B4" opacity="0.6"/>
+    
+    <text x="300" y="300" font-family="Arial, sans-serif" font-size="13" fill="#666" text-anchor="middle">Like a teddy bear</text>
+  </g>
+  
+  <!-- Smooth - Glass/Silk -->
+  <g>
+    <text x="480" y="80" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#555" text-anchor="middle">Smooth</text>
+    
+    <rect x="430" y="100" width="100" height="130" fill="#E0F2F7" stroke="#4FC3F7" stroke-width="3" rx="5"/>
+    <rect x="435" y="105" width="90" height="120" fill="url(#smoothPattern)"/>
+    
+    <!-- Shine effect -->
+    <ellipse cx="455" cy="125" rx="20" ry="15" fill="#FFF" opacity="0.6"/>
+    <ellipse cx="470" cy="150" rx="15" ry="12" fill="#FFF" opacity="0.4"/>
+    
+    <!-- Hand sliding -->
+    <g transform="translate(460, 240)">
+      <ellipse cx="0" cy="0" rx="25" ry="18" fill="#FFDAB9" stroke="#DEB887" stroke-width="2" transform="rotate(-15)"/>
+      <!-- Motion lines -->
+      <line x1="-30" y1="0" x2="-45" y2="0" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+      <line x1="-30" y1="-5" x2="-42" y2="-5" stroke="#4FC3F7" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    </g>
+    
+    <text x="480" y="300" font-family="Arial, sans-serif" font-size="13" fill="#666" text-anchor="middle">Like glass</text>
+  </g>
+  
+  <!-- Bottom section - Bumpy -->
+  <g transform="translate(0, 0)">
+    <text x="300" y="345" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#555" text-anchor="middle">Bumpy</text>
+    
+    <rect x="250" y="355" width="100" height="30" fill="#CD853F" stroke="#8B4513" stroke-width="2" rx="3"/>
+    <rect x="253" y="358" width="94" height="24" fill="url(#bumpyPattern)"/>
+    
+    <!-- Add actual bumps -->
+    <circle cx="270" cy="367" r="4" fill="#A0522D"/>
+    <circle cx="285" cy="370" r="5" fill="#8B4513"/>
+    <circle cx="300" cy="365" r="4.5" fill="#A0522D"/>
+    <circle cx="315" cy="372" r="4" fill="#8B4513"/>
+    <circle cx="330" cy="368" r="5" fill="#A0522D"/>
+    
+    <text x="300" y="378" font-family="Arial, sans-serif" font-size="11" fill="#FFF" text-anchor="middle" font-weight="bold">Touch me!</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

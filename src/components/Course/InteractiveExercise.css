@@ -1,0 +1,205 @@
+/* Modern Exercise Container - Horizontal Layout */
+
+.modern-exercise-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 100px; /* Space for floating nav */
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.theoryCard {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.theoryCard h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1565C0;
+  margin-bottom: 12px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.theoryCard p {
+  font-size: 16px;
+  color: #424242;
+  line-height: 1.6;
+  margin: 0;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.exercise-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #42A5F5 0%, #1E88E5 100%);
+  border-radius: 10px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(30, 136, 229, 0.4);
+}
+
+.exercise-wrapper {
+  background: white;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  animation: slideInUp 0.5s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.exercise-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #FFE082, #A5D6A7, #F8BBD0, #CE93D8, #90CAF9);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Enhance existing exercise styles */
+.modern-exercise-container .question {
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  color: #1565C0 !important;
+  margin-bottom: 32px !important;
+  text-align: center !important;
+  line-height: 1.3 !important;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif !important;
+}
+
+.modern-exercise-container .option {
+  width: 100% !important;
+  padding: 20px 24px !important;
+  background: white !important;
+  border: 3px solid #E0E0E0 !important;
+  border-radius: 18px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #424242 !important;
+  cursor: pointer !important;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif !important;
+  text-align: left !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  margin-bottom: 16px !important;
+}
+
+.modern-exercise-container .option:hover:not(:disabled) {
+  transform: translateX(8px) !important;
+  border-color: #42A5F5 !important;
+  box-shadow: 0 4px 12px rgba(66, 165, 245, 0.2) !important;
+  background: #E3F2FD !important;
+}
+
+.modern-exercise-container .selectedOption {
+  border-color: #42A5F5 !important;
+  background: #E3F2FD !important;
+  color: #1976D2 !important;
+  box-shadow: 0 4px 16px rgba(66, 165, 245, 0.3) !important;
+}
+
+.modern-exercise-container .submitButton,
+.modern-exercise-container .nextButton {
+  padding: 16px 32px !important;
+  border-radius: 20px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.3s ease !important;
+}
+
+.modern-exercise-container .submitButton {
+  background: linear-gradient(135deg, #42A5F5 0%, #1E88E5 100%) !important;
+  color: white !important;
+}
+
+.modern-exercise-container .submitButton:hover:not(:disabled) {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(30, 136, 229, 0.3) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modern-exercise-container {
+    padding: 15px;
+    padding-bottom: 90px;
+  }
+  
+  .exercise-wrapper {
+    padding: 30px 20px;
+    border-radius: 24px;
+  }
+  
+  .modern-exercise-container .question {
+    font-size: 24px !important;
+  }
+  
+  .modern-exercise-container .option {
+    padding: 18px 20px !important;
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .modern-exercise-container {
+    padding: 10px;
+    padding-bottom: 80px;
+  }
+  
+  .exercise-wrapper {
+    padding: 24px 16px;
+    border-radius: 20px;
+  }
+  
+  .modern-exercise-container .question {
+    font-size: 20px !important;
+  }
+}
+
+.imageLoading {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+

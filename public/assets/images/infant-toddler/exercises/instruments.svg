@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Drum -->
+  <g transform="translate(100,100)">
+    <!-- Drum body -->
+    <path d="M-40,-50 L40,-50 L50,50 L-50,50 Z" fill="#cd853f"/>
+    <!-- Drum top -->
+    <ellipse cx="0" cy="-50" rx="40" ry="10" fill="#deb887"/>
+    <!-- Drum bottom -->
+    <ellipse cx="0" cy="50" rx="50" ry="10" fill="#deb887"/>
+    <!-- Drum details -->
+    <path d="M-40,-30 L40,-30" stroke="#8b4513" stroke-width="2" fill="none"/>
+    <path d="M-45,0 L45,0" stroke="#8b4513" stroke-width="2" fill="none"/>
+    <path d="M-48,30 L48,30" stroke="#8b4513" stroke-width="2" fill="none"/>
+    <!-- Drumsticks -->
+    <path d="M60,-20 L30,-40" stroke="#8b4513" stroke-width="4" fill="none"/>
+    <circle cx="60" cy="-20" r="5" fill="#8b4513"/>
+    <text x="0" y="80" text-anchor="middle" fill="#333" font-size="16">Drum</text>
+  </g>
+  
+  <!-- Bell -->
+  <g transform="translate(300,100)">
+    <!-- Bell body -->
+    <path d="M-20,-40 Q0,-45 20,-40 L30,20 Q0,30 -30,20 Z" fill="#ffd700"/>
+    <!-- Bell top -->
+    <path d="M-5,-40 L5,-40 L5,-50 L-5,-50 Z" fill="#daa520"/>
+    <!-- Bell clapper -->
+    <circle cx="0" cy="10" r="5" fill="#8b4513"/>
+    <!-- Handle -->
+    <path d="M-5,-50 Q0,-60 5,-50" fill="none" stroke="#daa520" stroke-width="3"/>
+    <text x="0" y="80" text-anchor="middle" fill="#333" font-size="16">Bell</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pattern 1: Big-Small -->
+  <g transform="translate(50,50)">
+    <circle cx="0" cy="0" r="30" fill="#2196f3"/>
+    <circle cx="80" cy="0" r="15" fill="#2196f3"/>
+    <circle cx="160" cy="0" r="30" fill="#2196f3"/>
+    <circle cx="240" cy="0" r="15" fill="#2196f3"/>
+    <text x="120" y="60" text-anchor="middle" fill="#333" font-size="16">Big-Small pattern</text>
+  </g>
+  
+  <!-- Pattern 2: All Big -->
+  <g transform="translate(50,120)">
+    <circle cx="0" cy="0" r="30" fill="#f44336"/>
+    <circle cx="80" cy="0" r="30" fill="#f44336"/>
+    <circle cx="160" cy="0" r="30" fill="#f44336"/>
+    <circle cx="240" cy="0" r="30" fill="#f44336"/>
+    <text x="120" y="60" text-anchor="middle" fill="#333" font-size="16">All Big pattern</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Cat -->
+    <g transform="translate(50, 50)">
+        <path d="M 50 80 Q 20 80 20 50 Q 20 20 50 20 Q 80 20 80 50 Q 80 80 50 80" fill="#FFA07A"/> <!-- Head -->
+        <path d="M 20 30 L 10 10 L 30 20 Z" fill="#FFA07A"/> <!-- Left ear -->
+        <path d="M 80 30 L 90 10 L 70 20 Z" fill="#FFA07A"/> <!-- Right ear -->
+        <circle cx="35" cy="40" r="5" fill="#333"/> <!-- Left eye -->
+        <circle cx="65" cy="40" r="5" fill="#333"/> <!-- Right eye -->
+        <path d="M 50 50 L 45 55 L 55 55 Z" fill="#FFB6C1"/> <!-- Nose -->
+        <path d="M 45 55 Q 50 60 55 55" fill="none" stroke="#333"/> <!-- Mouth -->
+        <path d="M 40 45 L 30 45 M 60 45 L 70 45" stroke="#333" stroke-width="1"/> <!-- Whiskers -->
+    </g>
+    
+    <!-- Dog -->
+    <g transform="translate(200, 50)">
+        <path d="M 50 80 Q 20 80 20 50 Q 20 20 50 20 Q 80 20 80 50 Q 80 80 50 80" fill="#CD853F"/> <!-- Head -->
+        <path d="M 20 30 Q 10 20 20 40" fill="#CD853F"/> <!-- Left ear -->
+        <path d="M 80 30 Q 90 20 80 40" fill="#CD853F"/> <!-- Right ear -->
+        <circle cx="35" cy="45" r="5" fill="#333"/> <!-- Left eye -->
+        <circle cx="65" cy="45" r="5" fill="#333"/> <!-- Right eye -->
+        <path d="M 50 55 Q 40 65 50 70 Q 60 65 50 55" fill="#333"/> <!-- Nose -->
+        <path d="M 40 60 Q 50 70 60 60" fill="none" stroke="#333"/> <!-- Mouth -->
+    </g>
+    
+    <!-- Bird -->
+    <g transform="translate(50, 200)">
+        <path d="M 50 80 Q 20 80 20 50 Q 20 20 50 20 Q 80 20 80 50 Q 80 80 50 80" fill="#87CEEB"/> <!-- Body -->
+        <path d="M 70 40 L 90 30 L 70 50" fill="#87CEEB"/> <!-- Wing -->
+        <circle cx="40" cy="40" r="5" fill="#333"/> <!-- Eye -->
+        <path d="M 30 50 L 20 45 L 30 40" fill="#FFD700"/> <!-- Beak -->
+    </g>
+    
+    <!-- Cow -->
+    <g transform="translate(200, 200)">
+        <path d="M 50 80 Q 20 80 20 50 Q 20 20 50 20 Q 80 20 80 50 Q 80 80 50 80" fill="#FFF"/> <!-- Head -->
+        <path d="M 30 20 L 20 10 L 40 20" fill="#FFF"/> <!-- Left ear -->
+        <path d="M 70 20 L 80 10 L 60 20" fill="#FFF"/> <!-- Right ear -->
+        <circle cx="35" cy="45" r="5" fill="#333"/> <!-- Left eye -->
+        <circle cx="65" cy="45" r="5" fill="#333"/> <!-- Right eye -->
+        <path d="M 50 55 Q 40 65 50 70 Q 60 65 50 55" fill="#FFB6C1"/> <!-- Nose -->
+        <path d="M 20 30 Q 30 40 40 30" fill="#333"/> <!-- Spots -->
+        <path d="M 60 40 Q 70 50 80 40" fill="#333"/>
+    </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Pattern Game -->
+    <g id="pattern-sequence">
+        <!-- First Row - Simple Pattern -->
+        <g transform="translate(50, 50)">
+            <circle cx="25" cy="25" r="20" fill="#FF6B6B">
+                <animate attributeName="r" values="20;22;20" dur="1s" repeatCount="indefinite"/>
+            </circle>
+            <rect x="60" y="5" width="40" height="40" fill="#4ECDC4">
+                <animate attributeName="transform" attributeType="XML" 
+                         type="rotate" from="0 80 25" to="360 80 25" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+            <circle cx="135" cy="25" r="20" fill="#FF6B6B">
+                <animate attributeName="r" values="20;22;20" dur="1s" repeatCount="indefinite"/>
+            </circle>
+            <rect x="170" y="5" width="40" height="40" fill="#4ECDC4">
+                <animate attributeName="transform" attributeType="XML" 
+                         type="rotate" from="0 190 25" to="360 190 25" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+        </g>
+        
+        <!-- Second Row - Color Pattern -->
+        <g transform="translate(50, 150)">
+            <rect x="5" y="5" width="40" height="40" fill="#FFD93D">
+                <animate attributeName="fill" values="#FFD93D;#FF6B6B;#FFD93D" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+            <rect x="60" y="5" width="40" height="40" fill="#6C5CE7">
+                <animate attributeName="fill" values="#6C5CE7;#4ECDC4;#6C5CE7" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+            <rect x="115" y="5" width="40" height="40" fill="#FFD93D">
+                <animate attributeName="fill" values="#FFD93D;#FF6B6B;#FFD93D" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+            <rect x="170" y="5" width="40" height="40" fill="#6C5CE7">
+                <animate attributeName="fill" values="#6C5CE7;#4ECDC4;#6C5CE7" 
+                         dur="2s" repeatCount="indefinite"/>
+            </rect>
+        </g>
+        
+        <!-- Third Row - Size Pattern -->
+        <g transform="translate(50, 250)">
+            <circle cx="25" cy="25" r="15" fill="#A8E6CF">
+                <animate attributeName="r" values="15;25;15" 
+                         dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="85" cy="25" r="25" fill="#A8E6CF">
+                <animate attributeName="r" values="25;15;25" 
+                         dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="145" cy="25" r="15" fill="#A8E6CF">
+                <animate attributeName="r" values="15;25;15" 
+                         dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="205" cy="25" r="25" fill="#A8E6CF">
+                <animate attributeName="r" values="25;15;25" 
+                         dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+        </g>
+    </g>
+    
+    <!-- Question Mark Placeholder -->
+    <g transform="translate(300, 150)">
+        <rect x="0" y="0" width="50" height="50" fill="#F0F0F0" stroke="#333" stroke-width="2"/>
+        <text x="20" y="35" font-size="30" fill="#333">?</text>
+        <animate attributeName="opacity" values="1;0.5;1" 
+                 dur="1s" repeatCount="indefinite"/>
+    </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

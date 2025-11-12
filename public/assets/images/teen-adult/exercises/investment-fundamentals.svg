@@ -1,0 +1,85 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Investment Fundamentals</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Building Wealth Through Strategic Investing</text>
+
+  <!-- Investment Types -->
+  <g>
+    <!-- Stocks -->
+    <rect x="50" y="80" width="250" height="180" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+    <text x="175" y="100" font-family="Arial" font-size="16" fill="#4caf50" text-anchor="middle" font-weight="bold">Stocks (Equities)</text>
+    <text x="175" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Ownership in Companies</text>
+    
+    <rect x="70" y="130" width="210" height="40" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="175" y="145" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">How it Works:</text>
+    <text x="175" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Buy shares = own part of company</text>
+    
+    <rect x="70" y="180" width="210" height="40" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="175" y="195" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Returns:</text>
+    <text x="175" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Dividends + Price Appreciation</text>
+    
+    <rect x="70" y="230" width="210" height="20" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="175" y="245" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Risk: High | Return: High | Liquidity: High</text>
+
+    <!-- Bonds -->
+    <rect x="320" y="80" width="250" height="180" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+    <text x="445" y="100" font-family="Arial" font-size="16" fill="#2196f3" text-anchor="middle" font-weight="bold">Bonds (Fixed Income)</text>
+    <text x="445" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Loans to Companies/Governments</text>
+    
+    <rect x="340" y="130" width="210" height="40" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="445" y="145" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">How it Works:</text>
+    <text x="445" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Lend money, receive interest payments</text>
+    
+    <rect x="340" y="180" width="210" height="40" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="445" y="195" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Returns:</text>
+    <text x="445" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Regular Interest + Principal Return</text>
+    
+    <rect x="340" y="230" width="210" height="20" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="445" y="245" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Risk: Low | Return: Low | Liquidity: Medium</text>
+
+    <!-- Index Funds -->
+    <rect x="50" y="280" width="250" height="180" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+    <text x="175" y="300" font-family="Arial" font-size="16" fill="#ff9800" text-anchor="middle" font-weight="bold">Index Funds</text>
+    <text x="175" y="320" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Diversified Collection of Assets</text>
+    
+    <rect x="70" y="330" width="210" height="40" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="175" y="345" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">How it Works:</text>
+    <text x="175" y="360" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Buy one fund = own hundreds of stocks</text>
+    
+    <rect x="70" y="380" width="210" height="40" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="175" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Benefits:</text>
+    <text x="175" y="410" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Instant diversification + Low costs</text>
+    
+    <rect x="70" y="430" width="210" height="20" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="175" y="445" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Risk: Medium | Return: Market | Liquidity: High</text>
+
+    <!-- Real Estate -->
+    <rect x="320" y="280" width="250" height="180" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+    <text x="445" y="300" font-family="Arial" font-size="16" fill="#9c27b0" text-anchor="middle" font-weight="bold">Real Estate</text>
+    <text x="445" y="320" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Physical Property Investment</text>
+    
+    <rect x="340" y="330" width="210" height="40" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="445" y="345" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">How it Works:</text>
+    <text x="445" y="360" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Buy property, collect rent + appreciation</text>
+    
+    <rect x="340" y="380" width="210" height="40" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="445" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Returns:</text>
+    <text x="445" y="410" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Rental Income + Property Value Growth</text>
+    
+    <rect x="340" y="430" width="210" height="20" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="445" y="445" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Risk: Medium | Return: Medium | Liquidity: Low</text>
+  </g>
+
+  <!-- Risk-Return Spectrum -->
+  <rect x="50" y="480" width="520" height="20" rx="4" fill="#f5f5f5" stroke="#666" stroke-width="1"/>
+  <text x="300" y="495" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Risk-Return Spectrum: Cash → Bonds → Index Funds → Stocks → Real Estate → Crypto</text>
+</svg>
+
+
+
+
+
+
+
+
+

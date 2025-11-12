@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" aria-label="Nested loops creating a pattern grid">
+  <rect width="600" height="500" fill="#E8F5E9"/>
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2E7D32" text-anchor="middle">Nested Loops: Patterns!</text>
+  
+  <!-- Code box -->
+  <rect x="50" y="70" width="250" height="180" fill="#FFF" stroke="#4CAF50" stroke-width="2" rx="8"/>
+  <g font-family="monospace" font-size="13" fill="#333">
+    <text x="60" y="95" fill="#0277BD" font-weight="bold">for</text>
+    <text x="85" y="95">(row = 0; row &lt; 5; row++) {</text>
+    
+    <text x="80" y="125" fill="#9C27B0" font-weight="bold">for</text>
+    <text x="115" y="125">(col = 0; col &lt; 4; col++) {</text>
+    
+    <text x="100" y="155">drawStar();</text>
+    
+    <text x="80" y="185">}</text>
+    
+    <text x="80" y="215">drawNewLine();</text>
+    
+    <text x="60" y="240">}</text>
+  </g>
+  
+  <!-- Labels -->
+  <text x="320" y="115" font-family="Arial, sans-serif" font-size="14" fill="#0277BD" font-weight="bold">← Outer loop</text>
+  <text x="340" y="135" font-family="Arial, sans-serif" font-size="14" fill="#9C27B0" font-weight="bold">← Inner loop</text>
+  
+  <!-- Pattern output -->
+  <g transform="translate(350, 200)">
+    <text x="0" y="-10" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2E7D32">Output:</text>
+    
+    <!-- 5 rows × 4 cols of stars -->
+    <g fill="#FFD700" stroke="#F57C00" stroke-width="1.5">
+      <!-- Row 0 -->
+      <path d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(40, 0)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(80, 0)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(120, 0)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      
+      <!-- Row 1 -->
+      <path transform="translate(0, 40)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(40, 40)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(80, 40)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(120, 40)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      
+      <!-- Row 2 -->
+      <path transform="translate(0, 80)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(40, 80)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(80, 80)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(120, 80)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      
+      <!-- Row 3 -->
+      <path transform="translate(0, 120)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(40, 120)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(80, 120)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(120, 120)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      
+      <!-- Row 4 -->
+      <path transform="translate(0, 160)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(40, 160)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(80, 160)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+      <path transform="translate(120, 160)" d="M 0 0 L 3 8 L 12 8 L 5 13 L 8 21 L 0 16 L -8 21 L -5 13 L -12 8 L -3 8 Z"/>
+    </g>
+    
+    <!-- Labels -->
+    <text x="160" y="25" font-family="Arial, sans-serif" font-size="12" fill="#9C27B0">← 4 stars</text>
+    <text x="-70" y="100" font-family="Arial, sans-serif" font-size="12" fill="#0277BD" transform="rotate(-90 -70 100)">5 rows</text>
+  </g>
+  
+  <!-- Explanation box -->
+  <rect x="50" y="420" width="500" height="70" fill="#FFF" stroke="#2E7D32" stroke-width="2" rx="8"/>
+  <text x="300" y="442" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">How Nested Loops Work:</text>
+  <text x="300" y="462" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">Outer loop runs 5 times (rows)</text>
+  <text x="300" y="480" font-family="Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle">For EACH row, inner loop runs 4 times (columns) = 5 × 4 = 20 stars!</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

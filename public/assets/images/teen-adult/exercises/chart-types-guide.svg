@@ -1,0 +1,118 @@
+<svg width="500" height="400" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="250" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    Chart Types Guide
+  </text>
+  
+  <!-- Line Chart Example -->
+  <g transform="translate(50, 60)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Line Chart</text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="10" fill="#666">Trends over time</text>
+    <rect x="0" y="20" width="80" height="60" fill="white" stroke="#ddd" stroke-width="1"/>
+    <!-- Line chart -->
+    <polyline points="10,70 20,60 30,50 40,45 50,40 60,35 70,30" stroke="#007bff" stroke-width="2" fill="none"/>
+    <circle cx="10" cy="70" r="2" fill="#007bff"/>
+    <circle cx="20" cy="60" r="2" fill="#007bff"/>
+    <circle cx="30" cy="50" r="2" fill="#007bff"/>
+    <circle cx="40" cy="45" r="2" fill="#007bff"/>
+    <circle cx="50" cy="40" r="2" fill="#007bff"/>
+    <circle cx="60" cy="35" r="2" fill="#007bff"/>
+    <circle cx="70" cy="30" r="2" fill="#007bff"/>
+  </g>
+  
+  <!-- Bar Chart Example -->
+  <g transform="translate(150, 60)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Bar Chart</text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="10" fill="#666">Compare categories</text>
+    <rect x="0" y="20" width="80" height="60" fill="white" stroke="#ddd" stroke-width="1"/>
+    <!-- Bar chart -->
+    <rect x="10" y="50" width="8" height="20" fill="#28a745"/>
+    <rect x="22" y="40" width="8" height="30" fill="#28a745"/>
+    <rect x="34" y="45" width="8" height="25" fill="#28a745"/>
+    <rect x="46" y="35" width="8" height="35" fill="#28a745"/>
+    <rect x="58" y="55" width="8" height="15" fill="#28a745"/>
+  </g>
+  
+  <!-- Pie Chart Example -->
+  <g transform="translate(250, 60)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Pie Chart</text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="10" fill="#666">Parts of a whole</text>
+    <rect x="0" y="20" width="80" height="60" fill="white" stroke="#ddd" stroke-width="1"/>
+    <!-- Pie chart -->
+    <circle cx="40" cy="50" r="25" fill="#ffc107"/>
+    <path d="M 40 50 L 65 50 A 25 25 0 0 1 40 25 Z" fill="#dc3545"/>
+    <path d="M 40 50 L 40 25 A 25 25 0 0 1 15 50 Z" fill="#17a2b8"/>
+    <path d="M 40 50 L 15 50 A 25 25 0 0 1 40 75 Z" fill="#6f42c1"/>
+  </g>
+  
+  <!-- Scatter Plot Example -->
+  <g transform="translate(350, 60)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Scatter Plot</text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="10" fill="#666">Relationships</text>
+    <rect x="0" y="20" width="80" height="60" fill="white" stroke="#ddd" stroke-width="1"/>
+    <!-- Scatter plot -->
+    <circle cx="20" cy="60" r="2" fill="#fd7e14"/>
+    <circle cx="30" cy="55" r="2" fill="#fd7e14"/>
+    <circle cx="40" cy="50" r="2" fill="#fd7e14"/>
+    <circle cx="50" cy="45" r="2" fill="#fd7e14"/>
+    <circle cx="60" cy="40" r="2" fill="#fd7e14"/>
+    <circle cx="25" cy="65" r="2" fill="#fd7e14"/>
+    <circle cx="35" cy="60" r="2" fill="#fd7e14"/>
+    <circle cx="45" cy="55" r="2" fill="#fd7e14"/>
+    <circle cx="55" cy="50" r="2" fill="#fd7e14"/>
+  </g>
+  
+  <!-- Use Cases Section -->
+  <g transform="translate(50, 160)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">When to Use Each Chart Type:</text>
+    
+    <g transform="translate(0, 25)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#007bff">Line Charts:</text>
+      <text x="0" y="15" font-family="Arial, sans-serif" font-size="11" fill="#666">• Stock prices over time</text>
+      <text x="0" y="28" font-family="Arial, sans-serif" font-size="11" fill="#666">• Temperature changes</text>
+      <text x="0" y="41" font-family="Arial, sans-serif" font-size="11" fill="#666">• Website traffic trends</text>
+    </g>
+    
+    <g transform="translate(200, 25)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#28a745">Bar Charts:</text>
+      <text x="0" y="15" font-family="Arial, sans-serif" font-size="11" fill="#666">• Sales by product</text>
+      <text x="0" y="28" font-family="Arial, sans-serif" font-size="11" fill="#666">• Survey responses</text>
+      <text x="0" y="41" font-family="Arial, sans-serif" font-size="11" fill="#666">• Performance metrics</text>
+    </g>
+    
+    <g transform="translate(0, 90)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffc107">Pie Charts:</text>
+      <text x="0" y="15" font-family="Arial, sans-serif" font-size="11" fill="#666">• Budget allocation</text>
+      <text x="0" y="28" font-family="Arial, sans-serif" font-size="11" fill="#666">• Market share</text>
+      <text x="0" y="41" font-family="Arial, sans-serif" font-size="11" fill="#666">• Population demographics</text>
+    </g>
+    
+    <g transform="translate(200, 90)">
+      <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#fd7e14">Scatter Plots:</text>
+      <text x="0" y="15" font-family="Arial, sans-serif" font-size="11" fill="#666">• Height vs weight</text>
+      <text x="0" y="28" font-family="Arial, sans-serif" font-size="11" fill="#666">• Price vs quality</text>
+      <text x="0" y="41" font-family="Arial, sans-serif" font-size="11" fill="#666">• Study time vs grades</text>
+    </g>
+  </g>
+  
+  <!-- Best Practices -->
+  <g transform="translate(50, 320)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">Best Practices:</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="11" fill="#666">• Keep it simple and clear</text>
+    <text x="0" y="35" font-family="Arial, sans-serif" font-size="11" fill="#666">• Use appropriate colors</text>
+    <text x="200" y="20" font-family="Arial, sans-serif" font-size="11" fill="#666">• Label axes and data points</text>
+    <text x="200" y="35" font-family="Arial, sans-serif" font-size="11" fill="#666">• Choose the right chart for your data</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

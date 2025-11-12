@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FFE082"/>
+        <stop offset="100%" stop-color="#FFAB91"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#g)"/>
+    
+<text x="512.0" y="90" font-family="Arial" font-size="60" text-anchor="middle" fill="#263238">pH Scale</text>
+
+      <defs>
+        <linearGradient id="phg" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#E53935"/>
+          <stop offset="50%" stop-color="#FFEB3B"/>
+          <stop offset="100%" stop-color="#43A047"/>
+        </linearGradient>
+      </defs>
+      <rect x="160" y="520" width="700" height="80" rx="20" fill="url(#phg)"/>
+      <text x="160" y="650" font-size="40" font-family="Arial" fill="#E53935">0</text>
+      <text x="852" y="650" font-size="40" font-family="Arial" fill="#43A047">14</text>
+    
+</svg>

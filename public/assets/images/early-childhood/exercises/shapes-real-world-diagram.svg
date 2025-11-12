@@ -1,0 +1,95 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .shape { stroke: #333; stroke-width: 2; fill: none; }
+      .object { font-size: 24px; }
+      .text { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; }
+      .title { font-size: 18px; font-weight: bold; }
+      .label { font-size: 12px; }
+      .match { fill: #4caf50; }
+      .circle { fill: #FF6B6B; }
+      .square { fill: #4ECDC4; }
+      .triangle { fill: #45B7D1; }
+      .rectangle { fill: #96CEB4; }
+      .star { fill: #FFEAA7; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" class="text title" fill="#333">Shapes in the Real World</text>
+  
+  <!-- Objects and their shapes -->
+  <g transform="translate(50, 60)">
+    <!-- Pizza (Circle) -->
+    <g>
+      <text x="50" y="20" class="object">🍕</text>
+      <text x="50" y="40" class="text">Pizza</text>
+      <circle cx="50" cy="60" r="15" class="shape circle"/>
+      <text x="50" y="85" class="text label">Circle</text>
+    </g>
+    
+    <!-- Window (Square) -->
+    <g>
+      <text x="120" y="20" class="object">🪟</text>
+      <text x="120" y="40" class="text">Window</text>
+      <rect x="105" y="45" width="30" height="30" class="shape square"/>
+      <text x="120" y="85" class="text label">Square</text>
+    </g>
+    
+    <!-- House (Triangle) -->
+    <g>
+      <text x="190" y="20" class="object">🏠</text>
+      <text x="190" y="40" class="text">Roof</text>
+      <polygon points="190,45 175,60 205,60" class="shape triangle"/>
+      <text x="190" y="85" class="text label">Triangle</text>
+    </g>
+    
+    <!-- Book (Rectangle) -->
+    <g>
+      <text x="260" y="20" class="object">📚</text>
+      <text x="260" y="40" class="text">Book</text>
+      <rect x="245" y="50" width="40" height="25" class="shape rectangle"/>
+      <text x="260" y="85" class="text label">Rectangle</text>
+    </g>
+    
+    <!-- Starfish (Star) -->
+    <g>
+      <text x="330" y="20" class="object">⭐</text>
+      <text x="330" y="40" class="text">Starfish</text>
+      <polygon points="330,45 325,55 335,55 320,60 325,70 330,65 335,70 340,60 325,55" class="shape star"/>
+      <text x="330" y="85" class="text label">Star</text>
+    </g>
+  </g>
+  
+  <!-- Matching Game -->
+  <g transform="translate(50, 150)">
+    <rect x="0" y="0" width="300" height="80" fill="#e8f5e8" stroke="#4caf50" stroke-width="2" rx="8"/>
+    <text x="150" y="25" class="text" font-size="16" fill="#2e7d32">Match Objects to Shapes!</text>
+    <text x="150" y="45" class="text" font-size="14" fill="#666">Click the correct shape for each object</text>
+    <text x="150" y="65" class="text" font-size="14" fill="#666">Learn how shapes appear in everyday life</text>
+  </g>
+  
+  <!-- Learning Benefits -->
+  <g transform="translate(20, 250)">
+    <text x="0" y="0" class="text" font-size="12" fill="#666">✓ Real-world connections</text>
+    <text x="120" y="0" class="text" font-size="12" fill="#666">✓ Pattern recognition</text>
+    <text x="240" y="0" class="text" font-size="12" fill="#666">✓ Spatial awareness</text>
+  </g>
+  
+  <!-- Fun Fact -->
+  <g transform="translate(50, 280)">
+    <text x="0" y="0" class="text" font-size="11" fill="#666">💡 Shapes help us understand and organize our world!</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

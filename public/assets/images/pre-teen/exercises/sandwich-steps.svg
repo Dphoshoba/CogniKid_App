@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" aria-label="Step-by-step algorithm for making a sandwich">
+  <rect width="700" height="500" fill="#FFF8E1"/>
+  <text x="350" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F57C00" text-anchor="middle">Algorithm: Make a Sandwich</text>
+  <text x="350" y="60" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">(Step-by-step instructions)</text>
+  
+  <!-- Step 1 -->
+  <g>
+    <rect x="50" y="90" width="280" height="70" fill="#FFE082" stroke="#F57C00" stroke-width="3" rx="8"/>
+    <text x="70" y="115" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E65100">Step 1:</text>
+    <text x="70" y="140" font-family="Arial, sans-serif" font-size="16" fill="#555">Get 2 slices of bread</text>
+  </g>
+  
+  <!-- Arrow -->
+  <path d="M 190 165 L 190 185" stroke="#F57C00" stroke-width="3" marker-end="url(#arrowOrange)"/>
+  
+  <!-- Step 2 -->
+  <g>
+    <rect x="50" y="190" width="280" height="70" fill="#FFE082" stroke="#F57C00" stroke-width="3" rx="8"/>
+    <text x="70" y="215" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E65100">Step 2:</text>
+    <text x="70" y="240" font-family="Arial, sans-serif" font-size="16" fill="#555">Spread peanut butter on one slice</text>
+  </g>
+  
+  <!-- Arrow -->
+  <path d="M 190 265 L 190 285" stroke="#F57C00" stroke-width="3" marker-end="url(#arrowOrange)"/>
+  
+  <!-- Step 3 -->
+  <g>
+    <rect x="50" y="290" width="280" height="70" fill="#FFE082" stroke="#F57C00" stroke-width="3" rx="8"/>
+    <text x="70" y="315" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E65100">Step 3:</text>
+    <text x="70" y="340" font-family="Arial, sans-serif" font-size="16" fill="#555">Spread jelly on other slice</text>
+  </g>
+  
+  <!-- Arrow -->
+  <path d="M 190 365 L 190 385" stroke="#F57C00" stroke-width="3" marker-end="url(#arrowOrange)"/>
+  
+  <!-- Step 4 -->
+  <g>
+    <rect x="50" y="390" width="280" height="70" fill="#FFE082" stroke="#F57C00" stroke-width="3" rx="8"/>
+    <text x="70" y="415" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E65100">Step 4:</text>
+    <text x="70" y="440" font-family="Arial, sans-serif" font-size="16" fill="#555">Put slices together</text>
+  </g>
+  
+  <!-- Visual representation -->
+  <g transform="translate(400, 100)">
+    <text x="100" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#F57C00" text-anchor="middle">Visual:</text>
+    
+    <!-- Bread slices -->
+    <rect x="20" y="20" width="80" height="15" fill="#D2691E" rx="7"/>
+    <rect x="120" y="20" width="80" height="15" fill="#D2691E" rx="7"/>
+    <text x="100" y="55" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">1. Two slices</text>
+    
+    <!-- PB and Jelly -->
+    <rect x="20" y="90" width="80" height="15" fill="#D2691E" rx="7"/>
+    <rect x="23" y="93" width="74" height="9" fill="#CD853F" rx="4"/>
+    <rect x="120" y="90" width="80" height="15" fill="#D2691E" rx="7"/>
+    <rect x="123" y="93" width="74" height="9" fill="#8B008B" rx="4"/>
+    <text x="100" y="125" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">2-3. Add spreads</text>
+    
+    <!-- Complete sandwich -->
+    <g transform="translate(0, 170)">
+      <rect x="60" y="0" width="80" height="15" fill="#D2691E" rx="7"/>
+      <rect x="63" y="3" width="74" height="9" fill="#CD853F" rx="4"/>
+      <rect x="63" y="9" width="74" height="6" fill="#8B008B" rx="3"/>
+      <rect x="60" y="12" width="80" height="15" fill="#D2691E" rx="7"/>
+      <text x="100" y="50" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">4. Done!</text>
+      <text x="100" y="70" font-family="Arial, sans-serif" font-size="16" fill="#4CAF50" font-weight="bold" text-anchor="middle">✓ Success!</text>
+    </g>
+  </g>
+  
+  <defs>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#F57C00"/>
+    </marker>
+  </defs>
+  
+  <!-- Key concept box -->
+  <rect x="370" y="350" width="280" height="110" fill="#FFF" stroke="#F57C00" stroke-width="2" rx="8"/>
+  <text x="510" y="375" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#F57C00" text-anchor="middle">What is an Algorithm?</text>
+  <text x="510" y="400" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">A set of step-by-step</text>
+  <text x="510" y="418" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">instructions to solve a problem</text>
+  <text x="510" y="436" font-family="Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">or complete a task.</text>
+  <text x="510" y="454" font-family="Arial, sans-serif" font-size="12" fill="#4CAF50" text-anchor="middle">Order matters!</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

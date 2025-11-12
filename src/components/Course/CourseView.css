@@ -1,0 +1,331 @@
+/* Modern Course View - Horizontal Learning Journey */
+
+.course-view-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #E3F2FD 0%, #BBDEFB 50%, #90CAF9 100%);
+  padding: 20px;
+  padding-bottom: 100px; /* Space for floating nav */
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.course-view-header {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  animation: fadeInDown 0.5s ease-out;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.course-view-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1565C0;
+  margin-bottom: 12px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.course-view-header p {
+  font-size: 18px;
+  color: #424242;
+  margin: 0;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.module-content-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.theory-card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Prerequisites Section */
+.prerequisites-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 2px solid #E3F2FD;
+}
+
+.prerequisites-section h3 {
+  font-size: 20px;
+  color: #1565C0;
+  margin-bottom: 12px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.prerequisites-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.prerequisites-section li {
+  padding: 8px 0;
+  color: #424242;
+  font-size: 16px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+/* Start Course Section */
+.start-course-section {
+  margin-top: 32px;
+  text-align: center;
+  padding-top: 24px;
+  border-top: 2px solid #E3F2FD;
+}
+
+.start-course-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 36px;
+  background: linear-gradient(135deg, #42A5F5 0%, #1E88E5 100%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+  box-shadow: 0 6px 20px rgba(30, 136, 229, 0.3);
+}
+
+.start-course-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(30, 136, 229, 0.4);
+}
+
+.start-course-button:active {
+  transform: translateY(-2px);
+}
+
+.start-icon {
+  font-size: 24px;
+}
+
+.start-hint {
+  margin-top: 12px;
+  color: #757575;
+  font-size: 14px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+/* Modules Section */
+.modules-section {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modules-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1565C0;
+  margin-bottom: 24px;
+  text-align: center;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+/* Module Card */
+.module-card {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  border: 3px solid #E3F2FD;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.module-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #FFE082, #A5D6A7, #F8BBD0, #CE93D8, #90CAF9);
+}
+
+.module-card:hover {
+  transform: translateY(-8px);
+  border-color: #42A5F5;
+  box-shadow: 0 12px 32px rgba(66, 165, 245, 0.2);
+}
+
+.module-card:active {
+  transform: translateY(-4px);
+}
+
+.module-card.completed {
+  border-color: #4CAF50;
+  background: linear-gradient(to bottom, white 0%, #F1F8F4 100%);
+}
+
+.module-number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #42A5F5 0%, #1E88E5 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+  box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
+}
+
+.module-card.completed .module-number {
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+}
+
+.module-card-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1565C0;
+  margin-bottom: 12px;
+  margin-top: 0;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.module-card-description {
+  font-size: 16px;
+  color: #424242;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.module-completed-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #A5D6A7 0%, #81C784 100%);
+  color: #2E7D32;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-family: 'Poppins', 'Nunito Sans', sans-serif;
+}
+
+.module-arrow {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 24px;
+  color: #42A5F5;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.module-card:hover .module-arrow {
+  transform: translateX(8px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .course-view-container {
+    padding: 15px;
+    padding-bottom: 90px;
+  }
+  
+  .course-view-header {
+    padding: 24px 20px;
+  }
+  
+  .course-view-header h1 {
+    font-size: 28px;
+  }
+  
+  .theory-card {
+    padding: 20px;
+  }
+
+  .modules-title {
+    font-size: 28px;
+  }
+
+  .modules-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 10px;
+  }
+
+  .module-card {
+    padding: 20px;
+  }
+
+  .start-course-button {
+    padding: 16px 28px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modules-title {
+    font-size: 24px;
+  }
+
+  .module-card-title {
+    font-size: 20px;
+  }
+}
+

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="200" viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft Fabric -->
+  <g transform="translate(100,100)">
+    <!-- Fabric texture pattern -->
+    <defs>
+      <pattern id="fabric-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+        <path d="M0,5 Q2.5,0 5,5 T10,5" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+        <path d="M0,0 Q2.5,5 5,0 T10,0" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect x="-40" y="-40" width="80" height="80" fill="url(#fabric-pattern)" stroke="#ccc"/>
+    <text x="0" y="60" text-anchor="middle" fill="#333" font-size="16">Soft fabric</text>
+  </g>
+  
+  <!-- Hard Plastic -->
+  <g transform="translate(300,100)">
+    <!-- Plastic texture pattern -->
+    <defs>
+      <pattern id="plastic-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+        <rect width="10" height="10" fill="#f5f5f5"/>
+        <path d="M0,0 L10,10 M10,0 L0,10" stroke="#e0e0e0" stroke-width="0.5"/>
+      </pattern>
+    </defs>
+    <rect x="-40" y="-40" width="80" height="80" fill="url(#plastic-pattern)" stroke="#ccc"/>
+    <text x="0" y="60" text-anchor="middle" fill="#333" font-size="16">Hard plastic</text>
+  </g>
+  
+  <!-- Rough Wood -->
+  <g transform="translate(500,100)">
+    <!-- Wood texture pattern -->
+    <defs>
+      <pattern id="wood-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+        <rect width="20" height="20" fill="#d2b48c"/>
+        <path d="M0,0 L20,0 M0,10 L20,10" stroke="#8b4513" stroke-width="2" stroke-opacity="0.3"/>
+      </pattern>
+    </defs>
+    <rect x="-40" y="-40" width="80" height="80" fill="url(#wood-pattern)" stroke="#8b4513"/>
+    <text x="0" y="60" text-anchor="middle" fill="#333" font-size="16">Rough wood</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

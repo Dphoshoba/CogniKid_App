@@ -1,0 +1,91 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    HTML Document Structure Guide
+  </text>
+  
+  <!-- HTML Structure Tree -->
+  <g transform="translate(50, 60)">
+    <!-- DOCTYPE -->
+    <rect x="0" y="0" width="500" height="30" fill="#e3f2fd" stroke="#2196f3" stroke-width="2" rx="4"/>
+    <text x="10" y="20" font-family="monospace" font-size="12" fill="#1976d2">&lt;!DOCTYPE html&gt;</text>
+    
+    <!-- HTML Root -->
+    <rect x="0" y="40" width="500" height="30" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2" rx="4"/>
+    <text x="10" y="60" font-family="monospace" font-size="12" fill="#7b1fa2">&lt;html lang="en"&gt;</text>
+    
+    <!-- HEAD Section -->
+    <rect x="20" y="80" width="460" height="30" fill="#e8f5e8" stroke="#4caf50" stroke-width="2" rx="4"/>
+    <text x="30" y="100" font-family="monospace" font-size="12" fill="#388e3c">&lt;head&gt;</text>
+    
+    <!-- Meta and Title -->
+    <rect x="40" y="120" width="420" height="25" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="2"/>
+    <text x="50" y="137" font-family="monospace" font-size="10" fill="#f57c00">&lt;meta charset="UTF-8"&gt;</text>
+    
+    <rect x="40" y="150" width="420" height="25" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="2"/>
+    <text x="50" y="167" font-family="monospace" font-size="10" fill="#f57c00">&lt;title&gt;My Website&lt;/title&gt;</text>
+    
+    <rect x="40" y="180" width="420" height="25" fill="#fff3e0" stroke="#ff9800" stroke-width="1" rx="2"/>
+    <text x="50" y="197" font-family="monospace" font-size="10" fill="#f57c00">&lt;link rel="stylesheet" href="styles.css"&gt;</text>
+    
+    <!-- Close HEAD -->
+    <rect x="20" y="215" width="460" height="30" fill="#e8f5e8" stroke="#4caf50" stroke-width="2" rx="4"/>
+    <text x="30" y="235" font-family="monospace" font-size="12" fill="#388e3c">&lt;/head&gt;</text>
+    
+    <!-- BODY Section -->
+    <rect x="20" y="255" width="460" height="30" fill="#fce4ec" stroke="#e91e63" stroke-width="2" rx="4"/>
+    <text x="30" y="275" font-family="monospace" font-size="12" fill="#c2185b">&lt;body&gt;</text>
+    
+    <!-- Semantic Elements -->
+    <rect x="40" y="295" width="420" height="25" fill="#e1f5fe" stroke="#03a9f4" stroke-width="1" rx="2"/>
+    <text x="50" y="312" font-family="monospace" font-size="10" fill="#0277bd">&lt;header&gt;...&lt;/header&gt;</text>
+    
+    <rect x="40" y="325" width="420" height="25" fill="#e1f5fe" stroke="#03a9f4" stroke-width="1" rx="2"/>
+    <text x="50" y="342" font-family="monospace" font-size="10" fill="#0277bd">&lt;nav&gt;...&lt;/nav&gt;</text>
+    
+    <rect x="40" y="355" width="420" height="25" fill="#e1f5fe" stroke="#03a9f4" stroke-width="1" rx="2"/>
+    <text x="50" y="372" font-family="monospace" font-size="10" fill="#0277bd">&lt;main&gt;...&lt;/main&gt;</text>
+    
+    <rect x="40" y="385" width="420" height="25" fill="#e1f5fe" stroke="#03a9f4" stroke-width="1" rx="2"/>
+    <text x="50" y="402" font-family="monospace" font-size="10" fill="#0277bd">&lt;footer&gt;...&lt;/footer&gt;</text>
+    
+    <!-- Close BODY -->
+    <rect x="20" y="420" width="460" height="30" fill="#fce4ec" stroke="#e91e63" stroke-width="2" rx="4"/>
+    <text x="30" y="440" font-family="monospace" font-size="12" fill="#c2185b">&lt;/body&gt;</text>
+    
+    <!-- Close HTML -->
+    <rect x="0" y="460" width="500" height="30" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2" rx="4"/>
+    <text x="10" y="480" font-family="monospace" font-size="12" fill="#7b1fa2">&lt;/html&gt;</text>
+  </g>
+  
+  <!-- Legend -->
+  <g transform="translate(50, 10)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#333">Key Elements:</text>
+    <rect x="0" y="5" width="15" height="15" fill="#e3f2fd" stroke="#2196f3"/>
+    <text x="20" y="17" font-family="Arial, sans-serif" font-size="10" fill="#333">DOCTYPE</text>
+    
+    <rect x="80" y="5" width="15" height="15" fill="#f3e5f5" stroke="#9c27b0"/>
+    <text x="100" y="17" font-family="Arial, sans-serif" font-size="10" fill="#333">HTML Root</text>
+    
+    <rect x="160" y="5" width="15" height="15" fill="#e8f5e8" stroke="#4caf50"/>
+    <text x="180" y="17" font-family="Arial, sans-serif" font-size="10" fill="#333">Head</text>
+    
+    <rect x="220" y="5" width="15" height="15" fill="#fce4ec" stroke="#e91e63"/>
+    <text x="240" y="17" font-family="Arial, sans-serif" font-size="10" fill="#333">Body</text>
+    
+    <rect x="280" y="5" width="15" height="15" fill="#e1f5fe" stroke="#03a9f4"/>
+    <text x="300" y="17" font-family="Arial, sans-serif" font-size="10" fill="#333">Semantic</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Face circle -->
+  <circle cx="100" cy="100" r="90" fill="#FFE0B2" stroke="#F57C00" stroke-width="4"/>
+  <!-- Eyes -->
+  <circle cx="65" cy="80" r="12" fill="#4E342E"/>
+  <circle cx="135" cy="80" r="12" fill="#4E342E"/>
+  <!-- Sad mouth -->
+  <path d="M60,140 Q100,100 140,140" fill="none" stroke="#4E342E" stroke-width="6" stroke-linecap="round"/>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

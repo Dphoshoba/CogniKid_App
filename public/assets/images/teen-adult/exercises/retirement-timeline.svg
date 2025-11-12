@@ -1,0 +1,100 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Retirement Savings Timeline</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">The Power of Starting Early</text>
+
+  <!-- Timeline -->
+  <g>
+    <!-- Age 25 -->
+    <rect x="50" y="80" width="100" height="120" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+    <text x="100" y="100" font-family="Arial" font-size="14" fill="#4caf50" text-anchor="middle" font-weight="bold">Age 25</text>
+    <text x="100" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Start Saving</text>
+    <rect x="60" y="130" width="80" height="40" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="100" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$200/month</text>
+    <text x="100" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">40 years to go</text>
+    <rect x="60" y="180" width="80" height="20" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="100" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$1.2M at 65</text>
+
+    <!-- Arrow 1 -->
+    <path d="M150 140 L180 140" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Age 35 -->
+    <rect x="190" y="80" width="100" height="120" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+    <text x="240" y="100" font-family="Arial" font-size="14" fill="#2196f3" text-anchor="middle" font-weight="bold">Age 35</text>
+    <text x="240" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Still Good</text>
+    <rect x="200" y="130" width="80" height="40" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="240" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$400/month</text>
+    <text x="240" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">30 years to go</text>
+    <rect x="200" y="180" width="80" height="20" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="240" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$600K at 65</text>
+
+    <!-- Arrow 2 -->
+    <path d="M290 140 L320 140" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Age 45 -->
+    <rect x="330" y="80" width="100" height="120" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+    <text x="380" y="100" font-family="Arial" font-size="14" fill="#ff9800" text-anchor="middle" font-weight="bold">Age 45</text>
+    <text x="380" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Catch Up</text>
+    <rect x="340" y="130" width="80" height="40" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="380" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$800/month</text>
+    <text x="380" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">20 years to go</text>
+    <rect x="340" y="180" width="80" height="20" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="380" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$400K at 65</text>
+
+    <!-- Arrow 3 -->
+    <path d="M430 140 L460 140" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Age 55 -->
+    <rect x="470" y="80" width="100" height="120" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+    <text x="520" y="100" font-family="Arial" font-size="14" fill="#9c27b0" text-anchor="middle" font-weight="bold">Age 55</text>
+    <text x="520" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Last Chance</text>
+    <rect x="480" y="130" width="80" height="40" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="520" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$2000/month</text>
+    <text x="520" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">10 years to go</text>
+    <rect x="480" y="180" width="80" height="20" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="520" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">$200K at 65</text>
+  </g>
+
+  <!-- Key Insights -->
+  <rect x="50" y="220" width="520" height="120" rx="8" fill="#f5f5f5" stroke="#666" stroke-width="2"/>
+  <text x="310" y="240" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Key Insights</text>
+  
+  <text x="80" y="265" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Starting at 25:</text>
+  <text x="80" y="280" font-family="Arial" font-size="11" fill="#333">$200/month × 40 years = $1.2M</text>
+  <text x="80" y="295" font-family="Arial" font-size="11" fill="#333">Total invested: $96K</text>
+  <text x="80" y="310" font-family="Arial" font-size="11" fill="#333">Growth: $1.1M (compound interest!)</text>
+  
+  <text x="320" y="265" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Starting at 45:</text>
+  <text x="320" y="280" font-family="Arial" font-size="11" fill="#333">$800/month × 20 years = $400K</text>
+  <text x="320" y="295" font-family="Arial" font-size="11" fill="#333">Total invested: $192K</text>
+  <text x="320" y="310" font-family="Arial" font-size="11" fill="#333">Growth: $208K (much less!)</text>
+
+  <!-- The Magic of Time -->
+  <rect x="50" y="360" width="520" height="120" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="310" y="380" font-family="Arial" font-size="16" fill="#4caf50" text-anchor="middle" font-weight="bold">The Magic of Time</text>
+  
+  <text x="80" y="405" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Every year you wait costs you thousands:</text>
+  <text x="80" y="420" font-family="Arial" font-size="11" fill="#333">• Age 25 vs 26: $50K+ difference at retirement</text>
+  <text x="80" y="435" font-family="Arial" font-size="11" fill="#333">• Age 25 vs 35: $500K+ difference at retirement</text>
+  <text x="80" y="450" font-family="Arial" font-size="11" fill="#333">• Age 25 vs 45: $800K+ difference at retirement</text>
+  
+  <text x="320" y="405" font-family="Arial" font-size="12" fill="#333" font-weight="bold">The earlier you start:</text>
+  <text x="320" y="420" font-family="Arial" font-size="11" fill="#333">• The less you need to save monthly</text>
+  <text x="320" y="435" font-family="Arial" font-size="11" fill="#333">• The more compound interest works for you</text>
+  <text x="320" y="450" font-family="Arial" font-size="11" fill="#333">• The more financial freedom you'll have</text>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

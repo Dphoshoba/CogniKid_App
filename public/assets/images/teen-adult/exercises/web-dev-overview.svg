@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" aria-label="Web development stack overview">
+  <rect width="800" height="400" fill="#F5F5F5"/>
+  
+  <!-- Title -->
+  <text x="400" y="35" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#333" text-anchor="middle">The Web Development Stack</text>
+  
+  <!-- Frontend -->
+  <g>
+    <rect x="50" y="80" width="220" height="280" fill="#E3F2FD" stroke="#2196F3" stroke-width="3" rx="10"/>
+    <text x="160" y="110" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1976D2" text-anchor="middle">FRONTEND</text>
+    <text x="160" y="135" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">(What users see)</text>
+    
+    <!-- HTML -->
+    <rect x="70" y="155" width="180" height="50" fill="#FF6B6B" rx="5"/>
+    <text x="160" y="185" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFF" text-anchor="middle">HTML</text>
+    <text x="160" y="200" font-family="Arial, sans-serif" font-size="12" fill="#FFF" text-anchor="middle">Structure & Content</text>
+    
+    <!-- CSS -->
+    <rect x="70" y="215" width="180" height="50" fill="#2196F3" rx="5"/>
+    <text x="160" y="245" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFF" text-anchor="middle">CSS</text>
+    <text x="160" y="260" font-family="Arial, sans-serif" font-size="12" fill="#FFF" text-anchor="middle">Styling & Design</text>
+    
+    <!-- JavaScript -->
+    <rect x="70" y="275" width="180" height="50" fill="#FFD54F" rx="5"/>
+    <text x="160" y="305" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333" text-anchor="middle">JavaScript</text>
+    <text x="160" y="320" font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">Interactivity & Logic</text>
+  </g>
+  
+  <!-- Plus sign -->
+  <text x="300" y="230" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#4CAF50">+</text>
+  
+  <!-- Backend -->
+  <g>
+    <rect x="340" y="80" width="220" height="280" fill="#E8F5E9" stroke="#4CAF50" stroke-width="3" rx="10"/>
+    <text x="450" y="110" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">BACKEND</text>
+    <text x="450" y="135" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">(Server logic)</text>
+    
+    <!-- Server -->
+    <rect x="360" y="155" width="180" height="50" fill="#4CAF50" rx="5"/>
+    <text x="450" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFF" text-anchor="middle">Server</text>
+    <text x="450" y="200" font-family="Arial, sans-serif" font-size="11" fill="#FFF" text-anchor="middle">Node.js, Python, etc.</text>
+    
+    <!-- Database -->
+    <rect x="360" y="215" width="180" height="50" fill="#66BB6A" rx="5"/>
+    <text x="450" y="245" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFF" text-anchor="middle">Database</text>
+    <text x="450" y="260" font-family="Arial, sans-serif" font-size="11" fill="#FFF" text-anchor="middle">MongoDB, PostgreSQL</text>
+    
+    <!-- APIs -->
+    <rect x="360" y="275" width="180" height="50" fill="#81C784" rx="5"/>
+    <text x="450" y="305" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFF" text-anchor="middle">APIs</text>
+    <text x="450" y="320" font-family="Arial, sans-serif" font-size="11" fill="#FFF" text-anchor="middle">Connect frontend & backend</text>
+  </g>
+  
+  <!-- Equals sign -->
+  <text x="590" y="230" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#FF9800">=</text>
+  
+  <!-- Result -->
+  <g>
+    <rect x="630" y="150" width="140" height="100" fill="#FFF" stroke="#FF9800" stroke-width="3" rx="10"/>
+    <text x="700" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FF9800" text-anchor="middle">Full Stack</text>
+    <text x="700" y="205" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Complete</text>
+    <text x="700" y="225" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Web App!</text>
+  </g>
+  
+  <!-- Note -->
+  <text x="400" y="385" font-family="Arial, sans-serif" font-size="14" fill="#888" text-anchor="middle">Start with Frontend, then learn Backend when ready!</text>
+</svg>
+
+
+
+
+
+

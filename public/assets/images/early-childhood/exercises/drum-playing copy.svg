@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FFF59D"/>
+        <stop offset="100%" stop-color="#A5D6A7"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#g)"/>
+    
+<text x="512.0" y="90" font-family="Arial" font-size="60" text-anchor="middle" fill="#263238">Drum Playing</text>
+
+      <circle cx="512" cy="560" r="200" fill="#E1F5FE" stroke="#1976D2" stroke-width="14"/>
+      <rect x="312" y="720" width="400" height="60" rx="30" fill="#1976D2" opacity="0.8"/>
+      <line x1="380" y1="350" x2="470" y2="500" stroke="#8D6E63" stroke-width="20" stroke-linecap="round"/>
+      <line x1="644" y1="350" x2="554" y2="500" stroke="#8D6E63" stroke-width="20" stroke-linecap="round"/>
+      <circle cx="380" cy="350" r="24" fill="#FF8A65"/>
+      <circle cx="644" cy="350" r="24" fill="#FF8A65"/>
+    
+</svg>

@@ -1,0 +1,53 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="150" cy="150" r="140" fill="white" stroke="#333" stroke-width="2"/>
+  
+  <!-- Color wheel segments -->
+  <!-- Red segment -->
+  <path d="M 150 10 A 140 140 0 0 1 240 150 L 150 150 Z" fill="#FF0000"/>
+  
+  <!-- Orange segment -->
+  <path d="M 240 150 A 140 140 0 0 1 240 150 L 150 150 Z" fill="#FF8000"/>
+  
+  <!-- Yellow segment -->
+  <path d="M 240 150 A 140 140 0 0 1 150 290 L 150 150 Z" fill="#FFFF00"/>
+  
+  <!-- Green segment -->
+  <path d="M 150 290 A 140 140 0 0 1 60 150 L 150 150 Z" fill="#00FF00"/>
+  
+  <!-- Blue segment -->
+  <path d="M 60 150 A 140 140 0 0 1 150 10 L 150 150 Z" fill="#0000FF"/>
+  
+  <!-- Purple segment -->
+  <path d="M 150 10 A 140 140 0 0 1 240 150 L 150 150 Z" fill="#8000FF"/>
+  
+  <!-- Center circle -->
+  <circle cx="150" cy="150" r="60" fill="white" stroke="#333" stroke-width="2"/>
+  
+  <!-- Primary colors labels -->
+  <text x="150" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">RED</text>
+  <text x="220" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">YELLOW</text>
+  <text x="150" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#333">BLUE</text>
+  
+  <!-- Secondary colors labels -->
+  <text x="200" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333">ORANGE</text>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333">GREEN</text>
+  <text x="100" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333">PURPLE</text>
+  
+  <!-- Title -->
+  <text x="150" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Color Wheel</text>
+  
+  <!-- Complementary color lines -->
+  <line x1="150" y1="10" x2="150" y2="290" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="240" y1="150" x2="60" y2="150" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="195" y1="45" x2="105" y2="255" stroke="#333" stroke-width="2" stroke-dasharray="5,5"/>
+</svg>
+
+
+
+
+
+
+
+
+

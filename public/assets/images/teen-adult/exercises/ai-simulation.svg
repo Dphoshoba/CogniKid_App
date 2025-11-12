@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <!-- Neural Network Node Gradient -->
+        <radialGradient id="nodeGradient">
+            <stop offset="0%" stop-color="#6C5CE7"/>
+            <stop offset="100%" stop-color="#4834d4"/>
+        </radialGradient>
+        
+        <!-- Connection Gradient -->
+        <linearGradient id="connectionGradient">
+            <stop offset="0%" stop-color="#a8e6cf"/>
+            <stop offset="100%" stop-color="#3b9e78"/>
+        </linearGradient>
+        
+        <!-- Data Flow Animation -->
+        <circle id="dataPoint" r="3" fill="#FFD700">
+            <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+        </circle>
+    </defs>
+
+    <!-- Network Architecture -->
+    <g transform="translate(20, 20)">
+        <!-- Input Layer -->
+        <g class="input-layer">
+            <circle cx="50" cy="100" r="15" fill="url(#nodeGradient)">
+                <animate attributeName="r" values="15;17;15" dur="1s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="50" cy="150" r="15" fill="url(#nodeGradient)">
+                <animate attributeName="r" values="15;17;15" dur="1s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="50" cy="200" r="15" fill="url(#nodeGradient)">
+                <animate attributeName="r" values="15;17;15" dur="1s" repeatCount="indefinite"/>
+            </circle>
+            <text x="50" cy="250" text-anchor="middle" fill="#333">Input</text>
+        </g>
+
+        <!-- Hidden Layers -->
+        <g class="hidden-layer-1">
+            <circle cx="150" cy="75" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="150" cy="125" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="150" cy="175" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="150" cy="225" r="15" fill="url(#nodeGradient)"/>
+            <text x="150" cy="250" text-anchor="middle" fill="#333">Hidden 1</text>
+        </g>
+
+        <g class="hidden-layer-2">
+            <circle cx="250" cy="100" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="250" cy="150" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="250" cy="200" r="15" fill="url(#nodeGradient)"/>
+            <text x="250" cy="250" text-anchor="middle" fill="#333">Hidden 2</text>
+        </g>
+
+        <!-- Output Layer -->
+        <g class="output-layer">
+            <circle cx="350" cy="125" r="15" fill="url(#nodeGradient)"/>
+            <circle cx="350" cy="175" r="15" fill="url(#nodeGradient)"/>
+            <text x="350" cy="250" text-anchor="middle" fill="#333">Output</text>
+        </g>
+
+        <!-- Connections -->
+        <g class="connections" stroke="url(#connectionGradient)" stroke-width="2">
+            <!-- Input to Hidden 1 -->
+            <path d="M65 100 L135 75" opacity="0.6">
+                <animate attributeName="stroke-dasharray" values="5,5;2,8;5,5" dur="1s" repeatCount="indefinite"/>
+            </path>
+            <path d="M65 150 L135 125" opacity="0.6"/>
+            <path d="M65 200 L135 175" opacity="0.6"/>
+            
+            <!-- Hidden 1 to Hidden 2 -->
+            <path d="M165 75 L235 100" opacity="0.6"/>
+            <path d="M165 125 L235 150" opacity="0.6"/>
+            <path d="M165 175 L235 200" opacity="0.6"/>
+            
+            <!-- Hidden 2 to Output -->
+            <path d="M265 100 L335 125" opacity="0.6"/>
+            <path d="M265 150 L335 175" opacity="0.6"/>
+        </g>
+
+        <!-- Data Flow Animation -->
+        <g class="data-flow">
+            <use href="#dataPoint">
+                <animateMotion path="M65,100 L135,75 L235,100 L335,125" 
+                              dur="2s" repeatCount="indefinite"/>
+            </use>
+            <use href="#dataPoint">
+                <animateMotion path="M65,150 L135,125 L235,150 L335,175" 
+                              dur="2s" repeatCount="indefinite"/>
+            </use>
+        </g>
+    </g>
+
+    <!-- Interactive Controls -->
+    <g transform="translate(20, 300)">
+        <!-- Learning Rate Slider -->
+        <rect x="0" y="0" width="360" height="30" rx="5" fill="#f0f0f0"/>
+        <text x="10" y="20" fill="#333" font-size="12">Learning Rate</text>
+        <rect x="100" y="10" width="200" height="10" rx="5" fill="#ddd"/>
+        <circle cx="200" cy="15" r="8" fill="#6C5CE7">
+            <animate attributeName="cx" values="100;300;100" dur="3s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Epoch Counter -->
+        <text x="320" y="20" fill="#333" font-size="12">Epoch: </text>
+        <text x="360" y="20" fill="#333" font-size="12">
+            <animate attributeName="textContent" values="0;50;100" dur="3s" repeatCount="indefinite"/>
+        </text>
+    </g>
+
+    <!-- Performance Metrics -->
+    <g transform="translate(20, 350)">
+        <!-- Accuracy Graph -->
+        <rect x="0" y="0" width="360" height="30" rx="5" fill="#f0f0f0"/>
+        <text x="10" y="20" fill="#333" font-size="12">Accuracy</text>
+        <path d="M100 15 L150 10 L200 12 L250 8 L300 5" 
+              stroke="#4CAF50" stroke-width="2" fill="none">
+            <animate attributeName="d" 
+                     values="M100 15 L150 10 L200 12 L250 8 L300 5;
+                             M100 12 L150 8 L200 5 L250 4 L300 3;
+                             M100 15 L150 10 L200 12 L250 8 L300 5" 
+                     dur="3s" repeatCount="indefinite"/>
+        </path>
+    </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

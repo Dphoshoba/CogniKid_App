@@ -1,0 +1,53 @@
+<svg width="600" height="450" viewBox="0 0 600 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="450" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">Mobile App Architecture</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Understanding App Structure & Components</text>
+
+  <!-- User Interface Layer -->
+  <rect x="50" y="80" width="500" height="60" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <text x="300" y="100" font-family="Arial" font-size="16" fill="#2196f3" text-anchor="middle" font-weight="bold">User Interface Layer (UI)</text>
+  <text x="300" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Screens, Components, Navigation, Gestures</text>
+  <text x="300" y="135" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">React Native: JSX Components | Flutter: Widgets | Native: Views</text>
+
+  <!-- Application Logic Layer -->
+  <rect x="50" y="160" width="500" height="60" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="300" y="180" font-family="Arial" font-size="16" fill="#4caf50" text-anchor="middle" font-weight="bold">Application Logic Layer</text>
+  <text x="300" y="200" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">State Management, Business Logic, User Interactions</text>
+  <text x="300" y="215" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Redux, Context API, MobX, Provider, Bloc</text>
+
+  <!-- Data Layer -->
+  <rect x="50" y="240" width="500" height="60" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <text x="300" y="260" font-family="Arial" font-size="16" fill="#ff9800" text-anchor="middle" font-weight="bold">Data Layer</text>
+  <text x="300" y="280" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Local Storage, APIs, Database, Caching</text>
+  <text x="300" y="295" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">SQLite, AsyncStorage, Realm, Firebase, REST APIs</text>
+
+  <!-- Platform Layer -->
+  <rect x="50" y="320" width="500" height="60" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+  <text x="300" y="340" font-family="Arial" font-size="16" fill="#9c27b0" text-anchor="middle" font-weight="bold">Platform Layer</text>
+  <text x="300" y="360" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">iOS (Swift/Objective-C) | Android (Kotlin/Java) | Web (JavaScript)</text>
+  <text x="300" y="375" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Device APIs, Camera, GPS, Push Notifications, File System</text>
+
+  <!-- Component Examples -->
+  <rect x="50" y="400" width="500" height="40" rx="8" fill="#f5f5f5" stroke="#666" stroke-width="1"/>
+  <text x="300" y="420" font-family="Arial" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">Example Components: Button, TextInput, ListView, Navigation, Image, Map</text>
+
+  <!-- Arrows showing data flow -->
+  <path d="M300 140 L300 160" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M300 220 L300 240" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M300 300 L300 320" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

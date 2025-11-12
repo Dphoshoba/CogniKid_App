@@ -1,0 +1,14 @@
+{
+  "cat": {
+    "url": "cat-meow.mp3",
+    "description": "A cat meowing"
+  },
+  "dog": {
+    "url": "dog-bark.mp3",
+    "description": "A dog barking"
+  },
+  "bird": {
+    "url": "bird-chirp.mp3",
+    "description": "A bird chirping"
+  }
+}

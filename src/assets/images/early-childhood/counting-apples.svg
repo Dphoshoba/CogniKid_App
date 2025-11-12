@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Apple 1 -->
+  <g transform="translate(30,50)">
+    <circle cx="0" cy="0" r="15" fill="#f44336"/>
+    <path d="M0,-15 Q-5,-20 -10,-15" fill="none" stroke="#795548" stroke-width="2"/>
+    <path d="M-2,-15 L0,-20 L2,-15" fill="#4CAF50"/>
+  </g>
+  <!-- Apple 2 -->
+  <g transform="translate(70,50)">
+    <circle cx="0" cy="0" r="15" fill="#f44336"/>
+    <path d="M0,-15 Q-5,-20 -10,-15" fill="none" stroke="#795548" stroke-width="2"/>
+    <path d="M-2,-15 L0,-20 L2,-15" fill="#4CAF50"/>
+  </g>
+  <!-- Apple 3 -->
+  <g transform="translate(110,50)">
+    <circle cx="0" cy="0" r="15" fill="#f44336"/>
+    <path d="M0,-15 Q-5,-20 -10,-15" fill="none" stroke="#795548" stroke-width="2"/>
+    <path d="M-2,-15 L0,-20 L2,-15" fill="#4CAF50"/>
+  </g>
+  <!-- Apple 4 -->
+  <g transform="translate(150,50)">
+    <circle cx="0" cy="0" r="15" fill="#f44336"/>
+    <path d="M0,-15 Q-5,-20 -10,-15" fill="none" stroke="#795548" stroke-width="2"/>
+    <path d="M-2,-15 L0,-20 L2,-15" fill="#4CAF50"/>
+  </g>
+  <!-- Numbers -->
+  <text x="30" y="100" font-family="Arial" font-size="24" fill="#333">1</text>
+  <text x="70" y="100" font-family="Arial" font-size="24" fill="#333">2</text>
+  <text x="110" y="100" font-family="Arial" font-size="24" fill="#333">3</text>
+  <text x="150" y="100" font-family="Arial" font-size="24" fill="#333">4</text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

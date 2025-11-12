@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-label="Pendulum motion showing swing arc and physics">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#F3E5F5"/>
+  
+  <!-- Title -->
+  <text x="250" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#6A1B9A" text-anchor="middle">Pendulum Motion</text>
+  
+  <!-- Support structure -->
+  <rect x="220" y="50" width="60" height="15" fill="#8D6E63"/>
+  <circle cx="250" cy="57" r="5" fill="#333"/>
+  
+  <!-- Motion arc (dashed) -->
+  <path d="M 130 280 Q 250 100 370 280" stroke="#9C27B0" stroke-width="3" fill="none" stroke-dasharray="10,5" opacity="0.5"/>
+  
+  <!-- Position 1 (Left - highest point) -->
+  <g opacity="0.4">
+    <line x1="250" y1="57" x2="130" y2="280" stroke="#666" stroke-width="2"/>
+    <circle cx="130" cy="280" r="25" fill="#9C27B0" stroke="#6A1B9A" stroke-width="2"/>
+    <text x="130" y="320" font-family="Arial, sans-serif" font-size="14" fill="#6A1B9A" text-anchor="middle">Start</text>
+    <!-- PE label -->
+    <text x="90" y="250" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#D32F2F">High PE</text>
+    <text x="90" y="265" font-family="Arial, sans-serif" font-size="12" fill="#D32F2F">Low KE</text>
+  </g>
+  
+  <!-- Position 2 (Center - lowest point - most visible) -->
+  <g>
+    <line x1="250" y1="57" x2="250" y2="370" stroke="#333" stroke-width="3"/>
+    <circle cx="250" cy="370" r="30" fill="#9C27B0" stroke="#6A1B9A" stroke-width="3"/>
+    <circle cx="245" cy="365" r="8" fill="#CE93D8" opacity="0.7"/>
+    <text x="250" y="415" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6A1B9A" text-anchor="middle">Fastest!</text>
+    <!-- KE label -->
+    <text x="250" y="445" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4CAF50">Low PE</text>
+    <text x="250" y="460" font-family="Arial, sans-serif" font-size="12" fill="#4CAF50">High KE</text>
+    
+    <!-- Motion lines -->
+    <g opacity="0.6">
+      <line x1="215" y1="370" x2="200" y2="370" stroke="#9C27B0" stroke-width="3"/>
+      <line x1="210" y1="365" x2="195" y2="365" stroke="#9C27B0" stroke-width="2"/>
+      <line x1="210" y1="375" x2="195" y2="375" stroke="#9C27B0" stroke-width="2"/>
+      
+      <line x1="285" y1="370" x2="300" y2="370" stroke="#9C27B0" stroke-width="3"/>
+      <line x1="290" y1="365" x2="305" y2="365" stroke="#9C27B0" stroke-width="2"/>
+      <line x1="290" y1="375" x2="305" y2="375" stroke="#9C27B0" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Position 3 (Right - highest point) -->
+  <g opacity="0.4">
+    <line x1="250" y1="57" x2="370" y2="280" stroke="#666" stroke-width="2"/>
+    <circle cx="370" cy="280" r="25" fill="#9C27B0" stroke="#6A1B9A" stroke-width="2"/>
+    <text x="370" y="320" font-family="Arial, sans-serif" font-size="14" fill="#6A1B9A" text-anchor="middle">End</text>
+    <!-- PE label -->
+    <text x="410" y="250" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#D32F2F">High PE</text>
+    <text x="410" y="265" font-family="Arial, sans-serif" font-size="12" fill="#D32F2F">Low KE</text>
+  </g>
+  
+  <!-- Energy conversion diagram -->
+  <g transform="translate(50, 120)">
+    <rect x="0" y="0" width="180" height="100" fill="#FFF" stroke="#9C27B0" stroke-width="2" rx="8"/>
+    <text x="90" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6A1B9A" text-anchor="middle">Energy Types:</text>
+    
+    <text x="10" y="45" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#D32F2F">PE = Potential</text>
+    <text x="15" y="62" font-family="Arial, sans-serif" font-size="11" fill="#666">(Height Energy)</text>
+    
+    <text x="10" y="85" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4CAF50">KE = Kinetic</text>
+    <text x="15" y="98" font-family="Arial, sans-serif" font-size="11" fill="#666">(Motion Energy)</text>
+  </g>
+  
+  <!-- Info box -->
+  <rect x="270" y="120" width="210" height="130" fill="#FFF" stroke="#9C27B0" stroke-width="2" rx="8"/>
+  <text x="375" y="142" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6A1B9A" text-anchor="middle">How it Works:</text>
+  <text x="280" y="165" font-family="Arial, sans-serif" font-size="11" fill="#555">• At the top: high potential</text>
+  <text x="285" y="180" font-family="Arial, sans-serif" font-size="11" fill="#555">  energy, not moving fast</text>
+  <text x="280" y="202" font-family="Arial, sans-serif" font-size="11" fill="#555">• At the bottom: low</text>
+  <text x="285" y="217" font-family="Arial, sans-serif" font-size="11" fill="#555">  potential, FAST motion!</text>
+  <text x="280" y="239" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9C27B0">Energy converts back</text>
+  <text x="280" y="252" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9C27B0">and forth!</text>
+  
+  <!-- Direction arrows -->
+  <defs>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#9C27B0"/>
+    </marker>
+  </defs>
+  <path d="M 160 300 Q 200 340 240 360" stroke="#9C27B0" stroke-width="2" fill="none" marker-end="url(#arrowPurple)" opacity="0.6"/>
+  <path d="M 340 300 Q 300 340 260 360" stroke="#9C27B0" stroke-width="2" fill="none" marker-end="url(#arrowPurple)" opacity="0.6"/>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

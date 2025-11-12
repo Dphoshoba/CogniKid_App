@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" aria-label="Face showing mixed or confused emotions">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#F5F5DC"/>
+  
+  <!-- Title -->
+  <text x="300" y="35" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#666" text-anchor="middle">Confused or Mixed Feelings</text>
+  
+  <!-- Main confused face -->
+  <g>
+    <circle cx="300" cy="200" r="110" fill="#FFE4B5" stroke="#DEB887" stroke-width="4"/>
+    
+    <!-- Asymmetric eyebrows showing confusion -->
+    <path d="M 240 160 Q 255 150 270 155" stroke="#8B4513" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 330 155 Q 345 150 360 160" stroke="#8B4513" stroke-width="5" fill="none" stroke-linecap="round"/>
+    
+    <!-- One eye wide, one squinting -->
+    <g>
+      <!-- Left eye (wide - surprised/concerned) -->
+      <ellipse cx="255" cy="185" rx="15" ry="20" fill="#FFF" stroke="#333" stroke-width="2"/>
+      <circle cx="255" cy="188" r="10" fill="#333"/>
+      <circle cx="258" cy="185" r="3" fill="#FFF"/>
+      
+      <!-- Right eye (squinting - skeptical) -->
+      <ellipse cx="345" cy="185" rx="13" ry="10" fill="#FFF" stroke="#333" stroke-width="2"/>
+      <circle cx="345" cy="185" r="6" fill="#333"/>
+      <circle cx="347" cy="183" r="2" fill="#FFF"/>
+    </g>
+    
+    <!-- Uncertain/wavy mouth -->
+    <path d="M 260 235 Q 280 245 300 240 Q 320 235 340 240" stroke="#D2691E" stroke-width="5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Small question marks around head -->
+    <g fill="#9370DB" opacity="0.6">
+      <text x="190" y="180" font-family="Arial, sans-serif" font-size="24" font-weight="bold">?</text>
+      <text x="395" y="200" font-family="Arial, sans-serif" font-size="20" font-weight="bold">?</text>
+      <text x="300" y="120" font-family="Arial, sans-serif" font-size="18">?</text>
+    </g>
+    
+    <!-- Thinking swirl -->
+    <g opacity="0.5">
+      <path d="M 380 150 Q 390 145 395 150 Q 400 155 395 160 Q 390 165 380 160" 
+            fill="none" stroke="#9370DB" stroke-width="2"/>
+    </g>
+    
+    <!-- Slight blush showing embarrassment/confusion -->
+    <ellipse cx="230" cy="210" rx="20" ry="15" fill="#FFB6C1" opacity="0.4"/>
+    <ellipse cx="370" cy="210" rx="20" ry="15" fill="#FFB6C1" opacity="0.4"/>
+  </g>
+  
+  <!-- Emoji options showing different feelings -->
+  <g transform="translate(50, 70)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="#666">Maybe feeling:</text>
+    
+    <!-- Happy option -->
+    <g transform="translate(20, 20)">
+      <circle cx="0" cy="0" r="25" fill="#FFD700" opacity="0.6" stroke="#FFA500" stroke-width="2"/>
+      <path d="M -12 -5 Q -7 0 -2 -5" stroke="#333" stroke-width="2" fill="none"/>
+      <path d="M 2 -5 Q 7 0 12 -5" stroke="#333" stroke-width="2" fill="none"/>
+      <path d="M -10 8 Q 0 15 10 8" stroke="#D2691E" stroke-width="2" fill="none"/>
+    </g>
+    
+    <!-- Sad option -->
+    <g transform="translate(70, 20)">
+      <circle cx="0" cy="0" r="25" fill="#B0C4DE" opacity="0.6" stroke="#778899" stroke-width="2"/>
+      <path d="M -12 -5 Q -7 -10 -2 -5" stroke="#333" stroke-width="2" fill="none"/>
+      <path d="M 2 -5 Q 7 -10 12 -5" stroke="#333" stroke-width="2" fill="none"/>
+      <path d="M -8 12 Q 0 6 8 12" stroke="#778899" stroke-width="2" fill="none"/>
+    </g>
+    
+    <!-- Worried option -->
+    <g transform="translate(120, 20)">
+      <circle cx="0" cy="0" r="25" fill="#DDA0DD" opacity="0.6" stroke="#9370DB" stroke-width="2"/>
+      <circle cx="-7" cy="-3" r="3" fill="#333"/>
+      <circle cx="7" cy="-3" r="3" fill="#333"/>
+      <line x1="-10" y1="10" x2="10" y2="10" stroke="#9370DB" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Speech/thought elements -->
+  <g>
+    <!-- Left side thought -->
+    <ellipse cx="150" cy="220" rx="55" ry="35" fill="#FFF" stroke="#999" stroke-width="2" stroke-dasharray="3,3"/>
+    <text x="150" y="220" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Happy?</text>
+    <text x="150" y="235" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Sad?</text>
+    
+    <!-- Right side thought -->
+    <ellipse cx="450" cy="220" rx="55" ry="35" fill="#FFF" stroke="#999" stroke-width="2" stroke-dasharray="3,3"/>
+    <text x="450" y="220" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Worried?</text>
+    <text x="450" y="235" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">Excited?</text>
+  </g>
+  
+  <!-- Bottom description -->
+  <g>
+    <text x="300" y="350" font-family="Arial, sans-serif" font-size="16" fill="#555" text-anchor="middle">Sometimes we feel more than one thing at the same time!</text>
+    <text x="300" y="375" font-family="Arial, sans-serif" font-size="14" fill="#888" text-anchor="middle">That's okay - all feelings are okay!</text>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

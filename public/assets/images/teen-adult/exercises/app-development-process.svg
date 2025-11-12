@@ -1,0 +1,100 @@
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="400" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">App Development Process</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">From Concept to App Store</text>
+
+  <!-- Process Steps -->
+  <g>
+    <!-- Step 1: Design -->
+    <rect x="50" y="100" width="100" height="120" rx="8" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+    <text x="100" y="120" font-family="Arial" font-size="14" fill="#2196f3" text-anchor="middle" font-weight="bold">1. Design</text>
+    <rect x="60" y="130" width="80" height="40" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="100" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Wireframes</text>
+    <text x="100" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">User Flows</text>
+    <rect x="60" y="180" width="80" height="30" fill="#fff" stroke="#2196f3" stroke-width="1"/>
+    <text x="100" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">UI/UX Design</text>
+    <text x="100" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Prototypes</text>
+
+    <!-- Arrow 1 -->
+    <path d="M150 160 L180 160" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Step 2: Code -->
+    <rect x="190" y="100" width="100" height="120" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+    <text x="240" y="120" font-family="Arial" font-size="14" fill="#4caf50" text-anchor="middle" font-weight="bold">2. Code</text>
+    <rect x="200" y="130" width="80" height="40" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="240" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Components</text>
+    <text x="240" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Logic</text>
+    <rect x="200" y="180" width="80" height="30" fill="#fff" stroke="#4caf50" stroke-width="1"/>
+    <text x="240" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">APIs</text>
+    <text x="240" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">State</text>
+
+    <!-- Arrow 2 -->
+    <path d="M290 160 L320 160" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Step 3: Test -->
+    <rect x="330" y="100" width="100" height="120" rx="8" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+    <text x="380" y="120" font-family="Arial" font-size="14" fill="#ff9800" text-anchor="middle" font-weight="bold">3. Test</text>
+    <rect x="340" y="130" width="80" height="40" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="380" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Unit Tests</text>
+    <text x="380" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Integration</text>
+    <rect x="340" y="180" width="80" height="30" fill="#fff" stroke="#ff9800" stroke-width="1"/>
+    <text x="380" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">User Testing</text>
+    <text x="380" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Bug Fixes</text>
+
+    <!-- Arrow 3 -->
+    <path d="M430 160 L460 160" stroke="#666" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+    <!-- Step 4: Deploy -->
+    <rect x="470" y="100" width="100" height="120" rx="8" fill="#f3e5f5" stroke="#9c27b0" stroke-width="2"/>
+    <text x="520" y="120" font-family="Arial" font-size="14" fill="#9c27b0" text-anchor="middle" font-weight="bold">4. Deploy</text>
+    <rect x="480" y="130" width="80" height="40" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="520" y="145" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">App Store</text>
+    <text x="520" y="160" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Play Store</text>
+    <rect x="480" y="180" width="80" height="30" fill="#fff" stroke="#9c27b0" stroke-width="1"/>
+    <text x="520" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Updates</text>
+    <text x="520" y="210" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Analytics</text>
+  </g>
+
+  <!-- Development Frameworks -->
+  <rect x="50" y="250" width="520" height="120" rx="8" fill="#f5f5f5" stroke="#666" stroke-width="2"/>
+  <text x="310" y="270" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Popular Development Frameworks</text>
+  
+  <!-- React Native -->
+  <rect x="70" y="290" width="120" height="60" rx="6" fill="#e3f2fd" stroke="#2196f3" stroke-width="1"/>
+  <text x="130" y="310" font-family="Arial" font-size="12" fill="#2196f3" text-anchor="middle" font-weight="bold">React Native</text>
+  <text x="130" y="325" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">JavaScript</text>
+  <text x="130" y="340" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Facebook</text>
+
+  <!-- Flutter -->
+  <rect x="210" y="290" width="120" height="60" rx="6" fill="#e8f5e8" stroke="#4caf50" stroke-width="1"/>
+  <text x="270" y="310" font-family="Arial" font-size="12" fill="#4caf50" text-anchor="middle" font-weight="bold">Flutter</text>
+  <text x="270" y="325" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Dart</text>
+  <text x="270" y="340" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Google</text>
+
+  <!-- Xamarin -->
+  <rect x="350" y="290" width="120" height="60" rx="6" fill="#fff3e0" stroke="#ff9800" stroke-width="1"/>
+  <text x="410" y="310" font-family="Arial" font-size="12" fill="#ff9800" text-anchor="middle" font-weight="bold">Xamarin</text>
+  <text x="410" y="325" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">C#</text>
+  <text x="410" y="340" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Microsoft</text>
+
+  <!-- Native Development -->
+  <rect x="490" y="290" width="120" height="60" rx="6" fill="#f3e5f5" stroke="#9c27b0" stroke-width="1"/>
+  <text x="550" y="310" font-family="Arial" font-size="12" fill="#9c27b0" text-anchor="middle" font-weight="bold">Native</text>
+  <text x="550" y="325" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Swift/Kotlin</text>
+  <text x="550" y="340" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Platform Specific</text>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+    </marker>
+  </defs>
+</svg>
+
+
+
+
+
+
+
+
+

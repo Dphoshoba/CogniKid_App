@@ -1,0 +1,115 @@
+<svg width="600" height="500" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="500" fill="#f8f9fa" stroke="#e9ecef" stroke-width="1"/>
+  
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333">
+    Niche Selection Framework
+  </text>
+  
+  <!-- Sweet Spot Circle -->
+  <circle cx="300" cy="200" r="80" fill="#e7f3ff" stroke="#007bff" stroke-width="3"/>
+  <text x="300" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#007bff">SWEET SPOT</text>
+  <text x="300" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#007bff">Your Niche</text>
+  
+  <!-- Four Elements -->
+  <!-- Passion -->
+  <g transform="translate(150, 80)">
+    <rect x="0" y="0" width="120" height="80" fill="white" stroke="#dc3545" stroke-width="2" rx="8"/>
+    <text x="60" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#dc3545">PASSION</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#333">What you love</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">What excites you</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="10" fill="#333">What you enjoy doing</text>
+    <!-- Arrow to center -->
+    <path d="M 120 40 L 170 160" stroke="#dc3545" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+  
+  <!-- Expertise -->
+  <g transform="translate(330, 80)">
+    <rect x="0" y="0" width="120" height="80" fill="white" stroke="#28a745" stroke-width="2" rx="8"/>
+    <text x="60" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#28a745">EXPERTISE</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#333">Your skills</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Your knowledge</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="10" fill="#333">Your experience</text>
+    <!-- Arrow to center -->
+    <path d="M 0 40 L -50 160" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+  
+  <!-- Market Demand -->
+  <g transform="translate(150, 320)">
+    <rect x="0" y="0" width="120" height="80" fill="white" stroke="#ffc107" stroke-width="2" rx="8"/>
+    <text x="60" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffc107">DEMAND</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#333">Audience needs</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">Market size</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="10" fill="#333">Search volume</text>
+    <!-- Arrow to center -->
+    <path d="M 120 40 L 170 240" stroke="#ffc107" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+  
+  <!-- Differentiation -->
+  <g transform="translate(330, 320)">
+    <rect x="0" y="0" width="120" height="80" fill="white" stroke="#6f42c1" stroke-width="2" rx="8"/>
+    <text x="60" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#6f42c1">UNIQUENESS</text>
+    <text x="10" y="35" font-family="Arial, sans-serif" font-size="10" fill="#333">Your unique angle</text>
+    <text x="10" y="50" font-family="Arial, sans-serif" font-size="10" fill="#333">What sets you apart</text>
+    <text x="10" y="65" font-family="Arial, sans-serif" font-size="10" fill="#333">Your special approach</text>
+    <!-- Arrow to center -->
+    <path d="M 0 40 L -50 240" stroke="#6f42c1" stroke-width="2" marker-end="url(#arrowhead)"/>
+  </g>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- Examples Section -->
+  <g transform="translate(50, 420)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Niche Examples:</text>
+    
+    <g transform="translate(0, 20)">
+      <rect x="0" y="0" width="12" height="12" fill="#dc3545"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">"Fitness for Busy Moms" - Specific, targeted, passionate audience</text>
+    </g>
+    
+    <g transform="translate(0, 40)">
+      <rect x="0" y="0" width="12" height="12" fill="#28a745"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">"Sustainable Living Tips" - Growing demand, personal passion</text>
+    </g>
+    
+    <g transform="translate(0, 60)">
+      <rect x="0" y="0" width="12" height="12" fill="#ffc107"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">"Tech Reviews for Seniors" - Clear need, underserved market</text>
+    </g>
+  </g>
+  
+  <!-- Validation Tools -->
+  <g transform="translate(350, 420)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">Validation Tools:</text>
+    
+    <g transform="translate(0, 20)">
+      <circle cx="6" cy="6" r="6" fill="#007bff"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Google Trends</text>
+    </g>
+    
+    <g transform="translate(0, 40)">
+      <circle cx="6" cy="6" r="6" fill="#007bff"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Reddit Communities</text>
+    </g>
+    
+    <g transform="translate(0, 60)">
+      <circle cx="6" cy="6" r="6" fill="#007bff"/>
+      <text x="20" y="12" font-family="Arial, sans-serif" font-size="11" fill="#333">Quora Questions</text>
+    </g>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+

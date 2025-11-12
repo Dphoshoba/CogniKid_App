@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Number 1 with objects -->
+    <g transform="translate(50, 50)">
+        <text x="0" y="30" font-size="40" fill="#333">1</text>
+        <circle cx="40" cy="15" r="10" fill="#FF6B6B"/>
+    </g>
+    <!-- Number 2 with objects -->
+    <g transform="translate(150, 50)">
+        <text x="0" y="30" font-size="40" fill="#333">2</text>
+        <circle cx="40" cy="15" r="10" fill="#4ECDC4"/>
+        <circle cx="70" cy="15" r="10" fill="#4ECDC4"/>
+    </g>
+    <!-- Number 3 with objects -->
+    <g transform="translate(250, 50)">
+        <text x="0" y="30" font-size="40" fill="#333">3</text>
+        <circle cx="40" cy="15" r="10" fill="#45B7D1"/>
+        <circle cx="70" cy="15" r="10" fill="#45B7D1"/>
+        <circle cx="100" cy="15" r="10" fill="#45B7D1"/>
+    </g>
+    <!-- Number 4 with objects -->
+    <g transform="translate(50, 150)">
+        <text x="0" y="30" font-size="40" fill="#333">4</text>
+        <rect x="40" y="5" width="20" height="20" fill="#96CEB4"/>
+        <rect x="70" y="5" width="20" height="20" fill="#96CEB4"/>
+        <rect x="40" y="35" width="20" height="20" fill="#96CEB4"/>
+        <rect x="70" y="35" width="20" height="20" fill="#96CEB4"/>
+    </g>
+    <!-- Number 5 with objects -->
+    <g transform="translate(200, 150)">
+        <text x="0" y="30" font-size="40" fill="#333">5</text>
+        <path d="M 40 15 L 55 30 L 70 15 L 55 0 Z" fill="#FFBE0B"/>
+        <path d="M 80 15 L 95 30 L 110 15 L 95 0 Z" fill="#FFBE0B"/>
+        <path d="M 40 45 L 55 60 L 70 45 L 55 30 Z" fill="#FFBE0B"/>
+        <path d="M 80 45 L 95 60 L 110 45 L 95 30 Z" fill="#FFBE0B"/>
+        <path d="M 60 30 L 75 45 L 90 30 L 75 15 Z" fill="#FFBE0B"/>
+    </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

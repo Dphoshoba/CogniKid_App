@@ -1,0 +1,75 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="600" height="500" fill="#ffffff"/>
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#333333" text-anchor="middle" font-weight="bold">The Power of Compound Growth</text>
+  <text x="300" y="55" font-family="Arial" font-size="16" fill="#6C757D" text-anchor="middle">Time + Money + Patience = Wealth</text>
+
+  <!-- Compound Growth Chart -->
+  <g>
+    <!-- Chart Background -->
+    <rect x="50" y="80" width="500" height="300" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1"/>
+    
+    <!-- Y-axis -->
+    <line x1="50" y1="80" x2="50" y2="380" stroke="#333" stroke-width="2"/>
+    <text x="40" y="85" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$1M</text>
+    <text x="40" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$500K</text>
+    <text x="40" y="155" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$250K</text>
+    <text x="40" y="190" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$100K</text>
+    <text x="40" y="225" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$50K</text>
+    <text x="40" y="260" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$25K</text>
+    <text x="40" y="295" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$10K</text>
+    <text x="40" y="330" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$5K</text>
+    <text x="40" y="365" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$1K</text>
+    <text x="40" y="385" font-family="Arial" font-size="12" fill="#333" text-anchor="end">$0</text>
+    
+    <!-- X-axis -->
+    <line x1="50" y1="380" x2="550" y2="380" stroke="#333" stroke-width="2"/>
+    <text x="100" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">25</text>
+    <text x="200" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">30</text>
+    <text x="300" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">35</text>
+    <text x="400" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">40</text>
+    <text x="500" y="395" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">45</text>
+    <text x="300" y="410" font-family="Arial" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">Age</text>
+    
+    <!-- Compound Growth Curve -->
+    <path d="M100 350 Q150 320 200 280 Q250 240 300 200 Q350 160 400 120 Q450 100 500 80" 
+          stroke="#4caf50" stroke-width="3" fill="none"/>
+    
+    <!-- Data Points -->
+    <circle cx="100" cy="350" r="4" fill="#4caf50"/>
+    <circle cx="200" cy="280" r="4" fill="#4caf50"/>
+    <circle cx="300" cy="200" r="4" fill="#4caf50"/>
+    <circle cx="400" cy="120" r="4" fill="#4caf50"/>
+    <circle cx="500" cy="80" r="4" fill="#4caf50"/>
+    
+    <!-- Value Labels -->
+    <text x="100" y="340" font-family="Arial" font-size="10" fill="#4caf50" text-anchor="middle">$5K</text>
+    <text x="200" y="270" font-family="Arial" font-size="10" fill="#4caf50" text-anchor="middle">$25K</text>
+    <text x="300" y="190" font-family="Arial" font-size="10" fill="#4caf50" text-anchor="middle">$100K</text>
+    <text x="400" y="110" font-family="Arial" font-size="10" fill="#4caf50" text-anchor="middle">$400K</text>
+    <text x="500" y="70" font-family="Arial" font-size="10" fill="#4caf50" text-anchor="middle">$1M+</text>
+  </g>
+
+  <!-- Investment Scenarios -->
+  <rect x="50" y="400" width="520" height="80" rx="8" fill="#e8f5e8" stroke="#4caf50" stroke-width="2"/>
+  <text x="310" y="420" font-family="Arial" font-size="16" fill="#4caf50" text-anchor="middle" font-weight="bold">Investment Scenarios: $200/month at 8% annual return</text>
+  
+  <text x="80" y="440" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Start at 25:</text>
+  <text x="80" y="455" font-family="Arial" font-size="11" fill="#333">$200/month × 40 years = $1,000,000+</text>
+  
+  <text x="300" y="440" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Start at 35:</text>
+  <text x="300" y="455" font-family="Arial" font-size="11" fill="#333">$200/month × 30 years = $300,000+</text>
+  
+  <text x="520" y="440" font-family="Arial" font-size="12" fill="#333" font-weight="bold">Start at 45:</text>
+  <text x="520" y="455" font-family="Arial" font-size="11" fill="#333">$200/month × 20 years = $100,000+</text>
+  
+  <text x="310" y="475" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">The earlier you start, the more time compound growth has to work its magic!</text>
+</svg>
+
+
+
+
+
+
+
+
+

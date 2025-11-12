@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" aria-label="Sandwich making algorithm step by step">
+  <defs>
+    <style>
+      @keyframes fadeIn1 { 
+        0%, 20% { opacity: 0; }
+        25%, 100% { opacity: 1; }
+      }
+      @keyframes fadeIn2 { 
+        0%, 45% { opacity: 0; }
+        50%, 100% { opacity: 1; }
+      }
+      @keyframes fadeIn3 { 
+        0%, 70% { opacity: 0; }
+        75%, 100% { opacity: 1; }
+      }
+      .step1 { animation: fadeIn1 8s ease-in-out infinite; }
+      .step2 { animation: fadeIn2 8s ease-in-out infinite; }
+      .step3 { animation: fadeIn3 8s ease-in-out infinite; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="350" fill="#FFF8E1"/>
+  
+  <!-- Title -->
+  <text x="450" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#E65100" text-anchor="middle">Algorithm: Making a Sandwich</text>
+  
+  <!-- Step 1: Get Bread -->
+  <g transform="translate(50, 80)">
+    <rect x="0" y="0" width="250" height="240" fill="#FFF" stroke="#FF9800" stroke-width="3" rx="10"/>
+    <circle cx="125" cy="-15" r="25" fill="#FF9800"/>
+    <text x="125" y="-8" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFF" text-anchor="middle">1</text>
+    
+    <text x="125" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E65100" text-anchor="middle">Step 1: Get Bread</text>
+    
+    <!-- Two slices of bread -->
+    <g transform="translate(35, 60)">
+      <rect x="0" y="0" width="80" height="100" fill="#D2691E" rx="10"/>
+      <ellipse cx="20" cy="30" rx="8" ry="6" fill="#A0522D" opacity="0.5"/>
+      <ellipse cx="50" cy="50" rx="6" ry="5" fill="#A0522D" opacity="0.5"/>
+      <ellipse cx="35" cy="70" rx="7" ry="5" fill="#A0522D" opacity="0.5"/>
+    </g>
+    
+    <g transform="translate(135, 60)">
+      <rect x="0" y="0" width="80" height="100" fill="#D2691E" rx="10"/>
+      <ellipse cx="25" cy="35" rx="8" ry="6" fill="#A0522D" opacity="0.5"/>
+      <ellipse cx="55" cy="55" rx="6" ry="5" fill="#A0522D" opacity="0.5"/>
+      <ellipse cx="40" cy="75" rx="7" ry="5" fill="#A0522D" opacity="0.5"/>
+    </g>
+    
+    <text x="125" y="195" font-family="monospace" font-size="12" fill="#666" text-anchor="middle">getBread();</text>
+    <text x="125" y="220" font-family="Arial, sans-serif" font-size="11" fill="#888" text-anchor="middle" font-style="italic">Get 2 slices</text>
+  </g>
+  
+  <!-- Step 2: Add Peanut Butter (animated) -->
+  <g class="step2" transform="translate(325, 80)">
+    <rect x="0" y="0" width="250" height="240" fill="#FFF" stroke="#FF9800" stroke-width="3" rx="10"/>
+    <circle cx="125" cy="-15" r="25" fill="#FF9800"/>
+    <text x="125" y="-8" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFF" text-anchor="middle">2</text>
+    
+    <text x="125" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#E65100" text-anchor="middle">Step 2: Spread</text>
+    <text x="125" y="55" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#E65100" text-anchor="middle">Peanut Butter</text>
+    
+    <!-- Bread with peanut butter -->
+    <g transform="translate(85, 75)">
+      <rect x="0" y="0" width="80" height="100" fill="#D2691E" rx="10"/>
+      <!-- Peanut butter layer -->
+      <rect x="3" y="3" width="74" height="10" fill="#CD853F" rx="5"/>
+      <ellipse cx="40" cy="8" rx="15" ry="4" fill="#F4A460" opacity="0.7"/>
+      
+      <!-- Knife spreading -->
+      <g transform="translate(20, -20) rotate(-30 40 0)">
+        <rect x="0" y="0" width="60" height="8" fill="#C0C0C0" rx="2"/>
+        <path d="M 55 0 L 65 4 L 55 8 Z" fill="#A9A9A9"/>
+      </g>
+    </g>
+    
+    <text x="125" y="195" font-family="monospace" font-size="12" fill="#666" text-anchor="middle">spreadPeanutButter();</text>
+    <text x="125" y="220" font-family="Arial, sans-serif" font-size="11" fill="#888" text-anchor="middle" font-style="italic">Apply topping</text>
+  </g>
+  
+  <!-- Step 3: Complete Sandwich (animated) -->
+  <g class="step3" transform="translate(600, 80)">
+    <rect x="0" y="0" width="250" height="240" fill="#FFF" stroke="#4CAF50" stroke-width="4" rx="10"/>
+    <circle cx="125" cy="-15" r="25" fill="#4CAF50"/>
+    <text x="125" y="-8" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFF" text-anchor="middle">3</text>
+    
+    <text x="125" y="35" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2E7D32" text-anchor="middle">Step 3: Complete!</text>
+    
+    <!-- Complete sandwich -->
+    <g transform="translate(85, 75)">
+      <!-- Top bread -->
+      <rect x="0" y="0" width="80" height="15" fill="#D2691E" rx="8"/>
+      <ellipse cx="40" cy="7" rx="25" ry="4" fill="#DEB887" opacity="0.6"/>
+      
+      <!-- Peanut butter and jelly filling -->
+      <rect x="2" y="15" width="76" height="8" fill="#CD853F"/>
+      <rect x="2" y="23" width="76" height="8" fill="#8B008B"/>
+      
+      <!-- Bottom bread -->
+      <rect x="0" y="31" width="80" height="15" fill="#D2691E" rx="8"/>
+      <ellipse cx="25" cy="38" rx="8" ry="3" fill="#A0522D" opacity="0.5"/>
+      <ellipse cx="55" cy="38" rx="8" ry="3" fill="#A0522D" opacity="0.5"/>
+    </g>
+    
+    <!-- Sparkles -->
+    <g fill="#FFD700" opacity="0.8">
+      <path d="M 40 120 L 42 125 L 47 125 L 43 129 L 45 134 L 40 131 L 35 134 L 37 129 L 33 125 L 38 125 Z"/>
+      <path d="M 210 115 L 212 120 L 217 120 L 213 124 L 215 129 L 210 126 L 205 129 L 207 124 L 203 120 L 208 120 Z"/>
+    </g>
+    
+    <text x="125" y="165" font-family="monospace" font-size="12" fill="#666" text-anchor="middle">putTogether();</text>
+    <text x="125" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4CAF50" text-anchor="middle">✓ Done!</text>
+    <text x="125" y="210" font-family="Arial, sans-serif" font-size="11" fill="#888" text-anchor="middle" font-style="italic">Sandwich ready to eat!</text>
+  </g>
+  
+  <!-- Arrow flow -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#FF9800"/>
+    </marker>
+  </defs>
+  <line x1="305" y1="200" x2="320" y2="200" stroke="#FF9800" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <line x1="580" y1="200" x2="595" y2="200" stroke="#FF9800" stroke-width="3" marker-end="url(#arrowhead)"/>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <!-- Code Editor Interface -->
+    <defs>
+        <linearGradient id="editorGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#282a36"/>
+            <stop offset="100%" style="stop-color:#44475a"/>
+        </linearGradient>
+        
+        <filter id="dropShadow">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+            <feOffset dx="2" dy="2"/>
+            <feComponentTransfer>
+                <feFuncA type="linear" slope="0.3"/>
+            </feComponentTransfer>
+            <feMerge>
+                <feMergeNode/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+
+    <!-- Editor Window -->
+    <g transform="translate(20, 20)">
+        <!-- Editor Background -->
+        <rect width="360" height="300" rx="10" fill="url(#editorGradient)" filter="url(#dropShadow)"/>
+        
+        <!-- Title Bar -->
+        <rect width="360" height="30" rx="10" fill="#6272a4"/>
+        <text x="20" y="20" fill="#f8f8f2" font-family="monospace" font-size="12">code_challenge.py</text>
+        
+        <!-- Code Content -->
+        <g transform="translate(10, 40)">
+            <!-- Line Numbers -->
+            <text x="10" y="20" fill="#6272a4" font-family="monospace" font-size="14">1</text>
+            <text x="10" y="40" fill="#6272a4" font-family="monospace" font-size="14">2</text>
+            <text x="10" y="60" fill="#6272a4" font-family="monospace" font-size="14">3</text>
+            <text x="10" y="80" fill="#6272a4" font-family="monospace" font-size="14">4</text>
+            
+            <!-- Code Lines -->
+            <g transform="translate(30, 0)">
+                <text x="0" y="20" fill="#ff79c6" font-family="monospace" font-size="14">def</text>
+                <text x="30" y="20" fill="#50fa7b" font-family="monospace" font-size="14">solve_puzzle</text>
+                <text x="120" y="20" fill="#f8f8f2" font-family="monospace" font-size="14">(maze):</text>
+                
+                <text x="20" y="40" fill="#f1fa8c" font-family="monospace" font-size="14">path = []</text>
+                
+                <text x="20" y="60" fill="#ff79c6" font-family="monospace" font-size="14">for</text>
+                <text x="50" y="60" fill="#f8f8f2" font-family="monospace" font-size="14">step in maze:</text>
+                
+                <text x="40" y="80" fill="#f8f8f2" font-family="monospace" font-size="14">
+                    <tspan fill="#ff79c6">if</tspan>
+                    <tspan> step.is_valid():</tspan>
+                </text>
+            </g>
+        </g>
+        
+        <!-- Cursor -->
+        <rect x="40" y="115" width="2" height="14" fill="#f8f8f2">
+            <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+    </g>
+
+    <!-- Game Grid -->
+    <g transform="translate(20, 340)">
+        <!-- Grid Background -->
+        <rect width="360" height="40" rx="5" fill="#282a36"/>
+        
+        <!-- Progress Indicator -->
+        <rect width="180" height="40" rx="5" fill="#50fa7b" opacity="0.5">
+            <animate attributeName="width" values="0;180;360" dur="3s" repeatCount="indefinite"/>
+        </rect>
+        
+        <!-- Progress Text -->
+        <text x="180" y="25" text-anchor="middle" fill="#f8f8f2" font-family="monospace" font-size="14">
+            Running Code...
+            <animate attributeName="opacity" values="1;0.5;1" dur="1s" repeatCount="indefinite"/>
+        </text>
+    </g>
+
+    <!-- Interactive Elements -->
+    <g id="hints">
+        <circle cx="380" cy="20" r="10" fill="#ffb86c">
+            <animate attributeName="r" values="10;12;10" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="380" y="25" text-anchor="middle" fill="#282a36" font-family="monospace" font-size="14">?</text>
+    </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
