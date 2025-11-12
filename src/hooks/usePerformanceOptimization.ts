@@ -1,6 +1,7 @@
 import React, { useEffect, useCallback, useMemo, useRef } from 'react';
 import PerformanceMonitor from '../utils/performanceMonitor';
 import BundleAnalyzer from '../utils/bundleAnalyzer';
+import { debugLog, isDebugEnabled } from '../utils/logger';
 
 /**
  * Performance Optimization Hook
@@ -69,11 +70,11 @@ export const usePerformanceOptimization = (options: UsePerformanceOptimizationOp
 
   // Log performance analysis
   const logPerformanceAnalysis = useCallback(() => {
-    if (enableMonitoring) {
+    if (enableMonitoring && isDebugEnabled) {
       console.group(`🔍 Performance Analysis: ${componentName}`);
-      console.log('Performance Metrics:', getPerformanceMetrics());
+      debugLog('Performance Metrics:', getPerformanceMetrics());
       if (enableBundleAnalysis) {
-        console.log('Bundle Analysis:', getBundleAnalysis());
+        debugLog('Bundle Analysis:', getBundleAnalysis());
       }
       console.groupEnd();
     }

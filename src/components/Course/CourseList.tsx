@@ -3,6 +3,7 @@ import { Course } from '../../types/courses';
 import { useUser } from '../../contexts/UserContext';
 import CourseCard from './CourseCard';
 import styles from '../../styles/Components.module.css';
+import { debugLog } from '../../utils/logger';
 
 interface CourseListProps {
   courses: Course[];
@@ -59,8 +60,8 @@ const CourseList: React.FC<CourseListProps> = ({ courses, ageGroup }) => {
     }
   }
 
-  console.log('Filtered courses:', filteredCourses);
-  console.log('User premium status:', user?.isPremium);
+  debugLog('Filtered courses:', filteredCourses);
+  debugLog('User premium status:', user?.isPremium);
   
   return (
     <div className={styles.container}>

@@ -69,7 +69,7 @@ export const LazyProgressMonitor = lazy(() => import('./ParentDashboard/Progress
 export const LazyAchievementSystem = lazy(() => import('./Gamification/AchievementSystem'));
 export const LazyStoryBuilder = lazy(() => import('./ContentCreation/StoryBuilder'));
 
-export default {
+const lazyComponents = {
   LazyAdaptiveQuiz,
   LazyAnalyticsDashboard,
   LazyBlockEditor,
@@ -97,11 +97,4 @@ export default {
   LazyStoryBuilder,
 };
 
-
-
-
-
-
-
-
-
+export default lazyComponents;

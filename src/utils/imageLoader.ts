@@ -2,6 +2,7 @@
  * Utility to handle image loading, especially for PNG files with .svg extension
  * Creates blob URLs with correct MIME types for proper browser display
  */
+import { debugLog } from './logger';
 
 export interface ImageLoadResult {
   url: string;
@@ -72,24 +73,24 @@ export function getImageCandidatePaths(imagePath: string): string[] {
  */
 export async function loadImageAsBlob(imagePath: string): Promise<ImageLoadResult> {
   const candidates = getImageCandidatePaths(imagePath);
-  console.log('loadImageAsBlob: Attempting to load:', imagePath, 'candidates:', candidates);
+  debugLog('loadImageAsBlob: Attempting to load:', imagePath, 'candidates:', candidates);
 
   for (const pathToTry of candidates) {
     try {
-      console.log('loadImageAsBlob: Trying path:', pathToTry);
+      debugLog('loadImageAsBlob: Trying path:', pathToTry);
       const response = await fetch(pathToTry, {
         mode: 'cors',
         credentials: 'omit'
       });
 
-      console.log('loadImageAsBlob: Response status:', response.status, 'OK:', response.ok, 'for path:', pathToTry);
+      debugLog('loadImageAsBlob: Response status:', response.status, 'OK:', response.ok, 'for path:', pathToTry);
 
       if (response.ok) {
         const blob = await response.blob();
         const blobType = blob.type;
         const blobSize = blob.size;
 
-        console.log('loadImageAsBlob: Blob loaded successfully:', {
+        debugLog('loadImageAsBlob: Blob loaded successfully:', {
           type: blobType,
           size: blobSize,
           path: pathToTry
@@ -118,12 +119,12 @@ export async function loadImageAsBlob(imagePath: string): Promise<ImageLoadResul
             uint8Array[1] === 0xd8 &&
             uint8Array[2] === 0xff;
 
-          console.log('loadImageAsBlob: File signature check - isPNG:', isPNG, 'isJPEG:', isJPEG);
+          debugLog('loadImageAsBlob: File signature check - isPNG:', isPNG, 'isJPEG:', isJPEG);
 
           if (isPNG) {
             const pngBlob = new Blob([arrayBuffer], { type: 'image/png' });
             const objectUrl = URL.createObjectURL(pngBlob);
-            console.log('loadImageAsBlob: Created PNG blob URL');
+            debugLog('loadImageAsBlob: Created PNG blob URL');
             return {
               url: objectUrl,
               isBlob: true,
@@ -134,7 +135,7 @@ export async function loadImageAsBlob(imagePath: string): Promise<ImageLoadResul
           if (isJPEG) {
             const jpegBlob = new Blob([arrayBuffer], { type: 'image/jpeg' });
             const objectUrl = URL.createObjectURL(jpegBlob);
-            console.log('loadImageAsBlob: Created JPEG blob URL');
+            debugLog('loadImageAsBlob: Created JPEG blob URL');
             return {
               url: objectUrl,
               isBlob: true,
@@ -143,7 +144,7 @@ export async function loadImageAsBlob(imagePath: string): Promise<ImageLoadResul
           }
         }
 
-        console.log('loadImageAsBlob: Using direct path (real SVG or other format):', pathToTry);
+        debugLog('loadImageAsBlob: Using direct path (real SVG or other format):', pathToTry);
         return {
           url: pathToTry,
           isBlob: false,

@@ -1,4 +1,5 @@
 import * as Tone from 'tone';
+import { debugLog } from './logger';
 
 // Audio Context Manager to handle Tone.js initialization properly
 class AudioContextManager {
@@ -39,7 +40,7 @@ class AudioContextManager {
       }
       
       this.isInitialized = true;
-      console.log('AudioContext initialized successfully');
+      debugLog('AudioContext initialized successfully');
     } catch (error) {
       console.warn('Failed to initialize AudioContext:', error);
       this.isInitialized = false;

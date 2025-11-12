@@ -1,149 +1,100 @@
-import { ShapeDetector, ShapeDetectionResult } from '../shapeDetection';
+import { detectShape } from '../shapeDetection';
 import * as tf from '@tensorflow/tfjs';
-import { Camera } from 'expo-camera';
 
-// Mock TensorFlow.js
-jest.mock('@tensorflow/tfjs', () => ({
-  ready: jest.fn().mockResolvedValue(undefined),
-  loadLayersModel: jest.fn().mockResolvedValue({
-    predict: jest.fn().mockReturnValue({
-      data: jest.fn().mockResolvedValue([0.9, 0.05, 0.05]), // High confidence for circle
-    }),
-  }),
-  browser: {
-    fromPixels: jest.fn().mockReturnValue({
-      toFloat: jest.fn().mockReturnValue({
-        div: jest.fn().mockReturnValue({
-          expandDims: jest.fn().mockReturnValue('processed_tensor'),
-        }),
-      }),
-    }),
-  },
-  scalar: jest.fn().mockReturnValue(255),
-  dispose: jest.fn(),
-}));
-
-// Mock expo-image-manipulator
-jest.mock('expo-image-manipulator', () => ({
-  manipulateAsync: jest.fn().mockResolvedValue({ uri: 'manipulated_image_uri' }),
-  SaveFormat: {
-    JPEG: 'jpeg',
-  },
-}));
-
-describe('ShapeDetector', () => {
-  let shapeDetector: ShapeDetector;
-  const mockPhoto: Camera.PhotoFile = {
-    uri: 'test_uri',
-    width: 1000,
-    height: 1000,
+jest.mock('@tensorflow/tfjs', () => {
+  const divReturn = {
+    dispose: jest.fn()
   };
 
+  const expandReturn = {
+    div: jest.fn().mockReturnValue(divReturn),
+    dispose: jest.fn()
+  };
+
+  const toFloatReturn = {
+    expandDims: jest.fn().mockReturnValue(expandReturn)
+  };
+
+  const resizeReturn = {
+    toFloat: jest.fn().mockReturnValue(toFloatReturn)
+  };
+
+  const browserMock = {
+    fromPixels: jest.fn().mockReturnValue({
+      resizeBilinear: jest.fn().mockReturnValue(resizeReturn)
+    })
+  };
+
+  const predictMock = jest.fn();
+
+  return {
+    browser: browserMock,
+    loadGraphModel: jest.fn().mockResolvedValue({ predict: predictMock }),
+    setBackend: jest.fn(),
+    __predictMock: predictMock
+  };
+});
+
+describe('detectShape', () => {
+  const mockImageData = {
+    data: new Uint8ClampedArray(400),
+    width: 10,
+    height: 10
+  } as unknown as ImageData;
+
+  let mockTensor: { dispose: jest.Mock };
+  let mockPredictions: { data: jest.Mock; dispose: jest.Mock };
+  let mockPredict: jest.Mock;
+
   beforeEach(() => {
-    shapeDetector = new ShapeDetector();
-  });
+    mockTensor = { dispose: jest.fn() };
+    mockPredictions = {
+      data: jest.fn().mockResolvedValue([0.92, 0.04, 0.02]),
+      dispose: jest.fn()
+    };
 
-  afterEach(() => {
-    jest.clearAllMocks();
-  });
+    mockPredict = (tf as any).__predictMock;
+    mockPredict.mockReset();
+    mockPredict.mockReturnValue(mockPredictions);
 
-  describe('initialize', () => {
-    it('should initialize successfully', async () => {
-      await expect(shapeDetector.initialize()).resolves.not.toThrow();
-      expect(tf.ready).toHaveBeenCalled();
-      expect(tf.loadLayersModel).toHaveBeenCalled();
-    });
-
-    it('should handle initialization errors', async () => {
-      const error = new Error('Initialization failed');
-      (tf.ready as jest.Mock).mockRejectedValueOnce(error);
-
-      await expect(shapeDetector.initialize()).rejects.toThrow(error);
-    });
-  });
-
-  describe('detectShape', () => {
-    beforeEach(async () => {
-      await shapeDetector.initialize();
-    });
-
-    it('should detect a shape successfully', async () => {
-      const result = await shapeDetector.detectShape(mockPhoto);
-
-      expect(result).toEqual({
-        shape: 'circle',
-        confidence: 0.9,
-      });
-    });
-
-    it('should return unknown shape on error', async () => {
-      (tf.browser.fromPixels as jest.Mock).mockImplementationOnce(() => {
-        throw new Error('Processing error');
-      });
-
-      const result = await shapeDetector.detectShape(mockPhoto);
-
-      expect(result).toEqual({
-        shape: 'unknown',
-        confidence: 0,
-      });
+    (tf.browser.fromPixels as jest.Mock).mockReturnValue({
+      resizeBilinear: jest.fn().mockReturnValue({
+        toFloat: jest.fn().mockReturnValue({
+          expandDims: jest.fn().mockReturnValue({
+            div: jest.fn().mockReturnValue(mockTensor),
+            dispose: jest.fn()
+          })
+        })
+      })
     });
   });
 
-  describe('generateFeedback', () => {
-    it('should generate success feedback for correct shape', () => {
-      const feedback = shapeDetector.generateFeedback('circle', 'circle');
-      expect(feedback).toContain('Great job');
-      expect(feedback).toContain('circle');
-    });
+  it('returns the detected shape when confidence exceeds the threshold', async () => {
+    const result = await detectShape(mockImageData);
 
-    it('should generate guidance feedback for unknown shape', () => {
-      const feedback = shapeDetector.generateFeedback('unknown', 'circle');
-      expect(feedback).toContain('closer to the camera');
-    });
-
-    it('should generate correction feedback for wrong shape', () => {
-      const feedback = shapeDetector.generateFeedback('square', 'circle');
-      expect(feedback).toContain('That\'s a square');
-      expect(feedback).toContain('find a circle');
-    });
+    expect(result.shape).toBe('circle');
+    expect(result.confidence).toBeCloseTo(0.92);
+    expect(mockPredict).toHaveBeenCalled();
+    expect(mockTensor.dispose).toHaveBeenCalled();
+    expect(mockPredictions.dispose).toHaveBeenCalled();
   });
 
-  describe('isCorrectShape', () => {
-    it('should return true for correct shape with high confidence', () => {
-      const result: ShapeDetectionResult = {
-        shape: 'circle',
-        confidence: 0.8,
-      };
+  it('returns unknown when confidence is below the threshold', async () => {
+    mockPredictions.data.mockResolvedValueOnce([0.4, 0.35, 0.25]);
 
-      expect(shapeDetector.isCorrectShape(result, 'circle')).toBe(true);
-    });
+    const result = await detectShape(mockImageData);
 
-    it('should return false for correct shape with low confidence', () => {
-      const result: ShapeDetectionResult = {
-        shape: 'circle',
-        confidence: 0.6,
-      };
-
-      expect(shapeDetector.isCorrectShape(result, 'circle')).toBe(false);
-    });
-
-    it('should return false for wrong shape', () => {
-      const result: ShapeDetectionResult = {
-        shape: 'square',
-        confidence: 0.9,
-      };
-
-      expect(shapeDetector.isCorrectShape(result, 'circle')).toBe(false);
-    });
-
-    it('should use custom confidence threshold', () => {
-      const result: ShapeDetectionResult = {
-        shape: 'circle',
-        confidence: 0.6,
-      };
-
-      expect(shapeDetector.isCorrectShape(result, 'circle', 0.5)).toBe(true);
-    });
+    expect(result.shape).toBe('unknown');
+    expect(result.confidence).toBeCloseTo(0.4);
   });
-}); 
+
+  it('falls back to unknown when an error occurs', async () => {
+    mockPredict.mockImplementationOnce(() => {
+      throw new Error('Inference failure');
+    });
+
+    const result = await detectShape(mockImageData);
+
+    expect(result).toEqual({ shape: 'unknown', confidence: 0 });
+  });
+});

@@ -40,12 +40,7 @@ export const UserProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const savedUser = localStorage.getItem('user');
         if (savedUser) {
           const userData = JSON.parse(savedUser);
-          console.log('🔍 UserContext loaded user:', userData);
-          console.log('🔍 Is Admin:', userData.isAdmin);
-          console.log('🔍 Is Premium:', userData.isPremium);
           setUser(userData);
-        } else {
-          console.log('🔍 No user data found in localStorage');
         }
       } catch (err) {
         console.error('❌ Failed to load user data:', err);

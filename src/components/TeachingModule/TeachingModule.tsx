@@ -27,15 +27,16 @@ const TeachingModule: React.FC<TeachingModuleProps> = ({
   const [showResults, setShowResults] = useState(false);
 
   const handleAnswer = (answer: string) => {
-    if (answer === questions[currentQuestion].correctAnswer) {
-      setScore(prev => prev + 1);
-    }
+    const isCorrect = answer === questions[currentQuestion].correctAnswer;
+    const updatedScore = isCorrect ? score + 1 : score;
+
+    setScore(updatedScore);
 
     if (currentQuestion < questions.length - 1) {
       setCurrentQuestion(prev => prev + 1);
     } else {
       setShowResults(true);
-      onComplete?.(score);
+      onComplete?.(updatedScore);
     }
   };
 

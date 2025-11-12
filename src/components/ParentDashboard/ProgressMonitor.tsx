@@ -14,6 +14,7 @@ import { UnifiedLearningService } from '../../services/UnifiedLearningService';
 import { LearningAnalytics } from '../../types/analytics';
 import { courses } from '../../data/courses';
 import styles from '../../styles/Components.module.css';
+import { debugLog } from '../../utils/logger';
 
 ChartJS.register(
   CategoryScale,
@@ -143,7 +144,7 @@ const ProgressMonitor: React.FC<ProgressMonitorProps> = ({ childId, timeRange })
           value={timeRange}
           onChange={(e) => {
             // This is handled by parent component
-            console.log('Time range changed to:', e.target.value);
+            debugLog('Time range changed to:', e.target.value);
           }}
           className={styles.select}
           aria-label="Select time range"

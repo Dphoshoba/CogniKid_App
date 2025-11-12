@@ -8,10 +8,6 @@ const MainNav: React.FC = () => {
   const location = useLocation();
   const { highContrast, fontSize } = useAccessibility();
   const { user, logout } = useUser();
-  
-  console.log('🔍 MainNav - User data:', user);
-  console.log('🔍 MainNav - Is Admin:', user?.isAdmin);
-  console.log('🔍 MainNav - Is Premium:', user?.isPremium);
 
   const isActive = (path: string) => location.pathname === path;
 

@@ -1,169 +1,94 @@
 import React from 'react';
-import { render, fireEvent, act } from '@testing-library/react-native';
-import { BrowserRouter } from 'react-router-dom';
+import { render, screen, fireEvent } from '@testing-library/react';
+import { MemoryRouter } from 'react-router-dom';
 import TeachingModule from '../TeachingModule';
 
 const mockNavigate = jest.fn();
 
 jest.mock('react-router-dom', () => ({
   ...jest.requireActual('react-router-dom'),
-  useNavigate: () => mockNavigate,
+  useNavigate: () => mockNavigate
 }));
 
-const mockModuleData = {
-  moduleId: 'test-module',
-  title: 'Test Module',
-  description: 'Test Description',
-  sections: [
-    {
-      id: 'section-1',
-      title: 'Section 1',
-      content: 'Content 1',
-      questions: [
-        {
-          id: 'q1',
-          text: 'Question 1',
-          options: ['A', 'B', 'C', 'D'],
-          correctAnswer: 0,
-          explanation: 'Explanation 1',
-        },
-      ],
-    },
-    {
-      id: 'section-2',
-      title: 'Section 2',
-      content: 'Content 2',
-      questions: [
-        {
-          id: 'q2',
-          text: 'Question 2',
-          options: ['W', 'X', 'Y', 'Z'],
-          correctAnswer: 1,
-          explanation: 'Explanation 2',
-        },
-      ],
-    },
-  ],
-};
+const questions = [
+  {
+    id: 'q1',
+    text: 'What color is the sky on a clear day?',
+    options: ['Blue', 'Green', 'Red', 'Purple'],
+    correctAnswer: 'Blue'
+  },
+  {
+    id: 'q2',
+    text: 'How many days are in a week?',
+    options: ['Five', 'Six', 'Seven', 'Eight'],
+    correctAnswer: 'Seven'
+  }
+];
+
+const renderModule = (props: Partial<React.ComponentProps<typeof TeachingModule>> = {}) =>
+  render(
+    <MemoryRouter>
+      <TeachingModule
+        title="Weather Basics"
+        content="Understanding the basics of daily weather observations."
+        questions={questions}
+        {...props}
+      />
+    </MemoryRouter>
+  );
 
 describe('TeachingModule', () => {
   beforeEach(() => {
-    mockNavigate.mockClear();
+    mockNavigate.mockReset();
   });
 
-  const renderWithRouter = (component: React.ReactElement) => {
-    return render(<BrowserRouter>{component}</BrowserRouter>);
-  };
+  it('renders content and first question', () => {
+    renderModule();
 
-  it('renders correctly', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule {...mockModuleData} />
-    );
-
-    expect(getByText('Test Module')).toBeTruthy();
-    expect(getByText('Test Description')).toBeTruthy();
-    expect(getByText('Section 1')).toBeTruthy();
-    expect(getByText('Content 1')).toBeTruthy();
+    expect(screen.getByText('Weather Basics')).toBeInTheDocument();
+    expect(screen.getByText(/Understanding the basics/)).toBeInTheDocument();
+    expect(screen.getByText(/Question 1 of 2/)).toBeInTheDocument();
+    expect(screen.getByText('What color is the sky on a clear day?')).toBeInTheDocument();
   });
 
-  it('navigates through sections', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule {...mockModuleData} />
-    );
+  it('advances through questions when answers are selected', () => {
+    renderModule();
 
-    // Initial section
-    expect(getByText('Section 1')).toBeTruthy();
-    expect(getByText('Content 1')).toBeTruthy();
-
-    // Navigate to next section
-    fireEvent.press(getByText('Next'));
-    expect(getByText('Section 2')).toBeTruthy();
-    expect(getByText('Content 2')).toBeTruthy();
-
-    // Navigate back
-    fireEvent.press(getByText('Back'));
-    expect(getByText('Section 1')).toBeTruthy();
-    expect(getByText('Content 1')).toBeTruthy();
+    fireEvent.click(screen.getByText('Blue'));
+    expect(screen.getByText(/Question 2 of 2/)).toBeInTheDocument();
+    expect(screen.getByText('How many days are in a week?')).toBeInTheDocument();
   });
 
-  it('shows quiz after last section', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule {...mockModuleData} />
-    );
+  it('shows results and calls onComplete after answering all questions', () => {
+    const onComplete = jest.fn();
+    renderModule({ onComplete });
 
-    // Navigate to last section
-    fireEvent.press(getByText('Next'));
-    expect(getByText('Take Quiz')).toBeTruthy();
+    fireEvent.click(screen.getByText('Blue'));
+    fireEvent.click(screen.getByText('Seven'));
 
-    // Start quiz
-    fireEvent.press(getByText('Take Quiz'));
-    expect(getByText('Comprehension Quiz')).toBeTruthy();
-    expect(getByText('Question 1')).toBeTruthy();
-    expect(getByText('Question 2')).toBeTruthy();
+    expect(screen.getByText('Quiz Results')).toBeInTheDocument();
+    expect(screen.getByText('You scored 2 out of 2!')).toBeInTheDocument();
+    expect(onComplete).toHaveBeenCalledWith(2);
   });
 
-  it('handles quiz submission and feedback', async () => {
-    const mockOnComplete = jest.fn();
-    const { getByText, getAllByText } = renderWithRouter(
-      <TeachingModule {...mockModuleData} onComplete={mockOnComplete} />
-    );
+  it('resets when the learner chooses to try again', () => {
+    renderModule();
 
-    // Navigate to quiz
-    fireEvent.press(getByText('Next'));
-    fireEvent.press(getByText('Take Quiz'));
+    fireEvent.click(screen.getByText('Green'));
+    fireEvent.click(screen.getByText('Seven'));
+    fireEvent.click(screen.getByText('Try Again'));
 
-    // Answer questions
-    fireEvent.press(getAllByText('A')[0]); // Correct answer for Q1
-    fireEvent.press(getAllByText('X')[0]); // Correct answer for Q2
-
-    // Submit quiz
-    await act(async () => {
-      fireEvent.press(getByText('Submit Answers'));
-    });
-
-    // Check feedback
-    expect(getByText('Your Score: 100%')).toBeTruthy();
-    expect(mockOnComplete).toHaveBeenCalledWith(100);
+    expect(screen.getByText(/Question 1 of 2/)).toBeInTheDocument();
+    expect(screen.queryByText('Quiz Results')).not.toBeInTheDocument();
   });
 
-  it('navigates back to dashboard', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule {...mockModuleData} />
-    );
+  it('navigates back when back to dashboard is clicked', () => {
+    renderModule();
 
-    fireEvent.press(getByText('Back to Dashboard'));
+    fireEvent.click(screen.getByText('Blue'));
+    fireEvent.click(screen.getByText('Seven'));
+    fireEvent.click(screen.getByText('Back to Dashboard'));
+
     expect(mockNavigate).toHaveBeenCalledWith(-1);
   });
 });
-
-describe('TeachingModule Error Handling', () => {
-  const renderWithRouter = (component: React.ReactElement) => {
-    return render(<BrowserRouter>{component}</BrowserRouter>);
-  };
-
-  it('handles missing sections gracefully', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule
-        moduleId="test"
-        title="Test"
-        description="Test"
-        sections={[]}
-      />
-    );
-
-    expect(getByText('Test')).toBeTruthy();
-  });
-
-  it('handles missing questions gracefully', () => {
-    const { getByText } = renderWithRouter(
-      <TeachingModule
-        moduleId="test"
-        title="Test"
-        description="Test"
-        sections={[{ id: 'test', title: 'Test', content: 'Test', questions: [] }]}
-      />
-    );
-
-    expect(getByText('Test')).toBeTruthy();
-  });
-}); 

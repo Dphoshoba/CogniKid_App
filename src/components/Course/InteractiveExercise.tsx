@@ -9,6 +9,7 @@ import FallbackContent from '../common/FallbackContent';
 import InteractiveLesson from '../common/InteractiveLesson';
 import styles from '../../styles/Components.module.css';
 import './InteractiveExercise.css';
+import { debugLog } from '../../utils/logger';
 
 interface InteractiveExerciseProps {
   exercise: Exercise;
@@ -27,9 +28,9 @@ const InteractiveExercise: React.FC<InteractiveExerciseProps> = ({
   onNext,
   onBack
 }) => {
-  console.log('Exercise:', exercise);
-  console.log('Feedback:', exercise.feedback);
-  console.log('Incorrect Feedback:', exercise.feedback.incorrect);
+  debugLog('Exercise:', exercise);
+  debugLog('Feedback:', exercise.feedback);
+  debugLog('Incorrect Feedback:', exercise.feedback.incorrect);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
   const [showFeedback, setShowFeedback] = useState(false);
@@ -47,7 +48,7 @@ const InteractiveExercise: React.FC<InteractiveExerciseProps> = ({
   const [lessonCompleted, setLessonCompleted] = useState(!hasLesson);
 
   const handleLessonComplete = () => {
-    console.log('Lesson completed! Setting showLesson to false and lessonCompleted to true');
+    debugLog('Lesson completed! Setting showLesson to false and lessonCompleted to true');
     setShowLesson(false);
     setLessonCompleted(true);
   };
@@ -278,19 +279,19 @@ const InteractiveExercise: React.FC<InteractiveExerciseProps> = ({
   };
 
   const renderContent = () => {
-    console.log('InteractiveExercise renderContent - showLesson:', showLesson, 'lessonCompleted:', lessonCompleted);
-    console.log('Exercise animations:', exercise.animations);
-    console.log('Exercise images:', exercise.images);
+    debugLog('InteractiveExercise renderContent - showLesson:', showLesson, 'lessonCompleted:', lessonCompleted);
+    debugLog('Exercise animations:', exercise.animations);
+    debugLog('Exercise images:', exercise.images);
     // Show lesson first if not completed
     if (showLesson && !lessonCompleted) {
       // Check if there's a lesson in the module content
       const moduleContent = (exercise as any).moduleContent;
-      console.log('Module content:', moduleContent);
-      console.log('Lesson data:', moduleContent?.lesson);
-      console.log('Has lesson:', !!moduleContent?.lesson);
+      debugLog('Module content:', moduleContent);
+      debugLog('Lesson data:', moduleContent?.lesson);
+      debugLog('Has lesson:', !!moduleContent?.lesson);
       
       if (moduleContent?.lesson) {
-        console.log('Rendering InteractiveLesson with:', {
+        debugLog('Rendering InteractiveLesson with:', {
           title: moduleContent.lesson.title,
           description: moduleContent.lesson.description,
           stepsCount: moduleContent.lesson.steps?.length,
@@ -474,7 +475,7 @@ const InteractiveExercise: React.FC<InteractiveExerciseProps> = ({
                   setImageLoadError(true);
                 }}
                 onLoadSuccess={() => {
-                  console.log('ImageWithFallback reported success');
+                  debugLog('ImageWithFallback reported success');
                   setImageLoadError(false);
                   setImageLoading(false);
                 }}
@@ -623,10 +624,10 @@ const ImageWithFallback: React.FC<{
 
       for (const imagePath of images) {
         try {
-          console.log('Attempting to load image:', imagePath);
+          debugLog('Attempting to load image:', imagePath);
           // Fetch the image
           const response = await fetch(imagePath);
-          console.log('Fetch response status:', response.status, 'OK:', response.ok);
+          debugLog('Fetch response status:', response.status, 'OK:', response.ok);
           
           if (!response.ok) {
             console.warn('Response not OK, using direct path:', imagePath);
@@ -638,7 +639,7 @@ const ImageWithFallback: React.FC<{
           const blobType = blob.type;
           const blobSize = blob.size;
           
-          console.log('Image blob type:', blobType, 'size:', blobSize, 'for path:', imagePath);
+          debugLog('Image blob type:', blobType, 'size:', blobSize, 'for path:', imagePath);
           
           // Always check the actual file signature for files ending in .svg
           if (imagePath.endsWith('.svg') || blobType === 'image/png' || blobType === '' || blobType === 'image/svg+xml') {
@@ -653,7 +654,7 @@ const ImageWithFallback: React.FC<{
                          uint8Array[2] === 0x4E && 
                          uint8Array[3] === 0x47;
             
-            console.log('File signature check - isPNG:', isPNG, 'first bytes:', 
+            debugLog('File signature check - isPNG:', isPNG, 'first bytes:',
               Array.from(uint8Array.slice(0, 8)).map(b => '0x' + b.toString(16)).join(' '));
             
             if (isPNG) {
@@ -662,14 +663,14 @@ const ImageWithFallback: React.FC<{
               const objectUrl = URL.createObjectURL(pngBlob);
               blobUrls.push(objectUrl);
               loadedUrls.push(objectUrl);
-              console.log('✅ Created PNG blob URL for SVG-named file:', imagePath, '->', objectUrl);
+              debugLog('✅ Created PNG blob URL for SVG-named file:', imagePath, '->', objectUrl);
             } else {
               // Real SVG, use original path
-              console.log('Using original path for real SVG:', imagePath);
+              debugLog('Using original path for real SVG:', imagePath);
               loadedUrls.push(imagePath);
             }
           } else {
-            console.log('Using original path for non-SVG file:', imagePath, 'type:', blobType);
+            debugLog('Using original path for non-SVG file:', imagePath, 'type:', blobType);
             loadedUrls.push(imagePath);
           }
         } catch (error) {
@@ -679,7 +680,7 @@ const ImageWithFallback: React.FC<{
       }
 
       const finalUrls = loadedUrls.length > 0 ? loadedUrls : images;
-      console.log('Final image URLs:', finalUrls);
+      debugLog('Final image URLs:', finalUrls);
       setImageUrls(finalUrls);
       blobUrlsRef.current = blobUrls;
       setLoading(false);
@@ -690,7 +691,7 @@ const ImageWithFallback: React.FC<{
     // Cleanup blob URLs on unmount
     return () => {
       blobUrlsRef.current.forEach(url => {
-        console.log('Revoking blob URL:', url);
+        debugLog('Revoking blob URL:', url);
         URL.revokeObjectURL(url);
       });
       blobUrlsRef.current = [];
@@ -715,7 +716,7 @@ const ImageWithFallback: React.FC<{
               onLoadError();
             }}
             onLoad={() => {
-              console.log('✅ Image <img> tag loaded successfully:', image, 'Original:', images[index]);
+              debugLog('✅ Image <img> tag loaded successfully:', image, 'Original:', images[index]);
               onLoadSuccess();
             }}
           />

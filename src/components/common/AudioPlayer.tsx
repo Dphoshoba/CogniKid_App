@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { speakText, playDrumSound, playBellSound, playAnimalSound, speakLetter, speakWords } from '../../utils/audioGenerator';
 import { audioContextManager } from '../../utils/audioContextManager';
 import styles from '../../styles/Components.module.css';
+import { debugLog } from '../../utils/logger';
 
 interface Sound {
   url: string;
@@ -41,45 +42,45 @@ const AudioPlayer: React.FC<AudioPlayerProps> = ({ sounds, onPlay, onStop }) => 
   }, [handleEnded]);
 
   const playGeneratedSound = async (url: string, description: string) => {
-    console.log('AudioPlayer: playGeneratedSound called with:', { url, description });
+    debugLog('AudioPlayer: playGeneratedSound called with:', { url, description });
     try {
       // Determine what type of sound to generate based on the URL or description
       if (url.includes('drum') || description.toLowerCase().includes('drum')) {
-        console.log('AudioPlayer: Generating drum sound');
+        debugLog('AudioPlayer: Generating drum sound');
         await playDrumSound(audioContextRef.current || undefined);
       } else if (url.includes('bell') || description.toLowerCase().includes('bell')) {
-        console.log('AudioPlayer: Generating bell sound');
+        debugLog('AudioPlayer: Generating bell sound');
         await playBellSound(audioContextRef.current || undefined);
       } else if (url.includes('cat-meow') || description.toLowerCase().includes('cat')) {
-        console.log('AudioPlayer: Generating cat sound');
+        debugLog('AudioPlayer: Generating cat sound');
         await playAnimalSound('cat', audioContextRef.current || undefined);
       } else if (url.includes('dog') || description.toLowerCase().includes('dog')) {
-        console.log('AudioPlayer: Generating dog sound');
+        debugLog('AudioPlayer: Generating dog sound');
         await playAnimalSound('dog', audioContextRef.current || undefined);
       } else if (url.includes('cow') || description.toLowerCase().includes('cow')) {
-        console.log('AudioPlayer: Generating cow sound');
+        debugLog('AudioPlayer: Generating cow sound');
         await playAnimalSound('cow', audioContextRef.current || undefined);
       } else if (url.includes('duck') || description.toLowerCase().includes('duck')) {
-        console.log('AudioPlayer: Generating duck sound');
+        debugLog('AudioPlayer: Generating duck sound');
         await playAnimalSound('duck', audioContextRef.current || undefined);
       } else if (url.includes('letter-') || description.toLowerCase().includes('letter')) {
         // Extract letter from URL or description
         const letterMatch = url.match(/letter-([a-z])/i) || description.match(/letter\s+([a-z])/i);
         if (letterMatch) {
-          console.log('AudioPlayer: Generating letter sound for:', letterMatch[1]);
+          debugLog('AudioPlayer: Generating letter sound for:', letterMatch[1]);
           await speakLetter(letterMatch[1]);
         }
       } else if (description.toLowerCase().includes('apple') || description.toLowerCase().includes('words')) {
         // Speak example words
-        console.log('AudioPlayer: Speaking example words');
+        debugLog('AudioPlayer: Speaking example words');
         await speakWords(['apple', 'ant', 'airplane']);
       } else {
         // Default: speak the description
-        console.log('AudioPlayer: Speaking description:', description);
+        debugLog('AudioPlayer: Speaking description:', description);
         await speakText(description);
       }
       
-      console.log('AudioPlayer: Sound generation completed');
+      debugLog('AudioPlayer: Sound generation completed');
       setIsPlaying(false);
       if (onStop) onStop();
     } catch (error) {
@@ -90,8 +91,8 @@ const AudioPlayer: React.FC<AudioPlayerProps> = ({ sounds, onPlay, onStop }) => 
   };
 
   const playSound = async (index: number) => {
-    console.log('AudioPlayer: playSound called with index:', index);
-    console.log('AudioPlayer: sounds array:', sounds);
+    debugLog('AudioPlayer: playSound called with index:', index);
+    debugLog('AudioPlayer: sounds array:', sounds);
     
     if (!audioRef.current) {
       audioRef.current = new Audio();
@@ -116,14 +117,14 @@ const AudioPlayer: React.FC<AudioPlayerProps> = ({ sounds, onPlay, onStop }) => 
 
     // Try to play the MP3 file first
     audioRef.current.src = sounds[index].url;
-    console.log('AudioPlayer: Attempting to play:', sounds[index].url);
+    debugLog('AudioPlayer: Attempting to play:', sounds[index].url);
     audioRef.current.play()
       .then(() => {
-        console.log('AudioPlayer: MP3 loaded successfully');
+        debugLog('AudioPlayer: MP3 loaded successfully');
       })
       .catch(async (error) => {
         // If MP3 doesn't exist, generate sound programmatically
-        console.log('AudioPlayer: MP3 not found, generating sound:', sounds[index].url, error);
+        debugLog('AudioPlayer: MP3 not found, generating sound:', sounds[index].url, error);
         await playGeneratedSound(sounds[index].url, sounds[index].description);
       });
   };

@@ -3,12 +3,12 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { Course, Module } from '../../types/courses';
 import { courses } from '../../data/courses';
 import { useUser } from '../../contexts/UserContext';
-import LearningPathView from './LearningPathView';
 import InteractiveExercise from './InteractiveExercise';
 import TutorialView from './TutorialView';
 import FloatingNavBar from '../common/FloatingNavBar';
 import styles from '../../styles/Components.module.css';
 import './CourseView.css';
+import { debugLog } from '../../utils/logger';
 
 interface CourseViewProps {
   onModuleComplete?: (moduleId: string, score: number) => void;
@@ -177,9 +177,9 @@ const CourseView: React.FC<CourseViewProps> = ({ onModuleComplete }) => {
   };
 
   const renderModuleContent = (module: Module) => {
-    console.log('Rendering module:', module);
-    console.log('Module content:', module.content);
-    console.log('Module lesson:', module.content?.lesson);
+    debugLog('Rendering module:', module);
+    debugLog('Module content:', module.content);
+    debugLog('Module lesson:', module.content?.lesson);
     
     if (!module.content) {
       return <div className={styles.error}><p>Content not available</p></div>;

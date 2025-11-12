@@ -22,10 +22,11 @@ import EarlyChildhoodDashboard from '../screens/early-childhood/Dashboard';
 import PreTeenDashboard from '../screens/pre-teen/Dashboard';
 import TeenAdultDashboard from '../screens/teen-adult/Dashboard';
 import ParentDashboard from '../screens/parent/Dashboard';
+import { debugLog } from '../utils/logger';
 
 const AppNavigator: React.FC = () => {
   const handleComplete = () => {
-    console.log('Activity completed');
+    debugLog('Activity completed');
   };
 
   return (

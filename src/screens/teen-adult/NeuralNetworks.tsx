@@ -1,5 +1,6 @@
 import React from 'react';
 import TeachingModule from '../../components/TeachingModule/TeachingModule';
+import { debugLog } from '../../utils/logger';
 
 const moduleData = {
   title: 'Neural Networks',
@@ -76,7 +77,7 @@ const moduleData = {
 
 const NeuralNetworks: React.FC = () => {
   const handleComplete = (score: number) => {
-    console.log('Module completed with score:', score);
+    debugLog('Module completed with score:', score);
   };
 
   return (

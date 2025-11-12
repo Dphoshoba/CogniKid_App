@@ -3,6 +3,7 @@ import BudgetingCalculator from './BudgetingCalculator';
 import { usePerformanceOptimization } from '../../hooks/usePerformanceOptimization';
 import { loadImageAsBlob } from '../../utils/imageLoader';
 import styles from '../../styles/Components.module.css';
+import { debugLog } from '../../utils/logger';
 
 interface LessonStep {
   id: string;
@@ -96,7 +97,7 @@ const InteractiveLesson: React.FC<InteractiveLessonProps> = ({
   onComplete, 
   ageGroup 
 }) => {
-  console.log('InteractiveLesson received:', { title, description, steps, ageGroup });
+  debugLog('InteractiveLesson received:', { title, description, steps, ageGroup });
   const [currentStep, setCurrentStep] = useState(0);
   const [isCompleted, setIsCompleted] = useState(false);
   const [userProgress, setUserProgress] = useState<Record<string, boolean>>({});
@@ -132,20 +133,20 @@ const InteractiveLesson: React.FC<InteractiveLessonProps> = ({
     setIsMetronomeOn(false);
     patternAbortRef.current = true;
     setIsPlayingPattern(false);
-    console.log('InteractiveLesson nextStep called - currentStep:', currentStep, 'steps.length:', steps.length);
+    debugLog('InteractiveLesson nextStep called - currentStep:', currentStep, 'steps.length:', steps.length);
     if (currentStep < steps.length - 1) {
       setCurrentStep(prev => prev + 1);
       // scroll to the top of the lesson for clarity
       try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch {}
     } else {
-      console.log('InteractiveLesson completed! Calling onComplete');
+      debugLog('InteractiveLesson completed! Calling onComplete');
       setIsCompleted(true);
       onComplete();
     }
   }, [clearAutoAdvanceTimer, currentStep, steps.length, onComplete]);
 
   const handleStepComplete = useCallback((stepId: string) => {
-    console.log('InteractiveLesson handleStepComplete called for step:', stepId);
+    debugLog('InteractiveLesson handleStepComplete called for step:', stepId);
     let alreadyCompleted = false;
     setUserProgress(prev => {
       if (prev[stepId]) {
@@ -188,7 +189,7 @@ const InteractiveLesson: React.FC<InteractiveLessonProps> = ({
 
   const clearPattern = () => {
     // Visual feedback for clearing pattern
-    console.log('Pattern cleared!');
+    debugLog('Pattern cleared!');
   };
 
   // Rhythm demo state
@@ -500,7 +501,7 @@ const playRhythmPattern = async () => {
 
   const startGame = (game: string) => {
     setGameMode(game);
-    console.log(`Starting rhythm game: ${game}`);
+    debugLog(`Starting rhythm game: ${game}`);
   };
 
   // Musical instrument demo functions
@@ -827,7 +828,7 @@ const playRhythmPattern = async () => {
     setIsMetronomeOn(false);
     patternAbortRef.current = true;
     setIsPlayingPattern(false);
-    console.log('InteractiveLesson prevStep called - currentStep:', currentStep);
+    debugLog('InteractiveLesson prevStep called - currentStep:', currentStep);
     if (currentStep > 0) {
       setCurrentStep(prev => prev - 1);
       // scroll to the top of the lesson for clarity
@@ -2818,7 +2819,7 @@ const GameLoopDemo: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
   ];
 
   const startLoop = () => {
-    console.log('Starting game loop simulation...');
+    debugLog('Starting game loop simulation...');
     setIsRunning(true);
     setIsPaused(false);
     setFrameCount(0);
@@ -2856,7 +2857,7 @@ const GameLoopDemo: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
       lastTimeRef.current = currentTime;
       setDeltaTime(delta);
       setFps(Math.round(1000 / delta));
-      console.log(`Game loop frame: ${frameCount + 1}, FPS: ${Math.round(1000 / delta)}, Phase: ${currentPhase}`);
+      debugLog(`Game loop frame: ${frameCount + 1}, FPS: ${Math.round(1000 / delta)}, Phase: ${currentPhase}`);
     }
     
     animationRef.current = requestAnimationFrame(animate);
